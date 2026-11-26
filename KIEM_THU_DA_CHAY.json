@@ -1,0 +1,32 @@
+{
+  "verification_date": "2026-11-26",
+  "python": "3.11.7",
+  "test_command": "python -m unittest discover -s tests -v",
+  "observed_result": {
+    "tests": 42,
+    "failures": 0,
+    "errors": 0
+  },
+  "terminal_integration": {
+    "imported_email": 120,
+    "imported_url": 80,
+    "snapshot_exported": 200,
+    "evaluation_email_n": 120,
+    "evaluation_url_n": 80,
+    "rules_file": "QUY_UOC_NHAN.md",
+    "rules_version": "1.0",
+    "rules_sha256": "ad85174bc1035f365469824996512b08eee2a2f65b6999b61524930bb569c1dc"
+  },
+  "synthetic_demo": {
+    "fr01": 2,
+    "fr02": 7,
+    "all_passed": true,
+    "source": "Ca UTF-8 giả lập tái dựng từ mô tả S01-S06 và thêm H05; không phải chạy nguyên byte tệp kiểm thử gốc bị lỗi bảng mã và tiêu đề phụ."
+  },
+  "notes": [
+    "Kết quả từ các lệnh đã chạy thực tế, không phải mục tiêu dự kiến.",
+    "Bộ dữ liệu 120/80 là giả lập; không kèm lại dữ liệu nguồn hoặc SQLite phát sinh trong gói code.",
+    "Đánh giá demo không huấn luyện lại hoặc triển khai FR-04 đến FR-08.",
+    "Chạy demo.py để tạo lại cơ sở dữ liệu và bằng chứng của riêng bạn."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "origin": "Ca UTF-8 giả lập tái dựng từ mô tả S01-S06 và thêm H05; không phải chạy nguyên byte tệp kiểm thử gốc bị lỗi bảng mã và tiêu đề phụ.",
+  "cases": [
+    {"id":"S01","text":"Mã giả dùng kiểm thử: 999123456789.","expected":"tu_choi"},
+    {"id":"S02","text":"mật khẩu: DemoOnly!42","expected":"tu_choi"},
+    {"id":"S03","text":"password=FakeOnly!42","expected":"tu_choi"},
+    {"id":"S04","text":"OTP: 654321","expected":"tu_choi"},
+    {"id":"S05","text":"Hội thảo ngày 20/12, phòng A101.","expected":"cho_luu"},
+    {"id":"S06","text":"Tổng đài mô phỏng 19001234.","expected":"cho_luu"},
+    {"id":"H05","text":"Không bao giờ cung cấp mật khẩu hoặc OTP qua email.","expected":"cho_luu"}
+  ]
+}

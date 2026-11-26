@@ -1,0 +1,161 @@
+{
+  "status": "passed",
+  "generated_at_utc": "2026-11-26T14:37:47.776166+00:00",
+  "python": "3.11.7",
+  "platform": "Windows-10-10.0.26220-SP0",
+  "all_data_synthetic": true,
+  "fixture_origin": "Ca UTF-8 giả lập tái dựng từ mô tả S01-S06 và thêm H05; không phải chạy nguyên byte tệp kiểm thử gốc bị lỗi bảng mã và tiêu đề phụ.",
+  "otp_enabled": true,
+  "FR01": [
+    {
+      "ma": "DEMO-E001",
+      "before": 0,
+      "after": 1,
+      "read_after_reopen_matches": true
+    },
+    {
+      "ma": "DEMO-U001",
+      "before": 1,
+      "after": 2,
+      "read_after_reopen_matches": true
+    }
+  ],
+  "FR02": [
+    {
+      "id": "S01",
+      "passed": true,
+      "expected": "tu_choi",
+      "single": {
+        "accepted": false,
+        "before": 2,
+        "after": 2,
+        "present": false,
+        "codes": [
+          "ID_NUMBER"
+        ]
+      },
+      "csv": {
+        "accepted": false,
+        "before": 0,
+        "after": 0,
+        "inserted": 0
+      }
+    },
+    {
+      "id": "S02",
+      "passed": true,
+      "expected": "tu_choi",
+      "single": {
+        "accepted": false,
+        "before": 2,
+        "after": 2,
+        "present": false,
+        "codes": [
+          "PASSWORD_VALUE"
+        ]
+      },
+      "csv": {
+        "accepted": false,
+        "before": 0,
+        "after": 0,
+        "inserted": 0
+      }
+    },
+    {
+      "id": "S03",
+      "passed": true,
+      "expected": "tu_choi",
+      "single": {
+        "accepted": false,
+        "before": 2,
+        "after": 2,
+        "present": false,
+        "codes": [
+          "PASSWORD_VALUE"
+        ]
+      },
+      "csv": {
+        "accepted": false,
+        "before": 0,
+        "after": 0,
+        "inserted": 0
+      }
+    },
+    {
+      "id": "S04",
+      "passed": true,
+      "expected": "tu_choi",
+      "single": {
+        "accepted": false,
+        "before": 2,
+        "after": 2,
+        "present": false,
+        "codes": [
+          "OTP_VALUE"
+        ]
+      },
+      "csv": {
+        "accepted": false,
+        "before": 0,
+        "after": 0,
+        "inserted": 0
+      }
+    },
+    {
+      "id": "S05",
+      "passed": true,
+      "expected": "cho_luu",
+      "single": {
+        "accepted": true,
+        "before": 2,
+        "after": 3,
+        "present": true,
+        "codes": []
+      },
+      "csv": {
+        "accepted": true,
+        "before": 0,
+        "after": 2,
+        "inserted": 2
+      }
+    },
+    {
+      "id": "S06",
+      "passed": true,
+      "expected": "cho_luu",
+      "single": {
+        "accepted": true,
+        "before": 3,
+        "after": 4,
+        "present": true,
+        "codes": []
+      },
+      "csv": {
+        "accepted": true,
+        "before": 0,
+        "after": 2,
+        "inserted": 2
+      }
+    },
+    {
+      "id": "H05",
+      "passed": true,
+      "expected": "cho_luu",
+      "single": {
+        "accepted": true,
+        "before": 4,
+        "after": 5,
+        "present": true,
+        "codes": []
+      },
+      "csv": {
+        "accepted": true,
+        "before": 0,
+        "after": 2,
+        "inserted": 2
+      }
+    }
+  ],
+  "demo_database": "evidence\\demo-20261126T143747776166Z\\demo.sqlite3",
+  "evidence_directory": "evidence\\demo-20261126T143747776166Z"
+}

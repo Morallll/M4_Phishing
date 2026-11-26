@@ -1,0 +1,154 @@
+{
+  "url": [
+    {
+      "input": "https://example.com",
+      "features": [
+        11,
+        1,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ],
+      "score": 0.305909340347975
+    },
+    {
+      "input": "http://example.com",
+      "features": [
+        11,
+        1,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ],
+      "score": 0.305909340347975
+    },
+    {
+      "input": "https://www.example.com.vn/a?x=123",
+      "features": [
+        26,
+        3,
+        1,
+        0,
+        0,
+        0,
+        18,
+        0,
+        3
+      ],
+      "score": 0.47852974861487574
+    },
+    {
+      "input": "https://user@example.org/a-b",
+      "features": [
+        20,
+        1,
+        0,
+        0,
+        1,
+        0,
+        11,
+        1,
+        0
+      ],
+      "score": 0.5546073973984803
+    },
+    {
+      "input": "http://192.0.2.1/login",
+      "features": [
+        15,
+        3,
+        2,
+        1,
+        0,
+        0,
+        9,
+        0,
+        6
+      ],
+      "score": 0.9925450504246407
+    },
+    {
+      "input": "https://demo.example.xyz/verify",
+      "features": [
+        23,
+        2,
+        1,
+        0,
+        0,
+        1,
+        16,
+        0,
+        0
+      ],
+      "score": 0.997007857643988
+    },
+    {
+      "input": "example.com/path",
+      "features": [
+        16,
+        1,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ],
+      "score": 0.39805990629677357
+    },
+    {
+      "input": "HTTPS://EXAMPLE.COM/AbC",
+      "features": [
+        15,
+        1,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0
+      ],
+      "score": 0.39805990629677357
+    }
+  ],
+  "email": [
+    {
+      "input": "Xin chào, đây là thông báo hội thảo.",
+      "score": 0.4494888621043876
+    },
+    {
+      "input": "Vui lòng xác minh tài khoản ngay hôm nay.",
+      "score": 0.5336955749832298
+    },
+    {
+      "input": "Không bao giờ cung cấp mật khẩu hoặc mã OTP.",
+      "score": 0.5363782643367487
+    },
+    {
+      "input": "hello WORLD 123 foo_bar",
+      "score": 0.4938793073910963
+    },
+    {
+      "input": "Đây là ví dụ\nCó dấu tiếng Việt.",
+      "score": 0.4938793073910963
+    },
+    {
+      "input": "",
+      "score": 0.4938793073910963
+    },
+    {
+      "input": "aa-bb aa bb",
+      "score": 0.4938793073910963
+    }
+  ]
+}

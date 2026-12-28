@@ -1,0 +1,83 @@
+﻿{
+  "ok": true,
+  "total": 498,
+  "limit": 5,
+  "offset": 0,
+  "samples": [
+    {
+      "ma": "E0001",
+      "loai": "email",
+      "tieu_de": "[Khß║⌐n] T├ái khoß║ún email sinh vi├¬n cß╗ºa bß║ín sß║»p bß╗ï kh├│a",
+      "noi_dung": "Ch├áo Lan,\nHß╗ç thß╗æng ph├ít hiß╗çn ─æ─âng nhß║¡p bß║Ñt th╞░ß╗¥ng. Vui l├▓ng x├íc minh trong 24 giß╗¥ tß║íi http://truongdemo-edu.xyz/nhan-hoc-bong870 nß║┐u kh├┤ng t├ái khoß║ún sß║╜ bß╗ï kh├│a v─⌐nh viß╗àn.\nPh├▓ng CNTT",
+      "url": "",
+      "nhan": "lua_dao",
+      "nguoi_gan": "nhom_m4_soan",
+      "nguon": "tß╗▒ soß║ín",
+      "ma_khuon_mau": "P01",
+      "ma_nhom": "",
+      "ngay_gan": "",
+      "created_at": "2026-12-28T15:06:59.248792+00:00",
+      "filter_policy_version": "1.0"
+    },
+    {
+      "ma": "E0002",
+      "loai": "email",
+      "tieu_de": "[Khß║⌐n] T├ái khoß║ún email sinh vi├¬n cß╗ºa bß║ín sß║»p bß╗ï kh├│a",
+      "noi_dung": "Ch├áo Nam,\nHß╗ç thß╗æng ph├ít hiß╗çn ─æ─âng nhß║¡p bß║Ñt th╞░ß╗¥ng. Vui l├▓ng x├íc minh trong 24 giß╗¥ tß║íi http://xn--trngdemo-vxa.info/xac-minh?tk=994 nß║┐u kh├┤ng t├ái khoß║ún sß║╜ bß╗ï kh├│a v─⌐nh viß╗àn.\nPh├▓ng CNTT",
+      "url": "",
+      "nhan": "lua_dao",
+      "nguoi_gan": "nhom_m4_soan",
+      "nguon": "tß╗▒ soß║ín",
+      "ma_khuon_mau": "P01",
+      "ma_nhom": "",
+      "ngay_gan": "",
+      "created_at": "2026-12-28T15:06:59.248907+00:00",
+      "filter_policy_version": "1.0"
+    },
+    {
+      "ma": "E0003",
+      "loai": "email",
+      "tieu_de": "[Khß║⌐n] T├ái khoß║ún email sinh vi├¬n cß╗ºa bß║ín sß║»p bß╗ï kh├│a",
+      "noi_dung": "Ch├áo Giang,\nHß╗ç thß╗æng ph├ít hiß╗çn ─æ─âng nhß║¡p bß║Ñt th╞░ß╗¥ng. Vui l├▓ng x├íc minh trong 24 giß╗¥ tß║íi https://xac-thuc-taikhoan.click/nhan-hoc-bong nß║┐u kh├┤ng t├ái khoß║ún sß║╜ bß╗ï kh├│a v─⌐nh viß╗àn.\nPh├▓ng CNTT",
+      "url": "",
+      "nhan": "lua_dao",
+      "nguoi_gan": "nhom_m4_soan",
+      "nguon": "tß╗▒ soß║ín",
+      "ma_khuon_mau": "P01",
+      "ma_nhom": "",
+      "ngay_gan": "",
+      "created_at": "2026-12-28T15:06:59.249026+00:00",
+      "filter_policy_version": "1.0"
+    },
+    {
+      "ma": "E0004",
+      "loai": "email",
+      "tieu_de": "[Khß║⌐n] T├ái khoß║ún email sinh vi├¬n cß╗ºa bß║ín sß║»p bß╗ï kh├│a",
+      "noi_dung": "Ch├áo Trang,\nHß╗ç thß╗æng ph├ít hiß╗çn ─æ─âng nhß║¡p bß║Ñt th╞░ß╗¥ng. Vui l├▓ng x├íc minh trong 24 giß╗¥ tß║íi https://hocbong-sv2026.online/thanh-toan978 nß║┐u kh├┤ng t├ái khoß║ún sß║╜ bß╗ï kh├│a v─⌐nh viß╗àn.\nPh├▓ng CNTT",
+      "url": "",
+      "nhan": "lua_dao",
+      "nguoi_gan": "nhom_m4_soan",
+      "nguon": "tß╗▒ soß║ín",
+      "ma_khuon_mau": "P01",
+      "ma_nhom": "",
+      "ngay_gan": "",
+      "created_at": "2026-12-28T15:06:59.249114+00:00",
+      "filter_policy_version": "1.0"
+    },
+    {
+      "ma": "E0005",
+      "loai": "email",
+      "tieu_de": "[Khß║⌐n] T├ái khoß║ún email sinh vi├¬n cß╗ºa bß║ín sß║»p bß╗ï kh├│a",
+      "noi_dung": "Ch├áo Ch├óu,\nHß╗ç thß╗æng ph├ít hiß╗çn ─æ─âng nhß║¡p bß║Ñt th╞░ß╗¥ng. Vui l├▓ng x├íc minh trong 24 giß╗¥ tß║íi http://truongdemo-edu.xyz/thanh-toan nß║┐u kh├┤ng t├ái khoß║ún sß║╜ bß╗ï kh├│a v─⌐nh viß╗àn.\nPh├▓ng CNTT",
+      "url": "",
+      "nhan": "lua_dao",
+      "nguoi_gan": "nhom_m4_soan",
+      "nguon": "tß╗▒ soß║ín",
+      "ma_khuon_mau": "P01",
+      "ma_nhom": "",
+      "ngay_gan": "",
+      "created_at": "2026-12-28T15:06:59.249196+00:00",
+      "filter_policy_version": "1.0"
+    }
+  ]
+}

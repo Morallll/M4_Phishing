@@ -1,0 +1,27 @@
+﻿python : test_changed (test_fr03_mo_rong.TestForms.test_changed) ... ok
+At line:1 char:1
++ python -m unittest discover -s tests -p "test*fr03*.py" -v 2>&1 | Out ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_changed (t...changed) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_constant_label (test_fr03_mo_rong.TestForms.test_constant_label) ... ok
+test_disagree (test_fr03_mo_rong.TestForms.test_disagree) ... ok
+test_duplicate (test_fr03_mo_rong.TestForms.test_duplicate) ... ok
+test_invalid_label (test_fr03_mo_rong.TestForms.test_invalid_label) ... ok
+test_missing (test_fr03_mo_rong.TestForms.test_missing) ... ok
+test_missing_reason (test_fr03_mo_rong.TestForms.test_missing_reason) ... ok
+test_reverse_order (test_fr03_mo_rong.TestForms.test_reverse_order) ... ok
+test_three_labels (test_fr03_mo_rong.TestForms.test_three_labels) ... ok
+test_agree_but_original_differs (test_review_fr03.TestReview.test_agree_but_original_differs) ... ok
+test_blind_and_quality (test_review_fr03.TestReview.test_blind_and_quality) ... ok
+test_changed_content (test_review_fr03.TestReview.test_changed_content) ... ok
+test_disagreement (test_review_fr03.TestReview.test_disagreement) ... ok
+test_no_overwrite (test_review_fr03.TestReview.test_no_overwrite) ... ok
+test_rules_changed (test_review_fr03.TestReview.test_rules_changed) ... ok
+test_unfilled (test_review_fr03.TestReview.test_unfilled) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.167s
+
+OK

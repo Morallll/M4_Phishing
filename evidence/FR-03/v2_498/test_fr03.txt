@@ -1,10 +1,4 @@
-﻿python : test_changed (test_fr03_mo_rong.TestForms.test_changed) ... ok
-At line:1 char:1
-+ python -m unittest discover -s tests -p "test*fr03*.py" -v 2>&1 | Out ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (test_changed (t...changed) ... ok:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
+test_changed (test_fr03_mo_rong.TestForms.test_changed) ... ok
 test_constant_label (test_fr03_mo_rong.TestForms.test_constant_label) ... ok
 test_disagree (test_fr03_mo_rong.TestForms.test_disagree) ... ok
 test_duplicate (test_fr03_mo_rong.TestForms.test_duplicate) ... ok

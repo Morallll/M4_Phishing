@@ -4,7 +4,7 @@
   "source": "SQLite samples that passed write validation",
   "rules": {
     "file": "QUY_UOC_NHAN.md",
-    "path": "C:/Users/FPTSHOP/OneDrive/Tài liệu/1DOANCHUYENNGANH/M4_FR01_FR03_Terminal/docs/QUY_UOC_NHAN.md",
+    "path": "docs/QUY_UOC_NHAN.md",
     "bytes": 3587,
     "sha256": "ad85174bc1035f365469824996512b08eee2a2f65b6999b61524930bb569c1dc",
     "version": "1.0",

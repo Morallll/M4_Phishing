@@ -1,10 +1,4 @@
-﻿python : test_negative (test_s04.TestS04.test_negative) ... ok
-At line:1 char:1
-+ python -m unittest -v test_s04 2>&1 | Out-File evidence/FR-02/v2_498/ ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (test_negative (...egative) ... ok:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
+test_negative (test_s04.TestS04.test_negative) ... ok
 test_positive (test_s04.TestS04.test_positive) ... ok
 test_storage (test_s04.TestS04.test_storage) ... ok
 

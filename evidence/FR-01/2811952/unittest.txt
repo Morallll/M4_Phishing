@@ -1,0 +1,30 @@
+test_add_url_and_pagination (test_cli.CLITests.test_add_url_and_pagination) ... ok
+test_body_file_and_interactive_entry (test_cli.CLITests.test_body_file_and_interactive_entry) ... ok
+test_corrupted_database_has_friendly_error (test_cli.CLITests.test_corrupted_database_has_friendly_error) ... ok
+test_csv_batch_failure_is_atomic (test_cli.CLITests.test_csv_batch_failure_is_atomic) ... ok
+test_init_and_read_across_processes (test_cli.CLITests.test_init_and_read_across_processes) ... ok
+test_list_limit_and_missing_id (test_cli.CLITests.test_list_limit_and_missing_id) ... ok
+test_malformed_encoding_and_header_dont_save (test_cli.CLITests.test_malformed_encoding_and_header_dont_save) ... ok
+test_no_command_help_does_not_create_database (test_cli.CLITests.test_no_command_help_does_not_create_database) ... ok
+test_reserved_rules_filename_is_case_insensitive (test_cli.CLITests.test_reserved_rules_filename_is_case_insensitive) ... ok
+test_snapshot_does_not_overwrite (test_cli.CLITests.test_snapshot_does_not_overwrite) ... ok
+test_snapshot_exports_all_records_without_list_limit (test_cli.CLITests.test_snapshot_exports_all_records_without_list_limit) ... ok
+test_unknown_label_persists_but_is_excluded_from_snapshot (test_cli.CLITests.test_unknown_label_persists_but_is_excluded_from_snapshot) ... ok
+test_csv_shape_and_size (test_storage.StorageTests.test_csv_shape_and_size) ... ok
+test_csv_success_preserves_multiline (test_storage.StorageTests.test_csv_success_preserves_multiline) ... ok
+test_database_conflict_rolls_back_batch (test_storage.StorageTests.test_database_conflict_rolls_back_batch) ... ok
+test_date_format_is_strict (test_storage.StorageTests.test_date_format_is_strict) ... ok
+test_duplicate_does_not_replace (test_storage.StorageTests.test_duplicate_does_not_replace) ... ok
+test_email_persists_exact_fields (test_storage.StorageTests.test_email_persists_exact_fields) ... ok
+test_encoding_error_does_not_write (test_storage.StorageTests.test_encoding_error_does_not_write) ... ok
+test_reject_extra_header_without_writes (test_storage.StorageTests.test_reject_extra_header_without_writes) ... ok
+test_required_fields_and_unknown_label (test_storage.StorageTests.test_required_fields_and_unknown_label) ... ok
+test_sample_url_csv_type_inference (test_storage.StorageTests.test_sample_url_csv_type_inference) ... ok
+test_sql_injection_is_text (test_storage.StorageTests.test_sql_injection_is_text) ... ok
+test_unknown_label_is_recorded_but_not_negative (test_storage.StorageTests.test_unknown_label_is_recorded_but_not_negative) ... ok
+test_url_persists (test_storage.StorageTests.test_url_persists) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 1.280s
+
+OK

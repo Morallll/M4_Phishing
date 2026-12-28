@@ -1,0 +1,76 @@
+{
+  "snapshot_version": "demo-2811952",
+  "generated_at_utc": "2026-12-28T13:46:37.014839+00:00",
+  "source": "SQLite samples that passed write validation",
+  "rules": {
+    "file": "QUY_UOC_NHAN.md",
+    "path": "/workspace/scratch/c9ed320bb8f6/project/docs/QUY_UOC_NHAN.md",
+    "bytes": 3587,
+    "sha256": "ad85174bc1035f365469824996512b08eee2a2f65b6999b61524930bb569c1dc",
+    "version": "1.0",
+    "label_mapping_used": {
+      "lua_dao": 1,
+      "thuong": 0,
+      "phishing": 1,
+      "benign": 0
+    },
+    "unknown_label_policy": "reject"
+  },
+  "excludes_unknown_labels": true,
+  "excluded_ids": [],
+  "files": {
+    "email_snapshot.csv": {
+      "sha256": "1106089e7d97ea908197d91406232e4054f8d030fe16afbf5ab8df9158feccb5",
+      "rows": 1,
+      "bytes": 296
+    },
+    "url_snapshot.csv": {
+      "sha256": "84f2bc667aec83bb985905f4500239872e08457229e0db0a95367a494ab0d4a0",
+      "rows": 1,
+      "bytes": 230
+    },
+    "QUY_UOC_NHAN.md": {
+      "sha256": "ad85174bc1035f365469824996512b08eee2a2f65b6999b61524930bb569c1dc",
+      "bytes": 3587
+    }
+  },
+  "channels": {
+    "email": {
+      "n": 1,
+      "labels": {
+        "lua_dao": 0,
+        "thuong": 1
+      },
+      "ids": [
+        "DEMO-EMAIL"
+      ],
+      "group_column": "ma_khuon_mau",
+      "groups": [
+        "H-DEMO"
+      ],
+      "missing_group_ids": [],
+      "evaluation_ready_not_verified": true
+    },
+    "url": {
+      "n": 1,
+      "labels": {
+        "lua_dao": 0,
+        "thuong": 1
+      },
+      "ids": [
+        "DEMO-URL"
+      ],
+      "group_column": "ma_nhom",
+      "groups": [
+        "UG-example"
+      ],
+      "missing_group_ids": [],
+      "evaluation_ready_not_verified": true
+    }
+  },
+  "limitations": [
+    "Chưa chia train/test hoặc xác nhận đủ nhóm và hai nhãn mỗi phía.",
+    "CSV là bản xuất kho, chưa có rà nhãn độc lập; thiếu nguồn/nhóm cần bổ sung.",
+    "Dữ liệu thử nghiệm mô phỏng phải được phân biệt khi đưa vào đánh giá."
+  ]
+}

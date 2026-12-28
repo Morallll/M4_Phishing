@@ -1,0 +1,21 @@
+{
+  "generated_at_utc": "2026-12-28T13:46:36.636680+00:00",
+  "python": "3.12.16",
+  "all_data_synthetic": true,
+  "fixture_origin": "Ca UTF-8 giả lập tái dựng từ mô tả S01-S06 và thêm H05; không phải chạy nguyên byte tệp kiểm thử gốc bị lỗi bảng mã và tiêu đề phụ.",
+  "otp_enabled": true,
+  "FR01": [
+    {
+      "ma": "DEMO-E001",
+      "before": 0,
+      "after": 1,
+      "read_after_reopen_matches": true
+    },
+    {
+      "ma": "DEMO-U001",
+      "before": 1,
+      "after": 2,
+      "read_after_reopen_matches": true
+    }
+  ]
+}

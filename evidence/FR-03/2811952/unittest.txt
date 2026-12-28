@@ -1,0 +1,31 @@
+test_cli_model_directory_and_redacted_errors (test_evaluate.EvaluateTests.test_cli_model_directory_and_redacted_errors) ... ok
+test_empty_or_invalid_dataset_fails (test_evaluate.EvaluateTests.test_empty_or_invalid_dataset_fails) ... ok
+test_exact_custom_rules_name_and_hash_are_recorded (test_evaluate.EvaluateTests.test_exact_custom_rules_name_and_hash_are_recorded) ... ok
+test_malformed_rule_contract_fails (test_evaluate.EvaluateTests.test_malformed_rule_contract_fails) ... ok
+test_mapping_is_actually_loaded_from_rules (test_evaluate.EvaluateTests.test_mapping_is_actually_loaded_from_rules) ... ok
+test_model_scores_match_existing_python_reference (test_evaluate.EvaluateTests.test_model_scores_match_existing_python_reference) ... ok
+test_output_cannot_overwrite_input (test_evaluate.EvaluateTests.test_output_cannot_overwrite_input) ... ok
+test_temporary_file_does_not_collide_with_input (test_evaluate.EvaluateTests.test_temporary_file_does_not_collide_with_input) ... ok
+test_tied_scores_metrics_are_correct (test_evaluate.EvaluateTests.test_tied_scores_metrics_are_correct) ... ok
+test_unknown_label_fails_without_creating_output (test_evaluate.EvaluateTests.test_unknown_label_fails_without_creating_output) ... ok
+test_changed (test_fr03_mo_rong.TestForms.test_changed) ... ok
+test_constant_label (test_fr03_mo_rong.TestForms.test_constant_label) ... ok
+test_disagree (test_fr03_mo_rong.TestForms.test_disagree) ... ok
+test_duplicate (test_fr03_mo_rong.TestForms.test_duplicate) ... ok
+test_invalid_label (test_fr03_mo_rong.TestForms.test_invalid_label) ... ok
+test_missing (test_fr03_mo_rong.TestForms.test_missing) ... ok
+test_missing_reason (test_fr03_mo_rong.TestForms.test_missing_reason) ... ok
+test_reverse_order (test_fr03_mo_rong.TestForms.test_reverse_order) ... ok
+test_three_labels (test_fr03_mo_rong.TestForms.test_three_labels) ... ok
+test_agree_but_original_differs (test_review_fr03.TestReview.test_agree_but_original_differs) ... ok
+test_blind_and_quality (test_review_fr03.TestReview.test_blind_and_quality) ... ok
+test_changed_content (test_review_fr03.TestReview.test_changed_content) ... ok
+test_disagreement (test_review_fr03.TestReview.test_disagreement) ... ok
+test_no_overwrite (test_review_fr03.TestReview.test_no_overwrite) ... ok
+test_rules_changed (test_review_fr03.TestReview.test_rules_changed) ... ok
+test_unfilled (test_review_fr03.TestReview.test_unfilled) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.068s
+
+OK

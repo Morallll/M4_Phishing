@@ -1,0 +1,8 @@
+{
+  "tep": "email_ung_vien_mo_rong.csv",
+  "sha256": "b3a0a391e0d49e6f757478ecb8fad2c224dbe960014ff3009970c17990e4c7dc",
+  "so_mau": 298,
+  "canh_bao": 0,
+  "so_dong_ghi": 0,
+  "cach_chay": "Store.validate, OTP bật, nhãn tạm khong_chac, người gán tạm kiem_thu. Không lưu vào SQLite."
+}

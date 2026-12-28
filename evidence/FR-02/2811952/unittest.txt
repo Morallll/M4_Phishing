@@ -1,0 +1,15 @@
+test_sensitive_not_stored_and_not_echoed (test_cli.CLITests.test_sensitive_not_stored_and_not_echoed) ... ok
+test_filter_also_checks_title_and_metadata (test_storage.StorageTests.test_filter_also_checks_title_and_metadata) ... ok
+test_non_sensitive_s05_s06_h05 (test_storage.StorageTests.test_non_sensitive_s05_s06_h05) ... ok
+test_otp_policy_is_explicit (test_storage.StorageTests.test_otp_policy_is_explicit) ... ok
+test_sensitive_single_and_csv_no_storage (test_storage.StorageTests.test_sensitive_single_and_csv_no_storage) ... ok
+test_short_or_possessive_password_values_blocked (test_storage.StorageTests.test_short_or_possessive_password_values_blocked) ... ok
+test_unicode_equivalent_secrets_blocked (test_storage.StorageTests.test_unicode_equivalent_secrets_blocked) ... ok
+test_negative (test_s04.TestS04.test_negative) ... ok
+test_positive (test_s04.TestS04.test_positive) ... ok
+test_storage (test_s04.TestS04.test_storage) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.051s
+
+OK

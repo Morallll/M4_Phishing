@@ -1,0 +1,17 @@
+{
+  "tong_mau": 298,
+  "so_khuon": 62,
+  "phan_bo_Linh": {
+    "thuong": 146,
+    "lua_dao": 152
+  },
+  "so_ghi_chu": 10,
+  "nguon_nhan_Linh": "Phiếu có AI hỗ trợ",
+  "quy_uoc": "QUY_UOC_NHAN_DE_XUAT_v1.0.md",
+  "trang_thai": "Chờ phiếu Hậu",
+  "sha256": {
+    "email_ung_vien_mo_rong.csv": "b3a0a391e0d49e6f757478ecb8fad2c224dbe960014ff3009970c17990e4c7dc",
+    "phieu_Linh_mo_rong.csv": "7c17a99816934a3bfee59a6ae202b25c9692ba051e2462b8bf7874be6f93f723",
+    "QUY_UOC_NHAN_DE_XUAT_v1.0.md": "f50f4684cbc880765a76efe83ef1b40c314182f2b9019c5dac9225bf3ce4e41f"
+  }
+}

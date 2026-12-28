@@ -1,0 +1,127 @@
+{
+  "status": "completed",
+  "requirement": "FR-03",
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-28T13:46:37.075193+00:00",
+  "protocol": "demo_all_supplied_records_no_new_training_or_split",
+  "is_independent_generalization_benchmark": false,
+  "rules": {
+    "file": "QUY_UOC_NHAN.md",
+    "path": "/workspace/scratch/c9ed320bb8f6/project/evidence/FR-01/2811952/snapshot/QUY_UOC_NHAN.md",
+    "bytes": 3587,
+    "sha256": "ad85174bc1035f365469824996512b08eee2a2f65b6999b61524930bb569c1dc",
+    "version": "1.0",
+    "label_mapping_used": {
+      "lua_dao": 1,
+      "thuong": 0,
+      "phishing": 1,
+      "benign": 0
+    },
+    "unknown_label_policy": "reject"
+  },
+  "label_convention_file": "QUY_UOC_NHAN.md",
+  "label_convention_version": "1.0",
+  "label_convention_sha256": "ad85174bc1035f365469824996512b08eee2a2f65b6999b61524930bb569c1dc",
+  "models": {
+    "url": {
+      "file": "url-model.json",
+      "path": "/workspace/scratch/c9ed320bb8f6/project/models/url-model.json",
+      "bytes": 107827,
+      "sha256": "00c5021498b6e85796a0d0a0dff5e3d6d3f0514db36c65e97a697dd8cd193b12",
+      "kind": "HistGradientBoostingClassifier",
+      "version": "m4-demo-1.0",
+      "threshold_used": 0.2
+    },
+    "email": {
+      "file": "email-model.json",
+      "path": "/workspace/scratch/c9ed320bb8f6/project/models/email-model.json",
+      "bytes": 74955,
+      "sha256": "8db23108d3acc4146b968d2cbbb150801347ce68143708f6c72439e188eea7e7",
+      "kind": "TF-IDF + Logistic Regression",
+      "version": "m4-demo-1.0",
+      "threshold_used": 0.5
+    }
+  },
+  "limitations": [
+    "Đây là đánh giá demo trên dữ liệu được chỉ định, không phải benchmark độc lập; email_mau.csv và url_mau.csv gốc là dữ liệu giả lập.",
+    "Mô hình được nạp từ các tệp JSON có sẵn, không huấn luyện lại bằng hai CSV mẫu.",
+    "Không chia train/test mới; đánh giá tất cả bản ghi, gồm bản trùng và cùng khuôn.",
+    "Trong bộ URL mẫu gốc, URL thường chỉ có một nhóm; cần kiểm tra điều kiện chia nhóm với dữ liệu dùng thực tế.",
+    "Nhãn nguồn chưa được gán chéo độc lập; mô hình email cũ có lệch nguồn tạo so với nhãn.",
+    "Quy ước kỹ thuật chưa có xác nhận của nhóm hoặc giảng viên."
+  ],
+  "results": {
+    "email": {
+      "data": {
+        "file": "email_snapshot.csv",
+        "path": "/workspace/scratch/c9ed320bb8f6/project/evidence/FR-01/2811952/snapshot/email_snapshot.csv",
+        "bytes": 296,
+        "sha256": "1106089e7d97ea908197d91406232e4054f8d030fe16afbf5ab8df9158feccb5"
+      },
+      "labels": {
+        "thuong": 1
+      },
+      "group_column": "ma_khuon_mau",
+      "n_groups": 1,
+      "metrics": {
+        "n": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 1.0,
+        "pr_auc_average_precision": null,
+        "roc_auc": null,
+        "confusion_matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_order": [
+          "thuong=0",
+          "lua_dao=1"
+        ]
+      }
+    },
+    "url": {
+      "data": {
+        "file": "url_snapshot.csv",
+        "path": "/workspace/scratch/c9ed320bb8f6/project/evidence/FR-01/2811952/snapshot/url_snapshot.csv",
+        "bytes": 230,
+        "sha256": "84f2bc667aec83bb985905f4500239872e08457229e0db0a95367a494ab0d4a0"
+      },
+      "labels": {
+        "thuong": 1
+      },
+      "group_column": "ma_nhom",
+      "n_groups": 1,
+      "metrics": {
+        "n": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.0,
+        "pr_auc_average_precision": null,
+        "roc_auc": null,
+        "confusion_matrix": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "confusion_matrix_order": [
+          "thuong=0",
+          "lua_dao=1"
+        ]
+      }
+    }
+  }
+}

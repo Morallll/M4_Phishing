@@ -1,0 +1,67 @@
+python main.py --db demo.sqlite3 init
+{
+  "ok": true,
+  "database": "/workspace/scratch/c9ed320bb8f6/project/demo.sqlite3",
+  "count": 0,
+  "otp_enabled": true
+}
+python main.py --db demo.sqlite3 import-csv fixtures/email_demo.csv
+{
+  "ok": true,
+  "inserted": 1,
+  "count": 1
+}
+python main.py --db demo.sqlite3 import-csv fixtures/url_demo.csv
+{
+  "ok": true,
+  "inserted": 1,
+  "count": 2
+}
+python main.py --db demo.sqlite3 list
+{
+  "ok": true,
+  "total": 2,
+  "limit": 50,
+  "offset": 0,
+  "samples": [
+    {
+      "ma": "DEMO-EMAIL",
+      "loai": "email",
+      "tieu_de": "Thông báo hội thảo",
+      "noi_dung": "Hội thảo giả lập tại phòng A101.",
+      "url": "",
+      "nhan": "thuong",
+      "nguoi_gan": "terminal_demo",
+      "nguon": "tự soạn giả lập",
+      "ma_khuon_mau": "H-DEMO",
+      "ma_nhom": "",
+      "ngay_gan": "",
+      "created_at": "2026-12-28T13:46:36.825997+00:00",
+      "filter_policy_version": "1.0"
+    },
+    {
+      "ma": "DEMO-URL",
+      "loai": "url",
+      "tieu_de": "",
+      "noi_dung": "",
+      "url": "https://example.org/demo",
+      "nhan": "thuong",
+      "nguoi_gan": "terminal_demo",
+      "nguon": "",
+      "ma_khuon_mau": "",
+      "ma_nhom": "UG-example",
+      "ngay_gan": "",
+      "created_at": "2026-12-28T13:46:36.874874+00:00",
+      "filter_policy_version": "1.0"
+    }
+  ]
+}
+python main.py --db demo.sqlite3 snapshot --directory evidence/FR-01/2811952/snapshot --version demo-2811952 --rules docs/QUY_UOC_NHAN.md
+{
+  "ok": true,
+  "directory": "/workspace/scratch/c9ed320bb8f6/project/evidence/FR-01/2811952/snapshot",
+  "version": "demo-2811952",
+  "exported": 2,
+  "excluded_unknown": 0,
+  "manifest": "/workspace/scratch/c9ed320bb8f6/project/evidence/FR-01/2811952/snapshot/manifest.json"
+}

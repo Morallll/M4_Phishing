@@ -23,7 +23,14 @@ def sensitive_codes(text,otp_enabled=True):
     if re.search(r'\d{12,}',t):codes.append('ID_NUMBER')
     # Require assignment context: keyword alone and cautionary prose are not secrets.
     if re.search(r'\b(?:mat\s*khau|password|passwd|pwd)\b(?:\s+(?:cua\s+(?:toi|ban)|moi|hien\s*tai))?\s*(?::|=|\bla\b|\bis\b)\s*[\"\x27]?[^\s\"\x27,;<>]+',t):codes.append('PASSWORD_VALUE')
-    if otp_enabled and re.search(r'\b(?:otp|ma\s*(?:xac\s*thuc|xac\s*nhan))\b(?:\s+(?:cua\s+ban|la|is))?\s*[:=\-]?\s*\d{6}(?!\d)',t):codes.append('OTP_VALUE')
+    otp_pattern = (
+        r'\b(?:otp|ma\s*(?:xac\s*thuc|xac\s*nhan))\b'
+        r'(?:\s+cua\s+ban)?'
+        r'(?:\s+(?:la|is))?'
+        r'\s*[:=\-]?\s*\d{6}(?!\d)'
+    )
+    if otp_enabled and re.search(otp_pattern, t):
+        codes.append('OTP_VALUE')
     return codes
 
 FIELDS=['ma','loai','tieu_de','noi_dung','url','nhan','nguoi_gan','nguon','ma_khuon_mau','ma_nhom','ngay_gan']

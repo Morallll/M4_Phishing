@@ -1,0 +1,11 @@
+{
+  "tieu_chi": {
+    "cach": "leave-one-group-out",
+    "tieu_chi": "f1_lua_dao_gop",
+    "hoa_khi_bang": "don_gian_hon"
+  },
+  "da_chon": "E2",
+  "mo_ta": "TF-IDF word + char (3,5) + LR, văn bản gốc",
+  "f1_cv": 0.9147286821705426,
+  "so_nhom_train": 59
+}

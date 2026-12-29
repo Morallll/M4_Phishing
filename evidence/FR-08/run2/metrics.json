@@ -1,0 +1,37 @@
+{
+  "mo_hinh": "E2",
+  "mo_ta": "TF-IDF word + char (3,5) + LR, văn bản gốc",
+  "lop_duong": "lua_dao",
+  "thu_tu_lop_model": [
+    "lua_dao",
+    "thuong"
+  ],
+  "nguong": 0.5,
+  "so_mau_test": 95,
+  "so_nhom_test": 15,
+  "support": {
+    "thuong": 60,
+    "lua_dao": 35
+  },
+  "precision_lua_dao": 0.7777777777777778,
+  "recall_lua_dao": 1.0,
+  "f1_lua_dao": 0.8750000000000001,
+  "accuracy": 0.8947368421052632,
+  "confusion_matrix": {
+    "nhan": [
+      "lua_dao",
+      "thuong"
+    ],
+    "hang_la_nhan_that": [
+      [
+        35,
+        0
+      ],
+      [
+        10,
+        50
+      ]
+    ]
+  },
+  "ghi_chu": "precision/recall = None nghĩa là không xác định (mẫu số bằng 0)."
+}

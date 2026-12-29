@@ -2,10 +2,10 @@
 du_lieu: exports/v2_498/email_snapshot.csv
 cot_nhan: nhan
 cot_nhom: ma_khuon_mau
-lop_duong: lua_dao          # lớp dương khi tính precision/recall
+lop_duong: lua_dao # lớp dương khi tính precision/recall
 lop_am: thuong
 seed: 42
-test_size: 0.2              # giữ ~20% số NHÓM làm test (GroupShuffleSplit)
+test_size: 0.2 # giữ ~20% số NHÓM làm test (GroupShuffleSplit)
 mo_hinh:
   C: 1.0
   max_iter: 1000
@@ -14,10 +14,10 @@ mo_hinh:
   char_ngram: [3, 5]
   sublinear_tf: true
 chon_mo_hinh:
-  cach: leave-one-group-out   # chỉ trên TRAIN
-  tieu_chi: f1_lua_dao_gop    # F1 lớp lừa đảo trên dự đoán out-of-fold gộp
-  hoa_khi_bang: don_gian_hon  # thứ tự ưu tiên: E1 < E1u < E2 < E2u
+  cach: leave-one-group-out # chỉ trên TRAIN
+  tieu_chi: f1_lua_dao_gop # F1 lớp lừa đảo trên dự đoán out-of-fold gộp
+  hoa_khi_bang: don_gian_hon # thứ tự ưu tiên: E1 < E1u < E2 < E2u
 ung_dung:
-  bien_the: E1
+  bien_the: E2
   toi_da_dau_hieu: 3
   toi_da_ky_tu: 20000

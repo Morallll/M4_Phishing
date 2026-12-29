@@ -1,22 +1,22 @@
 {
-  "mo_hinh": "E1u",
-  "mo_ta": "TF-IDF word (1,2) + LR, tách từ underthesea",
+  "mo_hinh": "E2",
+  "mo_ta": "TF-IDF word + char (3,5) + LR, văn bản gốc",
   "lop_duong": "lua_dao",
   "thu_tu_lop_model": [
     "lua_dao",
     "thuong"
   ],
   "nguong": 0.5,
-  "so_mau_test": 30,
-  "so_nhom_test": 3,
+  "so_mau_test": 95,
+  "so_nhom_test": 15,
   "support": {
-    "lua_dao": 20,
-    "thuong": 10
+    "thuong": 60,
+    "lua_dao": 35
   },
-  "precision_lua_dao": 1.0,
+  "precision_lua_dao": 0.7777777777777778,
   "recall_lua_dao": 1.0,
-  "f1_lua_dao": 1.0,
-  "accuracy": 1.0,
+  "f1_lua_dao": 0.8750000000000001,
+  "accuracy": 0.8947368421052632,
   "confusion_matrix": {
     "nhan": [
       "lua_dao",
@@ -24,12 +24,12 @@
     ],
     "hang_la_nhan_that": [
       [
-        20,
+        35,
         0
       ],
       [
-        0,
-        10
+        10,
+        50
       ]
     ]
   },

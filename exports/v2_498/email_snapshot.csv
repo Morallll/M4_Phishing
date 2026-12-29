@@ -1,0 +1,832 @@
+﻿ma,loai,tieu_de,noi_dung,url,nhan,nguoi_gan,nguon,ma_khuon_mau,ma_nhom,ngay_gan,created_at,filter_policy_version
+E0001,email,[Khẩn] Tài khoản email sinh viên của bạn sắp bị khóa,"Chào Lan,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh trong 24 giờ tại http://truongdemo-edu.xyz/nhan-hoc-bong870 nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Phòng CNTT",,lua_dao,nhom_m4_soan,tự soạn,P01,,,2026-12-28T15:06:59.248792+00:00,1.0
+E0002,email,[Khẩn] Tài khoản email sinh viên của bạn sắp bị khóa,"Chào Nam,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh trong 24 giờ tại http://xn--trngdemo-vxa.info/xac-minh?tk=994 nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Phòng CNTT",,lua_dao,nhom_m4_soan,tự soạn,P01,,,2026-12-28T15:06:59.248907+00:00,1.0
+E0003,email,[Khẩn] Tài khoản email sinh viên của bạn sắp bị khóa,"Chào Giang,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh trong 24 giờ tại https://xac-thuc-taikhoan.click/nhan-hoc-bong nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Phòng CNTT",,lua_dao,nhom_m4_soan,tự soạn,P01,,,2026-12-28T15:06:59.249026+00:00,1.0
+E0004,email,[Khẩn] Tài khoản email sinh viên của bạn sắp bị khóa,"Chào Trang,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh trong 24 giờ tại https://hocbong-sv2026.online/thanh-toan978 nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Phòng CNTT",,lua_dao,nhom_m4_soan,tự soạn,P01,,,2026-12-28T15:06:59.249114+00:00,1.0
+E0005,email,[Khẩn] Tài khoản email sinh viên của bạn sắp bị khóa,"Chào Châu,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh trong 24 giờ tại http://truongdemo-edu.xyz/thanh-toan nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Phòng CNTT",,lua_dao,nhom_m4_soan,tự soạn,P01,,,2026-12-28T15:06:59.249196+00:00,1.0
+E0006,email,[Khẩn] Tài khoản email sinh viên của bạn sắp bị khóa,"Chào Sơn,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh trong 24 giờ tại http://xn--trngdemo-vxa.info/login.php780 nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Phòng CNTT",,lua_dao,nhom_m4_soan,tự soạn,P01,,,2026-12-28T15:06:59.249277+00:00,1.0
+E0007,email,[Khẩn] Tài khoản email sinh viên của bạn sắp bị khóa,"Chào Yến,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh trong 24 giờ tại http://truong-dem0-xacminh.top/verify677 nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Phòng CNTT",,lua_dao,nhom_m4_soan,tự soạn,P01,,,2026-12-28T15:06:59.249423+00:00,1.0
+E0008,email,[Khẩn] Tài khoản email sinh viên của bạn sắp bị khóa,"Chào Sơn,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh trong 24 giờ tại http://xn--trngdemo-vxa.info/xac-minh?tk= nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Phòng CNTT",,lua_dao,nhom_m4_soan,tự soạn,P01,,,2026-12-28T15:06:59.249503+00:00,1.0
+E0009,email,[Khẩn] Tài khoản email sinh viên của bạn sắp bị khóa,"Chào Hải,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh trong 24 giờ tại https://203.0.113.45/dang-nhap503 nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Phòng CNTT",,lua_dao,nhom_m4_soan,tự soạn,P01,,,2026-12-28T15:06:59.249619+00:00,1.0
+E0010,email,[Khẩn] Tài khoản email sinh viên của bạn sắp bị khóa,"Chào Sơn,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh trong 24 giờ tại https://truong-dem0-xacminh.top/thanh-toan656 nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Phòng CNTT",,lua_dao,nhom_m4_soan,tự soạn,P01,,,2026-12-28T15:06:59.249700+00:00,1.0
+E0011,email,Thông báo nhận học bổng khuyến khích học kỳ 1,"Chúc mừng Bình được xét học bổng 3.200.000 đồng. Để nhận, vui lòng điền số tài khoản và mật khẩu ngân hàng tại http://hocbong-sv2026.online/xac-minh?tk=662 trước 17h hôm nay.",,lua_dao,nhom_m4_soan,tự soạn,P02,,,2026-12-28T15:06:59.249804+00:00,1.0
+E0012,email,Thông báo nhận học bổng khuyến khích học kỳ 1,"Chúc mừng Quyên được xét học bổng 5.200.000 đồng. Để nhận, vui lòng điền số tài khoản và mật khẩu ngân hàng tại https://203.0.113.45/xac-minh?tk=864 trước 17h hôm nay.",,lua_dao,nhom_m4_soan,tự soạn,P02,,,2026-12-28T15:06:59.249887+00:00,1.0
+E0013,email,Thông báo nhận học bổng khuyến khích học kỳ 1,"Chúc mừng Quân được xét học bổng 8.300.000 đồng. Để nhận, vui lòng điền số tài khoản và mật khẩu ngân hàng tại https://hocbong-sv2026.online/verify trước 17h hôm nay.",,lua_dao,nhom_m4_soan,tự soạn,P02,,,2026-12-28T15:06:59.249980+00:00,1.0
+E0014,email,Thông báo nhận học bổng khuyến khích học kỳ 1,"Chúc mừng Nhi được xét học bổng 9.600.000 đồng. Để nhận, vui lòng điền số tài khoản và mật khẩu ngân hàng tại http://truongdemo-edu.xyz/xac-minh?tk=520 trước 17h hôm nay.",,lua_dao,nhom_m4_soan,tự soạn,P02,,,2026-12-28T15:06:59.250059+00:00,1.0
+E0015,email,Thông báo nhận học bổng khuyến khích học kỳ 1,"Chúc mừng Trang được xét học bổng 3.600.000 đồng. Để nhận, vui lòng điền số tài khoản và mật khẩu ngân hàng tại http://xn--trngdemo-vxa.info/thanh-toan250 trước 17h hôm nay.",,lua_dao,nhom_m4_soan,tự soạn,P02,,,2026-12-28T15:06:59.250135+00:00,1.0
+E0016,email,Thông báo nhận học bổng khuyến khích học kỳ 1,"Chúc mừng Nam được xét học bổng 6.000.000 đồng. Để nhận, vui lòng điền số tài khoản và mật khẩu ngân hàng tại https://xn--trngdemo-vxa.info/login.php903 trước 17h hôm nay.",,lua_dao,nhom_m4_soan,tự soạn,P02,,,2026-12-28T15:06:59.250209+00:00,1.0
+E0017,email,Thông báo nhận học bổng khuyến khích học kỳ 1,"Chúc mừng Nga được xét học bổng 4.800.000 đồng. Để nhận, vui lòng điền số tài khoản và mật khẩu ngân hàng tại https://hocbong-sv2026.online/verify262 trước 17h hôm nay.",,lua_dao,nhom_m4_soan,tự soạn,P02,,,2026-12-28T15:06:59.250283+00:00,1.0
+E0018,email,Thông báo nhận học bổng khuyến khích học kỳ 1,"Chúc mừng Nam được xét học bổng 4.700.000 đồng. Để nhận, vui lòng điền số tài khoản và mật khẩu ngân hàng tại https://xn--trngdemo-vxa.info/thanh-toan trước 17h hôm nay.",,lua_dao,nhom_m4_soan,tự soạn,P02,,,2026-12-28T15:06:59.250355+00:00,1.0
+E0019,email,Thông báo nhận học bổng khuyến khích học kỳ 1,"Chúc mừng Hà được xét học bổng 7.800.000 đồng. Để nhận, vui lòng điền số tài khoản và mật khẩu ngân hàng tại http://hocbong-sv2026.online/nhan-hoc-bong trước 17h hôm nay.",,lua_dao,nhom_m4_soan,tự soạn,P02,,,2026-12-28T15:06:59.250430+00:00,1.0
+E0020,email,Thông báo nhận học bổng khuyến khích học kỳ 1,"Chúc mừng Huy được xét học bổng 6.200.000 đồng. Để nhận, vui lòng điền số tài khoản và mật khẩu ngân hàng tại http://203.0.113.45/verify trước 17h hôm nay.",,lua_dao,nhom_m4_soan,tự soạn,P02,,,2026-12-28T15:06:59.250730+00:00,1.0
+E0021,email,Cập nhật học phí — tránh bị hủy đăng ký học phần,Bạn Sơn còn nợ học phí 9.500.000 đồng. Thanh toán ngay qua liên kết http://truong-dem0-xacminh.top/verify747 để không bị hủy kết quả đăng ký.,,lua_dao,nhom_m4_soan,tự soạn,P03,,,2026-12-28T15:06:59.250815+00:00,1.0
+E0022,email,Cập nhật học phí — tránh bị hủy đăng ký học phần,Bạn Lan còn nợ học phí 4.100.000 đồng. Thanh toán ngay qua liên kết https://truongdemo-edu.xyz/xac-minh?tk=570 để không bị hủy kết quả đăng ký.,,lua_dao,nhom_m4_soan,tự soạn,P03,,,2026-12-28T15:06:59.250887+00:00,1.0
+E0023,email,Cập nhật học phí — tránh bị hủy đăng ký học phần,Bạn Châu còn nợ học phí 9.500.000 đồng. Thanh toán ngay qua liên kết https://xn--trngdemo-vxa.info/login.php để không bị hủy kết quả đăng ký.,,lua_dao,nhom_m4_soan,tự soạn,P03,,,2026-12-28T15:06:59.251042+00:00,1.0
+E0024,email,Cập nhật học phí — tránh bị hủy đăng ký học phần,Bạn Tâm còn nợ học phí 7.400.000 đồng. Thanh toán ngay qua liên kết https://truongdemo-edu.xyz/thanh-toan để không bị hủy kết quả đăng ký.,,lua_dao,nhom_m4_soan,tự soạn,P03,,,2026-12-28T15:06:59.251116+00:00,1.0
+E0025,email,Cập nhật học phí — tránh bị hủy đăng ký học phần,Bạn Nam còn nợ học phí 4.200.000 đồng. Thanh toán ngay qua liên kết http://truong-dem0-xacminh.top/login.php để không bị hủy kết quả đăng ký.,,lua_dao,nhom_m4_soan,tự soạn,P03,,,2026-12-28T15:06:59.251183+00:00,1.0
+E0026,email,Cập nhật học phí — tránh bị hủy đăng ký học phần,Bạn Quân còn nợ học phí 2.200.000 đồng. Thanh toán ngay qua liên kết https://xn--trngdemo-vxa.info/verify để không bị hủy kết quả đăng ký.,,lua_dao,nhom_m4_soan,tự soạn,P03,,,2026-12-28T15:06:59.251250+00:00,1.0
+E0027,email,Cập nhật học phí — tránh bị hủy đăng ký học phần,Bạn Long còn nợ học phí 5.400.000 đồng. Thanh toán ngay qua liên kết https://xn--trngdemo-vxa.info/nhan-hoc-bong để không bị hủy kết quả đăng ký.,,lua_dao,nhom_m4_soan,tự soạn,P03,,,2026-12-28T15:06:59.251318+00:00,1.0
+E0028,email,Cập nhật học phí — tránh bị hủy đăng ký học phần,Bạn My còn nợ học phí 3.600.000 đồng. Thanh toán ngay qua liên kết http://truongdemo-edu.xyz/nhan-hoc-bong để không bị hủy kết quả đăng ký.,,lua_dao,nhom_m4_soan,tự soạn,P03,,,2026-12-28T15:06:59.251384+00:00,1.0
+E0029,email,Cập nhật học phí — tránh bị hủy đăng ký học phần,Bạn Giang còn nợ học phí 7.100.000 đồng. Thanh toán ngay qua liên kết https://truongdemo-edu.xyz/thanh-toan983 để không bị hủy kết quả đăng ký.,,lua_dao,nhom_m4_soan,tự soạn,P03,,,2026-12-28T15:06:59.251454+00:00,1.0
+E0030,email,Cập nhật học phí — tránh bị hủy đăng ký học phần,Bạn My còn nợ học phí 9.200.000 đồng. Thanh toán ngay qua liên kết https://truong-dem0-xacminh.top/xac-minh?tk=265 để không bị hủy kết quả đăng ký.,,lua_dao,nhom_m4_soan,tự soạn,P03,,,2026-12-28T15:06:59.251562+00:00,1.0
+E0031,email,Việc làm thêm cho sinh viên — thu nhập 500k/ngày,"Chào Châu, công việc đơn giản tại nhà, chỉ cần chuyển khoản phí giữ chỗ 7.400.000 đồng qua https://203.0.113.45/nhan-hoc-bong. Số lượng có hạn!",,lua_dao,nhom_m4_soan,tự soạn,P04,,,2026-12-28T15:06:59.251637+00:00,1.0
+E0032,email,Việc làm thêm cho sinh viên — thu nhập 500k/ngày,"Chào Quyên, công việc đơn giản tại nhà, chỉ cần chuyển khoản phí giữ chỗ 3.300.000 đồng qua http://203.0.113.45/dang-nhap. Số lượng có hạn!",,lua_dao,nhom_m4_soan,tự soạn,P04,,,2026-12-28T15:06:59.251712+00:00,1.0
+E0033,email,Việc làm thêm cho sinh viên — thu nhập 500k/ngày,"Chào Mai, công việc đơn giản tại nhà, chỉ cần chuyển khoản phí giữ chỗ 3.000.000 đồng qua https://xn--trngdemo-vxa.info/dang-nhap589. Số lượng có hạn!",,lua_dao,nhom_m4_soan,tự soạn,P04,,,2026-12-28T15:06:59.251785+00:00,1.0
+E0034,email,Việc làm thêm cho sinh viên — thu nhập 500k/ngày,"Chào Vy, công việc đơn giản tại nhà, chỉ cần chuyển khoản phí giữ chỗ 9.200.000 đồng qua http://xn--trngdemo-vxa.info/verify809. Số lượng có hạn!",,lua_dao,nhom_m4_soan,tự soạn,P04,,,2026-12-28T15:06:59.251856+00:00,1.0
+E0035,email,Việc làm thêm cho sinh viên — thu nhập 500k/ngày,"Chào Hiếu, công việc đơn giản tại nhà, chỉ cần chuyển khoản phí giữ chỗ 5.700.000 đồng qua http://truongdemo-edu.xyz/xac-minh?tk=855. Số lượng có hạn!",,lua_dao,nhom_m4_soan,tự soạn,P04,,,2026-12-28T15:06:59.251954+00:00,1.0
+E0036,email,Việc làm thêm cho sinh viên — thu nhập 500k/ngày,"Chào Huy, công việc đơn giản tại nhà, chỉ cần chuyển khoản phí giữ chỗ 2.900.000 đồng qua https://hocbong-sv2026.online/login.php998. Số lượng có hạn!",,lua_dao,nhom_m4_soan,tự soạn,P04,,,2026-12-28T15:06:59.252026+00:00,1.0
+E0037,email,Việc làm thêm cho sinh viên — thu nhập 500k/ngày,"Chào Yến, công việc đơn giản tại nhà, chỉ cần chuyển khoản phí giữ chỗ 4.100.000 đồng qua https://xac-thuc-taikhoan.click/nhan-hoc-bong. Số lượng có hạn!",,lua_dao,nhom_m4_soan,tự soạn,P04,,,2026-12-28T15:06:59.252113+00:00,1.0
+E0038,email,Việc làm thêm cho sinh viên — thu nhập 500k/ngày,"Chào Lan, công việc đơn giản tại nhà, chỉ cần chuyển khoản phí giữ chỗ 6.700.000 đồng qua http://hocbong-sv2026.online/nhan-hoc-bong. Số lượng có hạn!",,lua_dao,nhom_m4_soan,tự soạn,P04,,,2026-12-28T15:06:59.252199+00:00,1.0
+E0039,email,Việc làm thêm cho sinh viên — thu nhập 500k/ngày,"Chào Hòa, công việc đơn giản tại nhà, chỉ cần chuyển khoản phí giữ chỗ 6.500.000 đồng qua http://xac-thuc-taikhoan.click/thanh-toan. Số lượng có hạn!",,lua_dao,nhom_m4_soan,tự soạn,P04,,,2026-12-28T15:06:59.252288+00:00,1.0
+E0040,email,Việc làm thêm cho sinh viên — thu nhập 500k/ngày,"Chào Quân, công việc đơn giản tại nhà, chỉ cần chuyển khoản phí giữ chỗ 1.600.000 đồng qua https://xn--trngdemo-vxa.info/dang-nhap. Số lượng có hạn!",,lua_dao,nhom_m4_soan,tự soạn,P04,,,2026-12-28T15:06:59.252377+00:00,1.0
+E0041,email,Hộp thư của bạn đã đầy,"Dung lượng hộp thư Trí đã đạt 99%. Bấm https://truong-dem0-xacminh.top/login.php để nâng cấp miễn phí, đăng nhập bằng tài khoản trường.",,lua_dao,nhom_m4_soan,tự soạn,P05,,,2026-12-28T15:06:59.252461+00:00,1.0
+E0042,email,Hộp thư của bạn đã đầy,"Dung lượng hộp thư Nga đã đạt 99%. Bấm https://xac-thuc-taikhoan.click/dang-nhap798 để nâng cấp miễn phí, đăng nhập bằng tài khoản trường.",,lua_dao,nhom_m4_soan,tự soạn,P05,,,2026-12-28T15:06:59.252553+00:00,1.0
+E0043,email,Hộp thư của bạn đã đầy,"Dung lượng hộp thư Thảo đã đạt 99%. Bấm http://xac-thuc-taikhoan.click/nhan-hoc-bong802 để nâng cấp miễn phí, đăng nhập bằng tài khoản trường.",,lua_dao,nhom_m4_soan,tự soạn,P05,,,2026-12-28T15:06:59.252688+00:00,1.0
+E0044,email,Hộp thư của bạn đã đầy,"Dung lượng hộp thư Tâm đã đạt 99%. Bấm http://hocbong-sv2026.online/nhan-hoc-bong để nâng cấp miễn phí, đăng nhập bằng tài khoản trường.",,lua_dao,nhom_m4_soan,tự soạn,P05,,,2026-12-28T15:06:59.252756+00:00,1.0
+E0045,email,Hộp thư của bạn đã đầy,"Dung lượng hộp thư Linh đã đạt 99%. Bấm http://203.0.113.45/nhan-hoc-bong để nâng cấp miễn phí, đăng nhập bằng tài khoản trường.",,lua_dao,nhom_m4_soan,tự soạn,P05,,,2026-12-28T15:06:59.252817+00:00,1.0
+E0046,email,Hộp thư của bạn đã đầy,"Dung lượng hộp thư Trí đã đạt 99%. Bấm https://truongdemo-edu.xyz/login.php892 để nâng cấp miễn phí, đăng nhập bằng tài khoản trường.",,lua_dao,nhom_m4_soan,tự soạn,P05,,,2026-12-28T15:06:59.252878+00:00,1.0
+E0047,email,Hộp thư của bạn đã đầy,"Dung lượng hộp thư Trang đã đạt 99%. Bấm http://truong-dem0-xacminh.top/login.php387 để nâng cấp miễn phí, đăng nhập bằng tài khoản trường.",,lua_dao,nhom_m4_soan,tự soạn,P05,,,2026-12-28T15:06:59.252941+00:00,1.0
+E0048,email,Hộp thư của bạn đã đầy,"Dung lượng hộp thư Hiếu đã đạt 99%. Bấm http://truongdemo-edu.xyz/login.php để nâng cấp miễn phí, đăng nhập bằng tài khoản trường.",,lua_dao,nhom_m4_soan,tự soạn,P05,,,2026-12-28T15:06:59.253001+00:00,1.0
+E0049,email,Hộp thư của bạn đã đầy,"Dung lượng hộp thư Sơn đã đạt 99%. Bấm https://hocbong-sv2026.online/nhan-hoc-bong691 để nâng cấp miễn phí, đăng nhập bằng tài khoản trường.",,lua_dao,nhom_m4_soan,tự soạn,P05,,,2026-12-28T15:06:59.253084+00:00,1.0
+E0050,email,Hộp thư của bạn đã đầy,"Dung lượng hộp thư My đã đạt 99%. Bấm https://xac-thuc-taikhoan.click/xac-minh?tk= để nâng cấp miễn phí, đăng nhập bằng tài khoản trường.",,lua_dao,nhom_m4_soan,tự soạn,P05,,,2026-12-28T15:06:59.253161+00:00,1.0
+E0051,email,Xác nhận lịch thi cuối kỳ,"My vui lòng đăng nhập https://truongdemo-edu.xyz/login.php để xác nhận lịch thi, nếu không sẽ bị cấm thi.",,lua_dao,nhom_m4_soan,tự soạn,P06,,,2026-12-28T15:06:59.253218+00:00,1.0
+E0052,email,Xác nhận lịch thi cuối kỳ,"Hòa vui lòng đăng nhập http://203.0.113.45/verify để xác nhận lịch thi, nếu không sẽ bị cấm thi.",,lua_dao,nhom_m4_soan,tự soạn,P06,,,2026-12-28T15:06:59.253272+00:00,1.0
+E0053,email,Xác nhận lịch thi cuối kỳ,"Linh vui lòng đăng nhập http://xac-thuc-taikhoan.click/thanh-toan để xác nhận lịch thi, nếu không sẽ bị cấm thi.",,lua_dao,nhom_m4_soan,tự soạn,P06,,,2026-12-28T15:06:59.253936+00:00,1.0
+E0054,email,Xác nhận lịch thi cuối kỳ,"Hà vui lòng đăng nhập http://xac-thuc-taikhoan.click/nhan-hoc-bong568 để xác nhận lịch thi, nếu không sẽ bị cấm thi.",,lua_dao,nhom_m4_soan,tự soạn,P06,,,2026-12-28T15:06:59.254021+00:00,1.0
+E0055,email,Xác nhận lịch thi cuối kỳ,"Thảo vui lòng đăng nhập https://203.0.113.45/xac-minh?tk=750 để xác nhận lịch thi, nếu không sẽ bị cấm thi.",,lua_dao,nhom_m4_soan,tự soạn,P06,,,2026-12-28T15:06:59.254094+00:00,1.0
+E0056,email,Xác nhận lịch thi cuối kỳ,"Nga vui lòng đăng nhập http://truongdemo-edu.xyz/verify để xác nhận lịch thi, nếu không sẽ bị cấm thi.",,lua_dao,nhom_m4_soan,tự soạn,P06,,,2026-12-28T15:06:59.254148+00:00,1.0
+E0057,email,Xác nhận lịch thi cuối kỳ,"Hà vui lòng đăng nhập https://xac-thuc-taikhoan.click/nhan-hoc-bong438 để xác nhận lịch thi, nếu không sẽ bị cấm thi.",,lua_dao,nhom_m4_soan,tự soạn,P06,,,2026-12-28T15:06:59.254204+00:00,1.0
+E0058,email,Xác nhận lịch thi cuối kỳ,"Trang vui lòng đăng nhập https://203.0.113.45/verify để xác nhận lịch thi, nếu không sẽ bị cấm thi.",,lua_dao,nhom_m4_soan,tự soạn,P06,,,2026-12-28T15:06:59.254256+00:00,1.0
+E0059,email,Xác nhận lịch thi cuối kỳ,"Mai vui lòng đăng nhập http://hocbong-sv2026.online/xac-minh?tk= để xác nhận lịch thi, nếu không sẽ bị cấm thi.",,lua_dao,nhom_m4_soan,tự soạn,P06,,,2026-12-28T15:06:59.254311+00:00,1.0
+E0060,email,Xác nhận lịch thi cuối kỳ,"Huy vui lòng đăng nhập https://hocbong-sv2026.online/verify để xác nhận lịch thi, nếu không sẽ bị cấm thi.",,lua_dao,nhom_m4_soan,tự soạn,P06,,,2026-12-28T15:06:59.254381+00:00,1.0
+E0061,email,Thông báo lịch học bù môn Mạng máy tính,"Chào Nhi,
+Lớp học bù vào thứ Bảy tuần này tại phòng B.204. Chi tiết xem trên cổng thông tin https://truong-demo.edu.vn/sinh-vien/278.
+Giảng viên bộ môn",,thuong,nhom_m4_soan,tự soạn,H01,,,2026-12-28T15:06:59.254476+00:00,1.0
+E0062,email,Thông báo lịch học bù môn Mạng máy tính,"Chào Linh,
+Lớp học bù vào thứ Bảy tuần này tại phòng B.204. Chi tiết xem trên cổng thông tin https://truong-demo.edu.vn/sinh-vien/18.
+Giảng viên bộ môn",,thuong,nhom_m4_soan,tự soạn,H01,,,2026-12-28T15:06:59.254592+00:00,1.0
+E0063,email,Thông báo lịch học bù môn Mạng máy tính,"Chào My,
+Lớp học bù vào thứ Bảy tuần này tại phòng B.204. Chi tiết xem trên cổng thông tin https://truong-demo.edu.vn/thong-bao/294.
+Giảng viên bộ môn",,thuong,nhom_m4_soan,tự soạn,H01,,,2026-12-28T15:06:59.254660+00:00,1.0
+E0064,email,Thông báo lịch học bù môn Mạng máy tính,"Chào Hà,
+Lớp học bù vào thứ Bảy tuần này tại phòng B.204. Chi tiết xem trên cổng thông tin https://truong-demo.edu.vn/su-kien/4.
+Giảng viên bộ môn",,thuong,nhom_m4_soan,tự soạn,H01,,,2026-12-28T15:06:59.254725+00:00,1.0
+E0065,email,Thông báo lịch học bù môn Mạng máy tính,"Chào Phúc,
+Lớp học bù vào thứ Bảy tuần này tại phòng B.204. Chi tiết xem trên cổng thông tin https://truong-demo.edu.vn/sinh-vien/255.
+Giảng viên bộ môn",,thuong,nhom_m4_soan,tự soạn,H01,,,2026-12-28T15:06:59.254791+00:00,1.0
+E0066,email,Thông báo lịch học bù môn Mạng máy tính,"Chào Mai,
+Lớp học bù vào thứ Bảy tuần này tại phòng B.204. Chi tiết xem trên cổng thông tin https://truong-demo.edu.vn/sinh-vien/345.
+Giảng viên bộ môn",,thuong,nhom_m4_soan,tự soạn,H01,,,2026-12-28T15:06:59.254855+00:00,1.0
+E0067,email,Thông báo lịch học bù môn Mạng máy tính,"Chào Khoa,
+Lớp học bù vào thứ Bảy tuần này tại phòng B.204. Chi tiết xem trên cổng thông tin https://truong-demo.edu.vn/su-kien/392.
+Giảng viên bộ môn",,thuong,nhom_m4_soan,tự soạn,H01,,,2026-12-28T15:06:59.254920+00:00,1.0
+E0068,email,Thông báo lịch học bù môn Mạng máy tính,"Chào Nga,
+Lớp học bù vào thứ Bảy tuần này tại phòng B.204. Chi tiết xem trên cổng thông tin https://truong-demo.edu.vn/sinh-vien/299.
+Giảng viên bộ môn",,thuong,nhom_m4_soan,tự soạn,H01,,,2026-12-28T15:06:59.255125+00:00,1.0
+E0069,email,Thông báo lịch học bù môn Mạng máy tính,"Chào Thảo,
+Lớp học bù vào thứ Bảy tuần này tại phòng B.204. Chi tiết xem trên cổng thông tin https://truong-demo.edu.vn/su-kien/117.
+Giảng viên bộ môn",,thuong,nhom_m4_soan,tự soạn,H01,,,2026-12-28T15:06:59.255196+00:00,1.0
+E0070,email,Thông báo lịch học bù môn Mạng máy tính,"Chào Phúc,
+Lớp học bù vào thứ Bảy tuần này tại phòng B.204. Chi tiết xem trên cổng thông tin https://truong-demo.edu.vn/su-kien/213.
+Giảng viên bộ môn",,thuong,nhom_m4_soan,tự soạn,H01,,,2026-12-28T15:06:59.255278+00:00,1.0
+E0071,email,Kết quả xét học bổng học kỳ 1,Danh sách sinh viên được xét học bổng đã đăng tại https://truong-demo.edu.vn/thong-bao/188. Sinh viên không cần cung cấp thông tin tài khoản qua email.,,thuong,nhom_m4_soan,tự soạn,H02,,,2026-12-28T15:06:59.255348+00:00,1.0
+E0072,email,Kết quả xét học bổng học kỳ 1,Danh sách sinh viên được xét học bổng đã đăng tại https://truong-demo.edu.vn/su-kien/242. Sinh viên không cần cung cấp thông tin tài khoản qua email.,,thuong,nhom_m4_soan,tự soạn,H02,,,2026-12-28T15:06:59.255413+00:00,1.0
+E0073,email,Kết quả xét học bổng học kỳ 1,Danh sách sinh viên được xét học bổng đã đăng tại https://truong-demo.edu.vn/su-kien/416. Sinh viên không cần cung cấp thông tin tài khoản qua email.,,thuong,nhom_m4_soan,tự soạn,H02,,,2026-12-28T15:06:59.255476+00:00,1.0
+E0074,email,Kết quả xét học bổng học kỳ 1,Danh sách sinh viên được xét học bổng đã đăng tại https://truong-demo.edu.vn/su-kien/94. Sinh viên không cần cung cấp thông tin tài khoản qua email.,,thuong,nhom_m4_soan,tự soạn,H02,,,2026-12-28T15:06:59.255565+00:00,1.0
+E0075,email,Kết quả xét học bổng học kỳ 1,Danh sách sinh viên được xét học bổng đã đăng tại https://truong-demo.edu.vn/su-kien/444. Sinh viên không cần cung cấp thông tin tài khoản qua email.,,thuong,nhom_m4_soan,tự soạn,H02,,,2026-12-28T15:06:59.255630+00:00,1.0
+E0076,email,Kết quả xét học bổng học kỳ 1,Danh sách sinh viên được xét học bổng đã đăng tại https://truong-demo.edu.vn/thong-bao/52. Sinh viên không cần cung cấp thông tin tài khoản qua email.,,thuong,nhom_m4_soan,tự soạn,H02,,,2026-12-28T15:06:59.255713+00:00,1.0
+E0077,email,Kết quả xét học bổng học kỳ 1,Danh sách sinh viên được xét học bổng đã đăng tại https://truong-demo.edu.vn/su-kien/68. Sinh viên không cần cung cấp thông tin tài khoản qua email.,,thuong,nhom_m4_soan,tự soạn,H02,,,2026-12-28T15:06:59.255777+00:00,1.0
+E0078,email,Kết quả xét học bổng học kỳ 1,Danh sách sinh viên được xét học bổng đã đăng tại https://truong-demo.edu.vn/thong-bao/281. Sinh viên không cần cung cấp thông tin tài khoản qua email.,,thuong,nhom_m4_soan,tự soạn,H02,,,2026-12-28T15:06:59.255844+00:00,1.0
+E0079,email,Kết quả xét học bổng học kỳ 1,Danh sách sinh viên được xét học bổng đã đăng tại https://truong-demo.edu.vn/thong-bao/482. Sinh viên không cần cung cấp thông tin tài khoản qua email.,,thuong,nhom_m4_soan,tự soạn,H02,,,2026-12-28T15:06:59.255926+00:00,1.0
+E0080,email,Kết quả xét học bổng học kỳ 1,Danh sách sinh viên được xét học bổng đã đăng tại https://truong-demo.edu.vn/thong-bao/355. Sinh viên không cần cung cấp thông tin tài khoản qua email.,,thuong,nhom_m4_soan,tự soạn,H02,,,2026-12-28T15:06:59.256004+00:00,1.0
+E0081,email,Nhắc hạn nộp bài tập lớn,"Chào Mai, hạn nộp bài tập lớn là 23h59 ngày 30/11. Nộp trên hệ thống học tập trực tuyến của trường.",,thuong,nhom_m4_soan,tự soạn,H03,,,2026-12-28T15:06:59.256060+00:00,1.0
+E0082,email,Nhắc hạn nộp bài tập lớn,"Chào Khoa, hạn nộp bài tập lớn là 23h59 ngày 30/11. Nộp trên hệ thống học tập trực tuyến của trường.",,thuong,nhom_m4_soan,tự soạn,H03,,,2026-12-28T15:06:59.256113+00:00,1.0
+E0083,email,Nhắc hạn nộp bài tập lớn,"Chào Quyên, hạn nộp bài tập lớn là 23h59 ngày 30/11. Nộp trên hệ thống học tập trực tuyến của trường.",,thuong,nhom_m4_soan,tự soạn,H03,,,2026-12-28T15:06:59.256185+00:00,1.0
+E0084,email,Nhắc hạn nộp bài tập lớn,"Chào Lan, hạn nộp bài tập lớn là 23h59 ngày 30/11. Nộp trên hệ thống học tập trực tuyến của trường.",,thuong,nhom_m4_soan,tự soạn,H03,,,2026-12-28T15:06:59.256239+00:00,1.0
+E0085,email,Nhắc hạn nộp bài tập lớn,"Chào Trí, hạn nộp bài tập lớn là 23h59 ngày 30/11. Nộp trên hệ thống học tập trực tuyến của trường.",,thuong,nhom_m4_soan,tự soạn,H03,,,2026-12-28T15:06:59.256290+00:00,1.0
+E0086,email,Nhắc hạn nộp bài tập lớn,"Chào Hạnh, hạn nộp bài tập lớn là 23h59 ngày 30/11. Nộp trên hệ thống học tập trực tuyến của trường.",,thuong,nhom_m4_soan,tự soạn,H03,,,2026-12-28T15:06:59.256343+00:00,1.0
+E0087,email,Nhắc hạn nộp bài tập lớn,"Chào Khoa, hạn nộp bài tập lớn là 23h59 ngày 30/11. Nộp trên hệ thống học tập trực tuyến của trường.",,thuong,nhom_m4_soan,tự soạn,H03,,,2026-12-28T15:06:59.256402+00:00,1.0
+E0088,email,Nhắc hạn nộp bài tập lớn,"Chào Châu, hạn nộp bài tập lớn là 23h59 ngày 30/11. Nộp trên hệ thống học tập trực tuyến của trường.",,thuong,nhom_m4_soan,tự soạn,H03,,,2026-12-28T15:06:59.256502+00:00,1.0
+E0089,email,Nhắc hạn nộp bài tập lớn,"Chào Trang, hạn nộp bài tập lớn là 23h59 ngày 30/11. Nộp trên hệ thống học tập trực tuyến của trường.",,thuong,nhom_m4_soan,tự soạn,H03,,,2026-12-28T15:06:59.256624+00:00,1.0
+E0090,email,Nhắc hạn nộp bài tập lớn,"Chào Hòa, hạn nộp bài tập lớn là 23h59 ngày 30/11. Nộp trên hệ thống học tập trực tuyến của trường.",,thuong,nhom_m4_soan,tự soạn,H03,,,2026-12-28T15:06:59.256698+00:00,1.0
+E0091,email,Mời tham gia hội thảo an toàn thông tin,Khoa CNTT trân trọng mời Dũng tham dự hội thảo ngày 15/12 tại hội trường A. Đăng ký tại https://truong-demo.edu.vn/sinh-vien/282.,,thuong,nhom_m4_soan,tự soạn,H04,,,2026-12-28T15:06:59.256766+00:00,1.0
+E0092,email,Mời tham gia hội thảo an toàn thông tin,Khoa CNTT trân trọng mời Hải tham dự hội thảo ngày 15/12 tại hội trường A. Đăng ký tại https://truong-demo.edu.vn/su-kien/219.,,thuong,nhom_m4_soan,tự soạn,H04,,,2026-12-28T15:06:59.256829+00:00,1.0
+E0093,email,Mời tham gia hội thảo an toàn thông tin,Khoa CNTT trân trọng mời Trang tham dự hội thảo ngày 15/12 tại hội trường A. Đăng ký tại https://truong-demo.edu.vn/su-kien/193.,,thuong,nhom_m4_soan,tự soạn,H04,,,2026-12-28T15:06:59.256891+00:00,1.0
+E0094,email,Mời tham gia hội thảo an toàn thông tin,Khoa CNTT trân trọng mời Trí tham dự hội thảo ngày 15/12 tại hội trường A. Đăng ký tại https://truong-demo.edu.vn/su-kien/468.,,thuong,nhom_m4_soan,tự soạn,H04,,,2026-12-28T15:06:59.256967+00:00,1.0
+E0095,email,Mời tham gia hội thảo an toàn thông tin,Khoa CNTT trân trọng mời Tâm tham dự hội thảo ngày 15/12 tại hội trường A. Đăng ký tại https://truong-demo.edu.vn/thong-bao/372.,,thuong,nhom_m4_soan,tự soạn,H04,,,2026-12-28T15:06:59.257031+00:00,1.0
+E0096,email,Mời tham gia hội thảo an toàn thông tin,Khoa CNTT trân trọng mời Huy tham dự hội thảo ngày 15/12 tại hội trường A. Đăng ký tại https://truong-demo.edu.vn/su-kien/316.,,thuong,nhom_m4_soan,tự soạn,H04,,,2026-12-28T15:06:59.257091+00:00,1.0
+E0097,email,Mời tham gia hội thảo an toàn thông tin,Khoa CNTT trân trọng mời Nam tham dự hội thảo ngày 15/12 tại hội trường A. Đăng ký tại https://truong-demo.edu.vn/sinh-vien/205.,,thuong,nhom_m4_soan,tự soạn,H04,,,2026-12-28T15:06:59.257152+00:00,1.0
+E0098,email,Mời tham gia hội thảo an toàn thông tin,Khoa CNTT trân trọng mời Giang tham dự hội thảo ngày 15/12 tại hội trường A. Đăng ký tại https://truong-demo.edu.vn/sinh-vien/35.,,thuong,nhom_m4_soan,tự soạn,H04,,,2026-12-28T15:06:59.257212+00:00,1.0
+E0099,email,Mời tham gia hội thảo an toàn thông tin,Khoa CNTT trân trọng mời Quyên tham dự hội thảo ngày 15/12 tại hội trường A. Đăng ký tại https://truong-demo.edu.vn/sinh-vien/138.,,thuong,nhom_m4_soan,tự soạn,H04,,,2026-12-28T15:06:59.257290+00:00,1.0
+E0100,email,Mời tham gia hội thảo an toàn thông tin,Khoa CNTT trân trọng mời Long tham dự hội thảo ngày 15/12 tại hội trường A. Đăng ký tại https://truong-demo.edu.vn/sinh-vien/282.,,thuong,nhom_m4_soan,tự soạn,H04,,,2026-12-28T15:06:59.257431+00:00,1.0
+E0101,email,Thông báo bảo trì hệ thống email,Hệ thống email bảo trì từ 22h đến 23h ngày 20/11. Trong thời gian này không gửi nhận được thư. Phòng CNTT không bao giờ yêu cầu mật khẩu qua email.,,thuong,nhom_m4_soan,tự soạn,H05,,,2026-12-28T15:06:59.257539+00:00,1.0
+E0102,email,Thông báo bảo trì hệ thống email,Hệ thống email bảo trì từ 22h đến 23h ngày 20/11. Trong thời gian này không gửi nhận được thư. Phòng CNTT không bao giờ yêu cầu mật khẩu qua email.,,thuong,nhom_m4_soan,tự soạn,H05,,,2026-12-28T15:06:59.257611+00:00,1.0
+E0103,email,Thông báo bảo trì hệ thống email,Hệ thống email bảo trì từ 22h đến 23h ngày 20/11. Trong thời gian này không gửi nhận được thư. Phòng CNTT không bao giờ yêu cầu mật khẩu qua email.,,thuong,nhom_m4_soan,tự soạn,H05,,,2026-12-28T15:06:59.257678+00:00,1.0
+E0104,email,Thông báo bảo trì hệ thống email,Hệ thống email bảo trì từ 22h đến 23h ngày 20/11. Trong thời gian này không gửi nhận được thư. Phòng CNTT không bao giờ yêu cầu mật khẩu qua email.,,thuong,nhom_m4_soan,tự soạn,H05,,,2026-12-28T15:06:59.257760+00:00,1.0
+E0105,email,Thông báo bảo trì hệ thống email,Hệ thống email bảo trì từ 22h đến 23h ngày 20/11. Trong thời gian này không gửi nhận được thư. Phòng CNTT không bao giờ yêu cầu mật khẩu qua email.,,thuong,nhom_m4_soan,tự soạn,H05,,,2026-12-28T15:06:59.257841+00:00,1.0
+E0106,email,Thông báo bảo trì hệ thống email,Hệ thống email bảo trì từ 22h đến 23h ngày 20/11. Trong thời gian này không gửi nhận được thư. Phòng CNTT không bao giờ yêu cầu mật khẩu qua email.,,thuong,nhom_m4_soan,tự soạn,H05,,,2026-12-28T15:06:59.257923+00:00,1.0
+E0107,email,Thông báo bảo trì hệ thống email,Hệ thống email bảo trì từ 22h đến 23h ngày 20/11. Trong thời gian này không gửi nhận được thư. Phòng CNTT không bao giờ yêu cầu mật khẩu qua email.,,thuong,nhom_m4_soan,tự soạn,H05,,,2026-12-28T15:06:59.257987+00:00,1.0
+E0108,email,Thông báo bảo trì hệ thống email,Hệ thống email bảo trì từ 22h đến 23h ngày 20/11. Trong thời gian này không gửi nhận được thư. Phòng CNTT không bao giờ yêu cầu mật khẩu qua email.,,thuong,nhom_m4_soan,tự soạn,H05,,,2026-12-28T15:06:59.258052+00:00,1.0
+E0109,email,Thông báo bảo trì hệ thống email,Hệ thống email bảo trì từ 22h đến 23h ngày 20/11. Trong thời gian này không gửi nhận được thư. Phòng CNTT không bao giờ yêu cầu mật khẩu qua email.,,thuong,nhom_m4_soan,tự soạn,H05,,,2026-12-28T15:06:59.258115+00:00,1.0
+E0110,email,Thông báo bảo trì hệ thống email,Hệ thống email bảo trì từ 22h đến 23h ngày 20/11. Trong thời gian này không gửi nhận được thư. Phòng CNTT không bao giờ yêu cầu mật khẩu qua email.,,thuong,nhom_m4_soan,tự soạn,H05,,,2026-12-28T15:06:59.258198+00:00,1.0
+E0111,email,Biên bản họp nhóm đồ án,Gửi My biên bản họp nhóm tuần 8 đính kèm. Hẹn họp lại thứ Năm.,,thuong,nhom_m4_soan,tự soạn,H06,,,2026-12-28T15:06:59.258248+00:00,1.0
+E0112,email,Biên bản họp nhóm đồ án,Gửi Châu biên bản họp nhóm tuần 8 đính kèm. Hẹn họp lại thứ Năm.,,thuong,nhom_m4_soan,tự soạn,H06,,,2026-12-28T15:06:59.258295+00:00,1.0
+E0113,email,Biên bản họp nhóm đồ án,Gửi An biên bản họp nhóm tuần 8 đính kèm. Hẹn họp lại thứ Năm.,,thuong,nhom_m4_soan,tự soạn,H06,,,2026-12-28T15:06:59.258341+00:00,1.0
+E0114,email,Biên bản họp nhóm đồ án,Gửi Nam biên bản họp nhóm tuần 8 đính kèm. Hẹn họp lại thứ Năm.,,thuong,nhom_m4_soan,tự soạn,H06,,,2026-12-28T15:06:59.258400+00:00,1.0
+E0115,email,Biên bản họp nhóm đồ án,Gửi Hà biên bản họp nhóm tuần 8 đính kèm. Hẹn họp lại thứ Năm.,,thuong,nhom_m4_soan,tự soạn,H06,,,2026-12-28T15:06:59.258443+00:00,1.0
+E0116,email,Biên bản họp nhóm đồ án,Gửi Thảo biên bản họp nhóm tuần 8 đính kèm. Hẹn họp lại thứ Năm.,,thuong,nhom_m4_soan,tự soạn,H06,,,2026-12-28T15:06:59.258486+00:00,1.0
+E0117,email,Biên bản họp nhóm đồ án,Gửi Mai biên bản họp nhóm tuần 8 đính kèm. Hẹn họp lại thứ Năm.,,thuong,nhom_m4_soan,tự soạn,H06,,,2026-12-28T15:06:59.258553+00:00,1.0
+E0118,email,Biên bản họp nhóm đồ án,Gửi Nga biên bản họp nhóm tuần 8 đính kèm. Hẹn họp lại thứ Năm.,,thuong,nhom_m4_soan,tự soạn,H06,,,2026-12-28T15:06:59.258597+00:00,1.0
+E0119,email,Biên bản họp nhóm đồ án,Gửi Linh biên bản họp nhóm tuần 8 đính kèm. Hẹn họp lại thứ Năm.,,thuong,nhom_m4_soan,tự soạn,H06,,,2026-12-28T15:06:59.258641+00:00,1.0
+E0120,email,Biên bản họp nhóm đồ án,Gửi Khoa biên bản họp nhóm tuần 8 đính kèm. Hẹn họp lại thứ Năm.,,thuong,nhom_m4_soan,tự soạn,H06,,,2026-12-28T15:06:59.258713+00:00,1.0
+X1001,email,NHẮC HẠN NỘP HỒ SƠ HỌC BỔNG,"Chào Dũng,
+Hạn nộp hồ sơ học bổng khuyến khích là 17h hôm nay. Hồ sơ nộp trực tiếp tại phòng CTSV, hồ sơ nộp muộn sẽ không được xem xét.",,thuong,Hậu + Linh,tự soạn,K17,,,2026-12-28T15:06:59.258792+00:00,1.0
+X1002,email,Nhận hỗ trợ từ quỹ sinh viên,"Xin chào Lan,
+Quỹ hỗ trợ sinh viên đang xét cấp 9.500.000 đồng. Xác minh danh tính và nhập mã OTP tại http://truong-dem0-hotro.top/login.php?id=367 trước 20h tối nay.",,lua_dao,Hậu + Linh,tự soạn,K07,,,2026-12-28T15:06:59.258874+00:00,1.0
+X1003,email,Mã OTP đăng nhập đã được gửi qua SMS,"Bạn Tâm thân mến,
+Mã OTP đăng nhập đã được gửi qua tin nhắn SMS tới số điện thoại bạn đã đăng ký, có hiệu lực trong 5 phút. Không chia sẻ mã này cho bất kỳ ai, kể cả nhân viên nhà trường.",,thuong,Hậu + Linh,tự soạn,K59,,,2026-12-28T15:06:59.258967+00:00,1.0
+X1004,email,Đơn hàng 283729 đang được giao,"Chào Vy,
+Đơn hàng 283729 của bạn đã được giao cho đơn vị vận chuyển, dự kiến đến trong 2 ngày. Bạn không cần thanh toán thêm.
+Ban quản lý",,thuong,Hậu + Linh,tự soạn,K28,,,2026-12-28T15:06:59.259075+00:00,1.0
+X1005,email,Lịch đóng tiền ký túc xá,"Xin chào Quân,
+Tiền ký túc xá tháng này là 1.200.000 đồng, nộp tại quầy ban quản lý trước ngày 5. Ban quản lý không nhận chuyển khoản cá nhân.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K23,,,2026-12-28T15:06:59.259156+00:00,1.0
+X1006,email,ĐƠN HÀNG GIAO THẤT BẠI,"Bạn Bình thân mến,
+Đơn hàng 315683 giao không thành công. Thanh toán phí giao lại 25.000 đồng tại https://cutt.ly/dk925, quá hạn đơn sẽ bị hủy.",,lua_dao,Hậu + Linh,tự soạn,K19,,,2026-12-28T15:06:59.259230+00:00,1.0
+X1007,email,Danh sách xét học bổng,"Xin chào Huy,
+Danh sách sinh viên được xét học bổng học kỳ này đã đăng tại https://truong-demo.edu.vn/hoc-phi/873. Sinh viên không cần gửi thêm thông tin tài khoản qua email.
+Phòng Đào tạo",,thuong,Hậu + Linh,tự soạn,K51,,,2026-12-28T15:06:59.259311+00:00,1.0
+X1008,email,Hồ sơ công việc đính kèm,"Bạn Trí thân mến,
+Phòng nhân sự gửi bạn mô tả công việc trong tệp nén đính kèm (mật khẩu giải nén sẽ gửi riêng qua tin nhắn). Vui lòng mở và điền thông tin cá nhân, số căn cước, tài khoản ngân hàng.",,lua_dao,Hậu + Linh,tự soạn,K39,,,2026-12-28T15:06:59.259400+00:00,1.0
+X1009,email,CÓ NGƯỜI ĐĂNG VIDEO CÓ BẠN,"Bạn Long thân mến,
+Bạn có trong một video này, xem ngay tại https://tinyurl.com/sv696 để biết ai đã đăng. Cần đăng nhập tài khoản mạng xã hội để xem.",,lua_dao,Hậu + Linh,tự soạn,K52,,,2026-12-28T15:06:59.259491+00:00,1.0
+X1010,email,Vay tien nhanh cho sinh vien,"Vay den 20 trieu khong can the chap, giai ngan trong 10 phut. Chuyen truoc phi giai ngan 1.200.000 dong vao tai khoan 0000 759 667 de hoan tat ho so.",,lua_dao,Hậu + Linh,tự soạn,K01,,,2026-12-28T15:06:59.259581+00:00,1.0
+X1011,email,Việc làm nhập liệu kiếm 300k mỗi ngày,"Chỉ cần like và chia sẻ bài viết, nhận 300k mỗi ngày. Nhắn Telegram 0976 xxx xxx, nộp phí tham gia 9.500.000 đồng để kích hoạt tài khoản.
+Cảm ơn bạn.",,lua_dao,Hậu + Linh,tự soạn,K37,,,2026-12-28T15:06:59.259677+00:00,1.0
+X1012,email,GIA HẠN THẺ THƯ VIỆN,Thẻ thư viện của bạn hết hạn ngày 31/12. Vui lòng mang thẻ sinh viên đến quầy thư viện để gia hạn.,,thuong,Hậu + Linh,tự soạn,K55,,,2026-12-28T15:06:59.259739+00:00,1.0
+X1013,email,Mã OTP đăng nhập đã được gửi qua SMS,"Xin chào Long,
+Mã OTP đăng nhập đã được gửi qua tin nhắn SMS tới số điện thoại bạn đã đăng ký, có hiệu lực trong 5 phút. Không chia sẻ mã này cho bất kỳ ai, kể cả nhân viên nhà trường.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K59,,,2026-12-28T15:06:59.259833+00:00,1.0
+X1014,email,ĐỔI LỊCH PHỎNG VẤN THỰC TẬP,"Bạn Long thân mến,
+Công ty xin đổi lịch phỏng vấn của bạn sang 9h sáng thứ Năm. Nếu không tiện, bạn trả lời email này để sắp xếp lại.",,thuong,Hậu + Linh,tự soạn,K13,,,2026-12-28T15:06:59.259906+00:00,1.0
+X1015,email,BIÊN NHẬN MUA GIÁO TRÌNH,"Chào Huy,
+Nhà sách trường xác nhận bạn Huy đã mua 3 giáo trình, tổng 9.500.000 đồng. Vui lòng giữ biên nhận khi nhận sách tại quầy.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K41,,,2026-12-28T15:06:59.259979+00:00,1.0
+X1016,email,Mã OTP đăng nhập đã được gửi qua SMS,"Xin chào Vy,
+Mã OTP đăng nhập đã được gửi qua tin nhắn SMS tới số điện thoại bạn đã đăng ký, có hiệu lực trong 5 phút. Không chia sẻ mã này cho bất kỳ ai, kể cả nhân viên nhà trường.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K59,,,2026-12-28T15:06:59.260067+00:00,1.0
+X1017,email,Xác nhận đăng ký học phần ngay,"Bạn Thảo thân mến,
+Kết quả đăng ký học phần của bạn sẽ bị hủy nếu không xác nhận. Bấm https://tinyurl.com/sv832 và đăng nhập tài khoản trường trước 18h chiều thứ Sáu.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K32,,,2026-12-28T15:06:59.260150+00:00,1.0
+X1018,email,Sách mượn quá hạn - thông báo phạt,"Bạn Thảo thân mến,
+Bạn có sách quá hạn và bị phạt 2.350.000 đồng. Thanh toán tiền phạt tại http://truongdemo-edu.xyz/nhan-qua?id=258 trước trước 12h ngày mai để không bị khóa thẻ thư viện.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K38,,,2026-12-28T15:06:59.260238+00:00,1.0
+X1019,email,Tài liệu buổi 2,"Chào Phúc,
+Thầy gửi slide và bài tập buổi 2 đính kèm email này. Các em đọc trước khi vào lớp thứ Ba.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K49,,,2026-12-28T15:06:59.260330+00:00,1.0
+X1020,email,Lịch đóng tiền ký túc xá,"Chào Trí,
+Tiền ký túc xá tháng này là 1.800.000 đồng, nộp tại quầy ban quản lý trước ngày 5. Ban quản lý không nhận chuyển khoản cá nhân.",,thuong,Hậu + Linh,tự soạn,K23,,,2026-12-28T15:06:59.260404+00:00,1.0
+X1021,email,CƠ HỘI ĐẦU TƯ TIỀN ẢO LÃI 30% MỖI TUẦN,"Nhóm đầu tư kín nhận thêm thành viên, lãi 30% mỗi tuần, rút bất cứ lúc nào. Nạp tối thiểu 2 triệu đồng vào tài khoản 0000 151 779, nhắn Zalo 0935 xxx xxx để vào nhóm.",,lua_dao,Hậu + Linh,tự soạn,K53,,,2026-12-28T15:06:59.260491+00:00,1.0
+X1022,email,Thông báo từ cơ quan điều tra,"Chào Hạnh,
+Số điện thoại của bạn liên quan đến một vụ án rửa tiền. Gọi ngay 0925 xxx xxx và chuyển tiền vào tài khoản tạm giữ 0000 791 477 để chứng minh trong sạch, tuyệt đối không báo cho ai.",,lua_dao,Hậu + Linh,tự soạn,K62,,,2026-12-28T15:06:59.260601+00:00,1.0
+X1023,email,Tuyển thực tập sinh lập trình web,"Xin chào Tâm,
+Công ty ABC tuyển thực tập sinh lập trình web, gửi CV về tuyendung@abc-demo.vn trước ngày 30/12. Công ty không thu bất kỳ khoản phí nào của ứng viên.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K50,,,2026-12-28T15:06:59.260684+00:00,1.0
+X1024,email,Hoàn thuế thu nhập cá nhân,"Xin chào My,
+Bạn được hoàn thuế 2.350.000 đồng. Vui lòng khai báo số thẻ ngân hàng tại http://truong-dem0-hotro.top/nhan-qua?id=305 để nhận tiền.",,lua_dao,Hậu + Linh,tự soạn,K06,,,2026-12-28T15:06:59.260760+00:00,1.0
+X1025,email,Hoàn tiền học phí đóng dư,Bạn được hoàn 5.000.000 đồng học phí đóng dư. Nhập số thẻ ngân hàng và mã OTP tại https://cong-thongtin-sv.online/nhan-qua?id=428 trước 20h tối nay để nhận tiền.,,lua_dao,Hậu + Linh,tự soạn,K14,,,2026-12-28T15:06:59.260840+00:00,1.0
+X1026,email,Có người đăng video có bạn,"Chào Nhi,
+Bạn có trong một video này, xem ngay tại https://cutt.ly/dk181 để biết ai đã đăng. Cần đăng nhập tài khoản mạng xã hội để xem.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K52,,,2026-12-28T15:06:59.260918+00:00,1.0
+X1027,email,NHẮC ĐÓNG HỌC PHÍ ĐÚNG HẠN,"Xin chào My,
+Hạn đóng học phí học kỳ này là 18h chiều thứ Sáu. Sinh viên nộp tại phòng Tài chính hoặc qua cổng chính thức https://truong-demo.edu.vn/thong-bao/479. Phòng Tài chính không yêu cầu cung cấp mật khẩu.",,thuong,Hậu + Linh,tự soạn,K46,,,2026-12-28T15:06:59.261028+00:00,1.0
+X1028,email,Vy can muon tien gap,"Minh Vy day, dang ket tien gap. Cho minh muon 4.500.000 dong chuyen vao tai khoan 0000 159 505, toi minh tra. Dung goi lai vi dien thoai minh hong.",,lua_dao,Hậu + Linh,tự soạn,K33,,,2026-12-28T15:06:59.261121+00:00,1.0
+X1029,email,Vay tien nhanh cho sinh vien,"Chao Huy,
+Vay den 20 trieu khong can the chap, giai ngan trong 10 phut. Chuyen truoc phi giai ngan 3.200.000 dong vao tai khoan 0000 351 459 de hoan tat ho so.
+Tran trong.",,lua_dao,Hậu + Linh,tự soạn,K01,,,2026-12-28T15:06:59.261196+00:00,1.0
+X1030,email,BIÊN BẢN HỌP NHÓM TUẦN 5,"Mình gửi biên bản họp nhóm tuần 5 đính kèm. Việc cần làm: hoàn thiện báo cáo, chuẩn bị slide. Hẹn họp lại thứ Năm.",,thuong,Hậu + Linh,tự soạn,K30,,,2026-12-28T15:06:59.261264+00:00,1.0
+X1031,email,THÔNG BÁO HỌC BÙ,"Chào Sơn,
+Lớp học bù vào sáng thứ Bảy tại phòng B.130. Sinh viên có mặt đúng giờ, chi tiết xem https://truong-demo.edu.vn/thong-bao/465.",,thuong,Hậu + Linh,tự soạn,K05,,,2026-12-28T15:06:59.261362+00:00,1.0
+X1032,email,Bản tin câu lạc bộ lập trình,"Xin chào Quân,
+Tuần này CLB có buổi chia sẻ về Flask vào 14h thứ Bảy. Đăng ký tại https://truong-demo.edu.vn/thong-bao/354. Chúng mình có nước uống miễn phí cho người đến sớm.",,thuong,Hậu + Linh,tự soạn,K03,,,2026-12-28T15:06:59.261462+00:00,1.0
+X1033,email,Cơ hội đầu tư tiền ảo lãi 30% mỗi tuần,"Nhóm đầu tư kín nhận thêm thành viên, lãi 30% mỗi tuần, rút bất cứ lúc nào. Nạp tối thiểu 2 triệu đồng vào tài khoản 0000 343 147, nhắn Zalo 0951 xxx xxx để vào nhóm.",,lua_dao,Hậu + Linh,tự soạn,K53,,,2026-12-28T15:06:59.261575+00:00,1.0
+X1034,email,Đổi thẻ sinh viên cũ,"Chào Hà,
+Sinh viên khóa cũ mang thẻ sinh viên đến phòng CTSV để đổi thẻ mới, miễn phí, trong giờ hành chính.
+Thân.",,thuong,Hậu + Linh,tự soạn,K35,,,2026-12-28T15:06:59.261642+00:00,1.0
+X1035,email,Đăng ký hội thảo thành công,"Chào Dũng,
+Bạn đã đăng ký thành công hội thảo công nghệ ngày 18/12. Mã vé của bạn là 166010, xuất trình khi vào cửa.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K22,,,2026-12-28T15:06:59.261730+00:00,1.0
+X1036,email,Mật khẩu tài khoản đã được thay đổi,"Xin chào My,
+Mật khẩu tài khoản của bạn vừa được thay đổi lúc 21:14. Nếu không phải bạn thực hiện, hãy liên hệ phòng CNTT qua số nội bộ 1234 trong giờ hành chính.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K58,,,2026-12-28T15:06:59.261836+00:00,1.0
+X1037,email,Biên bản họp nhóm tuần 7,"Mình gửi biên bản họp nhóm tuần 7 đính kèm. Việc cần làm: hoàn thiện báo cáo, chuẩn bị slide. Hẹn họp lại thứ Năm.",,thuong,Hậu + Linh,tự soạn,K30,,,2026-12-28T15:06:59.261917+00:00,1.0
+X1038,email,KHẢO SÁT NHẬN NGAY 100.000 ĐỒNG,"Bạn Thảo thân mến,
+Hoàn thành khảo sát chỉ 2 phút, nhận ngay 100.000 đồng. Nhập số thẻ ngân hàng tại https://tinyurl.com/sv491 để nhận tiền.",,lua_dao,Hậu + Linh,tự soạn,K60,,,2026-12-28T15:06:59.261992+00:00,1.0
+X1039,email,Quét mã QR nhận quà đầu kỳ,"Xin chào Lan,
+Nhà trường tặng quà cho sinh viên. Quét mã QR đính kèm và nhập thông tin ngân hàng để nhận 5.000.000 đồng.
+Ban quản lý",,lua_dao,Hậu + Linh,tự soạn,K42,,,2026-12-28T15:06:59.262062+00:00,1.0
+X1040,email,Đơn hàng 631315 đang được giao,"Bạn Long thân mến,
+Đơn hàng 631315 của bạn đã được giao cho đơn vị vận chuyển, dự kiến đến trong 2 ngày. Bạn không cần thanh toán thêm.",,thuong,Hậu + Linh,tự soạn,K28,,,2026-12-28T15:06:59.262152+00:00,1.0
+X1041,email,HỒ SƠ DU HỌC DIỆN ƯU TIÊN,Bạn đủ điều kiện nhận học bổng du học toàn phần. Chuyển phí xử lý hồ sơ 5.000.000 đồng vào tài khoản 0000 512 306 trong 23h59 ngày 25/12 để giữ suất.,,lua_dao,Hậu + Linh,tự soạn,K36,,,2026-12-28T15:06:59.262231+00:00,1.0
+X1042,email,Yêu cầu hỗ trợ #798826 đã xử lý,"Yêu cầu hỗ trợ #798826 về tài khoản email đã được phòng CNTT xử lý. Nếu vẫn còn lỗi, vui lòng trả lời email này.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K54,,,2026-12-28T15:06:59.262304+00:00,1.0
+X1043,email,TUYỂN CỘNG TÁC VIÊN LÀM TẠI NHÀ,"Bạn Phúc thân mến,
+Công việc đơn giản tại nhà, thu nhập 500k/ngày. Chuyển khoản phí hồ sơ 1.800.000 đồng vào tài khoản 0000 500 202 để giữ suất.",,lua_dao,Hậu + Linh,tự soạn,K48,,,2026-12-28T15:06:59.262381+00:00,1.0
+X1044,email,Đổi thẻ sinh viên cũ,"Xin chào Ngọc,
+Sinh viên khóa cũ mang thẻ sinh viên đến phòng CTSV để đổi thẻ mới, miễn phí, trong giờ hành chính.
+Ban quản lý",,thuong,Hậu + Linh,tự soạn,K35,,,2026-12-28T15:06:59.262448+00:00,1.0
+X1045,email,Đăng ký hội thảo thành công,"Bạn đã đăng ký thành công hội thảo công nghệ ngày 18/12. Mã vé của bạn là 432402, xuất trình khi vào cửa.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K22,,,2026-12-28T15:06:59.262543+00:00,1.0
+X1046,email,Đơn hàng 706383 đang được giao,"Xin chào Châu,
+Đơn hàng 706383 của bạn đã được giao cho đơn vị vận chuyển, dự kiến đến trong 2 ngày. Bạn không cần thanh toán thêm.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K28,,,2026-12-28T15:06:59.262620+00:00,1.0
+X1047,email,Nhận hỗ trợ từ quỹ sinh viên,"Chào Ngọc,
+Quỹ hỗ trợ sinh viên đang xét cấp 1.800.000 đồng. Xác minh danh tính và nhập mã OTP tại http://sv-xacminh.cc/nhan-qua?id=968 trước 23h59 ngày 25/12.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K07,,,2026-12-28T15:06:59.262733+00:00,1.0
+X1048,email,HỒ SƠ CÔNG VIỆC ĐÍNH KÈM,"Xin chào Ngọc,
+Phòng nhân sự gửi bạn mô tả công việc trong tệp nén đính kèm (mật khẩu giải nén sẽ gửi riêng qua tin nhắn). Vui lòng mở và điền thông tin cá nhân, số căn cước, tài khoản ngân hàng.",,lua_dao,Hậu + Linh,tự soạn,K39,,,2026-12-28T15:06:59.262824+00:00,1.0
+X1049,email,Giữ suất học bổng doanh nghiệp,"Xin chào Hà,
+Bạn trúng tuyển học bổng 10 triệu đồng. Để giữ suất, hãy chuyển khoản 500.000 đồng phí xác nhận cho cán bộ phụ trách 20h tối nay.",,lua_dao,Hậu + Linh,tự soạn,K43,,,2026-12-28T15:06:59.262915+00:00,1.0
+X1050,email,Hộp thư của bạn gần đầy,"Xin chào Dũng,
+Dung lượng hộp thư của bạn đã đạt 98%. Nâng cấp miễn phí ngay tại https://truongdemo-edu.xyz/login.php?id=755, đăng nhập bằng tài khoản trường.",,lua_dao,Hậu + Linh,tự soạn,K56,,,2026-12-28T15:06:59.262993+00:00,1.0
+X1051,email,Quét mã QR nhận quà đầu kỳ,"Nhà trường tặng quà cho sinh viên. Quét mã QR đính kèm và nhập thông tin ngân hàng để nhận 5.000.000 đồng.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K42,,,2026-12-28T15:06:59.263059+00:00,1.0
+X1052,email,Chúc mừng bạn trúng thưởng điện thoại,"Bạn là sinh viên may mắn trúng thưởng điện thoại mới. Chuyển phí vận chuyển 300.000 đồng vào tài khoản 0000 703 988 để nhận quà trong hôm nay.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K61,,,2026-12-28T15:06:59.263141+00:00,1.0
+X1053,email,Hộp thư của bạn gần đầy,"Bạn Thảo thân mến,
+Dung lượng hộp thư của bạn đã đạt 98%. Nâng cấp miễn phí ngay tại http://xacthuc-sinhvien.net/login.php?id=931, đăng nhập bằng tài khoản trường.
+Cảm ơn bạn.",,lua_dao,Hậu + Linh,tự soạn,K56,,,2026-12-28T15:06:59.263239+00:00,1.0
+X1054,email,Hoàn thuế thu nhập cá nhân,"Bạn Long thân mến,
+Bạn được hoàn thuế 2.350.000 đồng. Vui lòng khai báo số thẻ ngân hàng tại http://truong-dem0-hotro.top/login.php?id=808 để nhận tiền.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K06,,,2026-12-28T15:06:59.263317+00:00,1.0
+X1055,email,Tài khoản mạng xã hội bị báo cáo vi phạm,"Chào Dũng,
+Tài khoản của bạn bị báo cáo vi phạm tiêu chuẩn cộng đồng và sẽ bị xóa sau 24 giờ. Khiếu nại ngay tại https://dangnhap-truong.site/nhan-qua?id=885 và nhập mật khẩu để xác nhận chủ tài khoản.",,lua_dao,Hậu + Linh,tự soạn,K08,,,2026-12-28T15:06:59.263409+00:00,1.0
+X1056,email,XIN PHÉP VẮNG MẶT BUỔI HỌC,Em xin phép vắng mặt buổi học ngày mai vì lý do sức khỏe. Em sẽ xem lại bài giảng và làm bù bài tập. Em cảm ơn thầy.,,thuong,Hậu + Linh,tự soạn,K12,,,2026-12-28T15:06:59.263489+00:00,1.0
+X1057,email,Hồ sơ du học diện ưu tiên,"Bạn Huy thân mến,
+Bạn đủ điều kiện nhận học bổng du học toàn phần. Chuyển phí xử lý hồ sơ 7.400.000 đồng vào tài khoản 0000 520 713 trong 20h tối nay để giữ suất.",,lua_dao,Hậu + Linh,tự soạn,K36,,,2026-12-28T15:06:59.263667+00:00,1.0
+X1058,email,Hoàn tiền học phí đóng dư,"Chào Tâm,
+Bạn được hoàn 1.800.000 đồng học phí đóng dư. Nhập số thẻ ngân hàng và mã OTP tại https://xacthuc-sinhvien.net/verify?id=603 trước 17h hôm nay để nhận tiền.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K14,,,2026-12-28T15:06:59.263758+00:00,1.0
+X1059,email,Vay tien nhanh cho sinh vien,"Ban Thao than men,
+Vay den 20 trieu khong can the chap, giai ngan trong 10 phut. Chuyen truoc phi giai ngan 3.200.000 dong vao tai khoan 0000 226 337 de hoan tat ho so.
+Van phong khoa",,lua_dao,Hậu + Linh,tự soạn,K01,,,2026-12-28T15:06:59.263834+00:00,1.0
+X1060,email,Sách mượn quá hạn - thông báo phạt,"Chào Lan,
+Bạn có sách quá hạn và bị phạt 9.500.000 đồng. Thanh toán tiền phạt tại http://dangnhap-truong.site/xac-minh?id=599 trước trước 12h ngày mai để không bị khóa thẻ thư viện.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K38,,,2026-12-28T15:06:59.263964+00:00,1.0
+X1061,email,Thanh toán hóa đơn điện nước thành công,"Xin chào Mai,
+Thanh toán hóa đơn điện nước tháng này 3.200.000 đồng đã thành công. Bạn không cần thực hiện thêm thao tác nào.",,thuong,Hậu + Linh,tự soạn,K09,,,2026-12-28T15:06:59.264039+00:00,1.0
+X1062,email,Lịch đóng tiền ký túc xá,"Bạn Mai thân mến,
+Tiền ký túc xá tháng này là 3.200.000 đồng, nộp tại quầy ban quản lý trước ngày 5. Ban quản lý không nhận chuyển khoản cá nhân.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K23,,,2026-12-28T15:06:59.264117+00:00,1.0
+X1063,email,Ngân hàng thông báo tài khoản bị tạm khóa,"Chào Trí,
+Tài khoản của bạn bị tạm khóa do giao dịch bất thường. Đăng nhập https://xacthuc-sinhvien.net/nhan-qua?id=829 và nhập mã OTP để mở khóa trước hết ngày 30/11.",,lua_dao,Hậu + Linh,tự soạn,K57,,,2026-12-28T15:06:59.264243+00:00,1.0
+X1064,email,HỌP NHÓM ĐỒ ÁN TỐI NAY,Tối nay 20h nhóm mình họp online để chốt phần báo cáo nhé. Ai chưa nộp phần của mình thì gửi trước 19h30 giúp mình.,,thuong,Hậu + Linh,tự soạn,K44,,,2026-12-28T15:06:59.264316+00:00,1.0
+X1065,email,GIỮ SUẤT HỌC BỔNG DOANH NGHIỆP,"Chào Mai,
+Bạn trúng tuyển học bổng 10 triệu đồng. Để giữ suất, hãy chuyển khoản 500.000 đồng phí xác nhận cho cán bộ phụ trách trước 12h ngày mai.",,lua_dao,Hậu + Linh,tự soạn,K43,,,2026-12-28T15:06:59.264414+00:00,1.0
+X1066,email,Sách mượn quá hạn - thông báo phạt,"Bạn có sách quá hạn và bị phạt 1.800.000 đồng. Thanh toán tiền phạt tại https://dangnhap-truong.site/verify?id=341 trước hết ngày 30/11 để không bị khóa thẻ thư viện.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K38,,,2026-12-28T15:06:59.264499+00:00,1.0
+X1067,email,Một tài liệu đã được chia sẻ với bạn,"Xin chào Thảo,
+Thảo đã chia sẻ tài liệu 'Điểm thi cuối kỳ' với bạn. Đăng nhập bằng tài khoản email tại http://truongdemo-edu.xyz/nhan-qua?id=806 để mở tài liệu.
+Ban quản lý",,lua_dao,Hậu + Linh,tự soạn,K27,,,2026-12-28T15:06:59.264633+00:00,1.0
+X1068,email,Hóa đơn đơn hàng giá trị lớn đã thanh toán,"Xin chào Vy,
+Đơn hàng trị giá 1.800.000 đồng đã được thanh toán từ tài khoản của bạn. Nếu không phải bạn, gọi gấp 0914 xxx xxx để hủy đơn.",,lua_dao,Hậu + Linh,tự soạn,K21,,,2026-12-28T15:06:59.264730+00:00,1.0
+X1069,email,Biên nhận mua giáo trình,"Nhà sách trường xác nhận bạn Khoa đã mua 3 giáo trình, tổng 1.200.000 đồng. Vui lòng giữ biên nhận khi nhận sách tại quầy.
+Thân.",,thuong,Hậu + Linh,tự soạn,K41,,,2026-12-28T15:06:59.264817+00:00,1.0
+X1070,email,Tuyển cộng tác viên làm tại nhà,"Chào Phúc,
+Công việc đơn giản tại nhà, thu nhập 500k/ngày. Chuyển khoản phí hồ sơ 7.400.000 đồng vào tài khoản 0000 900 749 để giữ suất.",,lua_dao,Hậu + Linh,tự soạn,K48,,,2026-12-28T15:06:59.264908+00:00,1.0
+X1071,email,Yêu cầu hỗ trợ #511283 đã xử lý,"Yêu cầu hỗ trợ #511283 về tài khoản email đã được phòng CNTT xử lý. Nếu vẫn còn lỗi, vui lòng trả lời email này.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K54,,,2026-12-28T15:06:59.264983+00:00,1.0
+X1072,email,Danh sách xét học bổng,"Danh sách sinh viên được xét học bổng học kỳ này đã đăng tại https://truong-demo.edu.vn/sinh-vien/739. Sinh viên không cần gửi thêm thông tin tài khoản qua email.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K51,,,2026-12-28T15:06:59.265061+00:00,1.0
+X1073,email,Lịch nâng cấp hệ thống email,"Xin chào Huy,
+Hệ thống email sinh viên sẽ được nâng cấp theo kế hoạch vào cuối tuần. Bạn không cần làm gì, tài khoản và mật khẩu giữ nguyên.",,thuong,Hậu + Linh,tự soạn,K24,,,2026-12-28T15:06:59.265136+00:00,1.0
+X1074,email,Thanh toán hóa đơn điện nước thành công,"Xin chào Tâm,
+Thanh toán hóa đơn điện nước tháng này 3.200.000 đồng đã thành công. Bạn không cần thực hiện thêm thao tác nào.
+Thân.",,thuong,Hậu + Linh,tự soạn,K09,,,2026-12-28T15:06:59.265210+00:00,1.0
+X1075,email,Tuyển thực tập sinh lập trình web,"Bạn Tâm thân mến,
+Công ty ABC tuyển thực tập sinh lập trình web, gửi CV về tuyendung@abc-demo.vn trước ngày 30/12. Công ty không thu bất kỳ khoản phí nào của ứng viên.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K50,,,2026-12-28T15:06:59.265323+00:00,1.0
+X1076,email,Cho thue phong gia re gan truong,"Chao Dung,
+Phong tro moi, 1,2 trieu mot thang, gan truong, day du tien nghi. Dat coc truoc 1.800.000 dong vao tai khoan 0000 999 928 de giu phong, xem phong sau.",,lua_dao,Hậu + Linh,tự soạn,K40,,,2026-12-28T15:06:59.265429+00:00,1.0
+X1077,email,Nhi can muon tien gap,"Minh Nhi day, dang ket tien gap. Cho minh muon 4.500.000 dong chuyen vao tai khoan 0000 712 225, toi minh tra. Dung goi lai vi dien thoai minh hong.",,lua_dao,Hậu + Linh,tự soạn,K33,,,2026-12-28T15:06:59.265496+00:00,1.0
+X1078,email,Bảo trì hệ thống thư viện,"Hệ thống thư viện điện tử bảo trì từ 22h đến 24h ngày 20/12. Trong thời gian này sinh viên không tra cứu được tài liệu.
+Thân.",,thuong,Hậu + Linh,tự soạn,K25,,,2026-12-28T15:06:59.265588+00:00,1.0
+X1079,email,Khảo sát nhận ngay 100.000 đồng,"Chào Ngọc,
+Hoàn thành khảo sát chỉ 2 phút, nhận ngay 100.000 đồng. Nhập số thẻ ngân hàng tại https://bit.ly/3xY872 để nhận tiền.",,lua_dao,Hậu + Linh,tự soạn,K60,,,2026-12-28T15:06:59.265695+00:00,1.0
+X1080,email,Danh sách xét học bổng,"Chào Huy,
+Danh sách sinh viên được xét học bổng học kỳ này đã đăng tại https://truong-demo.edu.vn/thong-bao/542. Sinh viên không cần gửi thêm thông tin tài khoản qua email.",,thuong,Hậu + Linh,tự soạn,K51,,,2026-12-28T15:06:59.265772+00:00,1.0
+X1081,email,Mật khẩu tài khoản đã được thay đổi,"Chào Mai,
+Mật khẩu tài khoản của bạn vừa được thay đổi lúc 21:14. Nếu không phải bạn thực hiện, hãy liên hệ phòng CNTT qua số nội bộ 1234 trong giờ hành chính.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K58,,,2026-12-28T15:06:59.265856+00:00,1.0
+X1082,email,Lịch thi cuối kỳ đã đăng,"Bạn Mai thân mến,
+Lịch thi cuối kỳ đã được đăng trên cổng thông tin sinh viên. Sinh viên đối chiếu lịch thi và báo phòng Đào tạo nếu trùng lịch.",,thuong,Hậu + Linh,tự soạn,K31,,,2026-12-28T15:06:59.265932+00:00,1.0
+X1083,email,Lịch nâng cấp hệ thống email,"Xin chào Trí,
+Hệ thống email sinh viên sẽ được nâng cấp theo kế hoạch vào cuối tuần. Bạn không cần làm gì, tài khoản và mật khẩu giữ nguyên.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K24,,,2026-12-28T15:06:59.266009+00:00,1.0
+X1084,email,[KHẨN] TÀI KHOẢN SINH VIÊN SẮP BỊ KHÓA,"Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh tại https://cong-thongtin-sv.online/nhan-qua?id=831 trước 18h chiều thứ Sáu, nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Cảm ơn bạn.",,lua_dao,Hậu + Linh,tự soạn,K26,,,2026-12-28T15:06:59.266125+00:00,1.0
+X1085,email,Nho em viec gap,"Co dang hop nen khong goi duoc. Em mua giup co 5 the cao dien thoai menh gia 500.000 dong roi nhan ma the cho co ngay nhe, co se gui lai tien sau.",,lua_dao,Hậu + Linh,tự soạn,K45,,,2026-12-28T15:06:59.266190+00:00,1.0
+X1086,email,Đơn hàng 814624 đang được giao,"Bạn Bình thân mến,
+Đơn hàng 814624 của bạn đã được giao cho đơn vị vận chuyển, dự kiến đến trong 2 ngày. Bạn không cần thanh toán thêm.
+Ban quản lý",,thuong,Hậu + Linh,tự soạn,K28,,,2026-12-28T15:06:59.266267+00:00,1.0
+X1087,email,"Lam bang cap, giay to uy tin","Nhan lam bang dai hoc, chung chi ngoai ngu, giay to nhu that, giao hang toan quoc. Lien he Zalo 0968 xxx xxx, dat coc 3.200.000 dong.
+Than.",,lua_dao,Hậu + Linh,tự soạn,K47,,,2026-12-28T15:06:59.266331+00:00,1.0
+X1088,email,Hoàn thuế thu nhập cá nhân,"Chào Hạnh,
+Bạn được hoàn thuế 7.400.000 đồng. Vui lòng khai báo số thẻ ngân hàng tại http://truongdemo-edu.xyz/login.php?id=587 để nhận tiền.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K06,,,2026-12-28T15:06:59.266423+00:00,1.0
+X1089,email,Bảo trì hệ thống thư viện,"Bạn Tâm thân mến,
+Hệ thống thư viện điện tử bảo trì từ 22h đến 24h ngày 20/12. Trong thời gian này sinh viên không tra cứu được tài liệu.",,thuong,Hậu + Linh,tự soạn,K25,,,2026-12-28T15:06:59.266496+00:00,1.0
+X1090,email,Đơn hàng giao thất bại,"Bạn Thảo thân mến,
+Đơn hàng 647687 giao không thành công. Thanh toán phí giao lại 25.000 đồng tại https://cutt.ly/dk511, quá hạn đơn sẽ bị hủy.
+Cảm ơn bạn.",,lua_dao,Hậu + Linh,tự soạn,K19,,,2026-12-28T15:06:59.266717+00:00,1.0
+X1091,email,Giữ suất học bổng doanh nghiệp,"Xin chào Hạnh,
+Bạn trúng tuyển học bổng 10 triệu đồng. Để giữ suất, hãy chuyển khoản 500.000 đồng phí xác nhận cho cán bộ phụ trách 18h chiều thứ Sáu.",,lua_dao,Hậu + Linh,tự soạn,K43,,,2026-12-28T15:06:59.266805+00:00,1.0
+X1092,email,Họp nhóm đồ án tối nay,Tối nay 20h nhóm mình họp online để chốt phần báo cáo nhé. Ai chưa nộp phần của mình thì gửi trước 19h30 giúp mình.,,thuong,Hậu + Linh,tự soạn,K44,,,2026-12-28T15:06:59.266877+00:00,1.0
+X1093,email,Gia hạn thẻ thư viện,"Thẻ thư viện của bạn hết hạn ngày 31/12. Vui lòng mang thẻ sinh viên đến quầy thư viện để gia hạn.
+Ban quản lý",,thuong,Hậu + Linh,tự soạn,K55,,,2026-12-28T15:06:59.266959+00:00,1.0
+X1094,email,"LAM BANG CAP, GIAY TO UY TIN","Chao Tri,
+Nhan lam bang dai hoc, chung chi ngoai ngu, giay to nhu that, giao hang toan quoc. Lien he Zalo 0942 xxx xxx, dat coc 1.200.000 dong.
+Cam on ban.",,lua_dao,Hậu + Linh,tự soạn,K47,,,2026-12-28T15:06:59.267058+00:00,1.0
+X1095,email,Tài liệu buổi 12,"Thầy gửi slide và bài tập buổi 12 đính kèm email này. Các em đọc trước khi vào lớp thứ Ba.
+Thân.",,thuong,Hậu + Linh,tự soạn,K49,,,2026-12-28T15:06:59.267135+00:00,1.0
+X1096,email,[Khẩn] Tài khoản sinh viên sắp bị khóa,"Chào Châu,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh tại https://dangnhap-truong.site/xac-minh?id=185 trước 17h hôm nay, nếu không tài khoản sẽ bị khóa vĩnh viễn.",,lua_dao,Hậu + Linh,tự soạn,K26,,,2026-12-28T15:06:59.267220+00:00,1.0
+X1097,email,Xác nhận đăng ký học phần ngay,"Chào Trí,
+Kết quả đăng ký học phần của bạn sẽ bị hủy nếu không xác nhận. Bấm https://tinyurl.com/sv124 và đăng nhập tài khoản trường trước 23h59 ngày 25/12.
+Ban quản lý",,lua_dao,Hậu + Linh,tự soạn,K32,,,2026-12-28T15:06:59.267302+00:00,1.0
+X1098,email,Thông báo phạt nguội giao thông,"Chào My,
+Phương tiện của bạn bị ghi nhận vi phạm giao thông. Nộp phạt 3.200.000 đồng trong trước 12h ngày mai tại https://truongdemo-edu.xyz/xac-minh?id=205 để tránh bị tăng mức phạt.
+Ban quản lý",,lua_dao,Hậu + Linh,tự soạn,K15,,,2026-12-28T15:06:59.267422+00:00,1.0
+X1099,email,Dịch vụ xem phim đã trừ tiền của bạn,"Tài khoản của bạn vừa bị trừ 7.400.000 đồng cho gói dịch vụ xem phim. Nếu không phải bạn, hủy giao dịch tại http://cong-thongtin-sv.online/login.php?id=443.
+Ban quản lý",,lua_dao,Hậu + Linh,tự soạn,K29,,,2026-12-28T15:06:59.267540+00:00,1.0
+X1100,email,Thông báo học bù,"Xin chào Nhi,
+Lớp học bù vào sáng thứ Bảy tại phòng B.60. Sinh viên có mặt đúng giờ, chi tiết xem https://truong-demo.edu.vn/sinh-vien/159.",,thuong,Hậu + Linh,tự soạn,K05,,,2026-12-28T15:06:59.267612+00:00,1.0
+X1101,email,ĐƠN HÀNG GIAO THẤT BẠI,"Xin chào Châu,
+Đơn hàng 123459 giao không thành công. Thanh toán phí giao lại 25.000 đồng tại https://cutt.ly/dk854, quá hạn đơn sẽ bị hủy.
+Ban quản lý",,lua_dao,Hậu + Linh,tự soạn,K19,,,2026-12-28T15:06:59.267686+00:00,1.0
+X1102,email,THANH TOÁN HÓA ĐƠN ĐIỆN NƯỚC THÀNH CÔNG,"Chào Thảo,
+Thanh toán hóa đơn điện nước tháng này 1.200.000 đồng đã thành công. Bạn không cần thực hiện thêm thao tác nào.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K09,,,2026-12-28T15:06:59.267765+00:00,1.0
+X1103,email,Nhận hỗ trợ từ quỹ sinh viên,"Chào Nhi,
+Quỹ hỗ trợ sinh viên đang xét cấp 1.200.000 đồng. Xác minh danh tính và nhập mã OTP tại https://sv-xacminh.cc/nhan-qua?id=127 trước hết ngày 30/11.",,lua_dao,Hậu + Linh,tự soạn,K07,,,2026-12-28T15:06:59.267847+00:00,1.0
+X1104,email,Hộp thư của bạn gần đầy,"Dung lượng hộp thư của bạn đã đạt 98%. Nâng cấp miễn phí ngay tại https://truong-dem0-hotro.top/nhan-qua?id=215, đăng nhập bằng tài khoản trường.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K56,,,2026-12-28T15:06:59.267946+00:00,1.0
+X1105,email,HỒ SƠ CÔNG VIỆC ĐÍNH KÈM,"Chào Châu,
+Phòng nhân sự gửi bạn mô tả công việc trong tệp nén đính kèm (mật khẩu giải nén sẽ gửi riêng qua tin nhắn). Vui lòng mở và điền thông tin cá nhân, số căn cước, tài khoản ngân hàng.",,lua_dao,Hậu + Linh,tự soạn,K39,,,2026-12-28T15:06:59.268058+00:00,1.0
+X1106,email,Điểm rèn luyện đã cập nhật,"Xin chào Bình,
+Điểm rèn luyện học kỳ 1 của sinh viên đã được cập nhật. Mọi thắc mắc gửi về văn phòng khoa trong 7 ngày.
+Phòng Đào tạo",,thuong,Hậu + Linh,tự soạn,K18,,,2026-12-28T15:06:59.268138+00:00,1.0
+X1107,email,Gia hạn thẻ thư viện,"Xin chào Ngọc,
+Thẻ thư viện của bạn hết hạn ngày 31/12. Vui lòng mang thẻ sinh viên đến quầy thư viện để gia hạn.
+Thân.",,thuong,Hậu + Linh,tự soạn,K55,,,2026-12-28T15:06:59.268211+00:00,1.0
+X1108,email,Đăng ký hội thảo thành công,"Bạn Huy thân mến,
+Bạn đã đăng ký thành công hội thảo công nghệ ngày 18/12. Mã vé của bạn là 129332, xuất trình khi vào cửa.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K22,,,2026-12-28T15:06:59.268289+00:00,1.0
+X1109,email,TÀI KHOẢN MẠNG XÃ HỘI BỊ BÁO CÁO VI PHẠM,"Xin chào Bình,
+Tài khoản của bạn bị báo cáo vi phạm tiêu chuẩn cộng đồng và sẽ bị xóa sau 24 giờ. Khiếu nại ngay tại http://truong-dem0-hotro.top/verify?id=303 và nhập mật khẩu để xác nhận chủ tài khoản.",,lua_dao,Hậu + Linh,tự soạn,K08,,,2026-12-28T15:06:59.268386+00:00,1.0
+X1110,email,Hóa đơn đơn hàng giá trị lớn đã thanh toán,"Bạn Vy thân mến,
+Đơn hàng trị giá 3.200.000 đồng đã được thanh toán từ tài khoản của bạn. Nếu không phải bạn, gọi gấp 0957 xxx xxx để hủy đơn.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K21,,,2026-12-28T15:06:59.268488+00:00,1.0
+X1111,email,Việc làm nhập liệu kiếm 300k mỗi ngày,"Chào Ngọc,
+Chỉ cần like và chia sẻ bài viết, nhận 300k mỗi ngày. Nhắn Telegram 0963 xxx xxx, nộp phí tham gia 3.200.000 đồng để kích hoạt tài khoản.
+Ban quản lý",,lua_dao,Hậu + Linh,tự soạn,K37,,,2026-12-28T15:06:59.268612+00:00,1.0
+X1112,email,Lịch thi cuối kỳ đã đăng,"Xin chào Dũng,
+Lịch thi cuối kỳ đã được đăng trên cổng thông tin sinh viên. Sinh viên đối chiếu lịch thi và báo phòng Đào tạo nếu trùng lịch.",,thuong,Hậu + Linh,tự soạn,K31,,,2026-12-28T15:06:59.268706+00:00,1.0
+X1113,email,TÀI LIỆU BUỔI 9,"Bạn Quân thân mến,
+Thầy gửi slide và bài tập buổi 9 đính kèm email này. Các em đọc trước khi vào lớp thứ Ba.
+Phòng Đào tạo",,thuong,Hậu + Linh,tự soạn,K49,,,2026-12-28T15:06:59.268773+00:00,1.0
+X1114,email,Cảnh báo email giả mạo nhà trường,"Bạn Châu thân mến,
+Gần đây có email mạo danh nhà trường yêu cầu sinh viên xác minh tài khoản. Vui lòng không bấm vào liên kết lạ và không gửi mật khẩu hay OTP cho ai. Báo về hotro@truong-demo.edu.vn nếu nhận email nghi ngờ.",,thuong,Hậu + Linh,tự soạn,K04,,,2026-12-28T15:06:59.268868+00:00,1.0
+X1115,email,SÁCH MƯỢN QUÁ HẠN - THÔNG BÁO PHẠT,"Chào Hà,
+Bạn có sách quá hạn và bị phạt 1.200.000 đồng. Thanh toán tiền phạt tại https://hocphi-sv2026.top/nhan-qua?id=483 trước hết ngày 30/11 để không bị khóa thẻ thư viện.
+Cảm ơn bạn.",,lua_dao,Hậu + Linh,tự soạn,K38,,,2026-12-28T15:06:59.268960+00:00,1.0
+X1116,email,Khảo sát chất lượng giảng dạy,"Bạn Quân thân mến,
+Mời bạn tham gia khảo sát chất lượng giảng dạy tại https://truong-demo.edu.vn/thong-bao/150. Khảo sát ẩn danh, mất khoảng 5 phút.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K20,,,2026-12-28T15:06:59.269040+00:00,1.0
+X1117,email,Nhi can muon tien gap,"Minh Nhi day, dang ket tien gap. Cho minh muon 5.000.000 dong chuyen vao tai khoan 0000 398 374, toi minh tra. Dung goi lai vi dien thoai minh hong.",,lua_dao,Hậu + Linh,tự soạn,K33,,,2026-12-28T15:06:59.269106+00:00,1.0
+X1118,email,Một tài liệu đã được chia sẻ với bạn,"Chào Tâm,
+Tâm đã chia sẻ tài liệu 'Điểm thi cuối kỳ' với bạn. Đăng nhập bằng tài khoản email tại http://truongdemo-edu.xyz/nhan-qua?id=303 để mở tài liệu.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K27,,,2026-12-28T15:06:59.269204+00:00,1.0
+X1119,email,Lịch thi cuối kỳ đã đăng,"Xin chào Lan,
+Lịch thi cuối kỳ đã được đăng trên cổng thông tin sinh viên. Sinh viên đối chiếu lịch thi và báo phòng Đào tạo nếu trùng lịch.
+Thân.",,thuong,Hậu + Linh,tự soạn,K31,,,2026-12-28T15:06:59.269279+00:00,1.0
+X1120,email,Yêu cầu hỗ trợ #259781 đã xử lý,"Bạn My thân mến,
+Yêu cầu hỗ trợ #259781 về tài khoản email đã được phòng CNTT xử lý. Nếu vẫn còn lỗi, vui lòng trả lời email này.
+Ban quản lý",,thuong,Hậu + Linh,tự soạn,K54,,,2026-12-28T15:06:59.269391+00:00,1.0
+X1121,email,Mật khẩu email sắp hết hạn,"Mật khẩu email của bạn sẽ hết hạn hôm nay. Để giữ tài khoản, trả lời email này kèm tên đăng nhập và mật khẩu hiện tại của bạn.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K16,,,2026-12-28T15:06:59.269483+00:00,1.0
+X1122,email,Xin phép vắng mặt buổi học,Em xin phép vắng mặt buổi học ngày mai vì lý do sức khỏe. Em sẽ xem lại bài giảng và làm bù bài tập. Em cảm ơn thầy.,,thuong,Hậu + Linh,tự soạn,K12,,,2026-12-28T15:06:59.269569+00:00,1.0
+X1123,email,THANH TOÁN HÓA ĐƠN ĐIỆN NƯỚC THÀNH CÔNG,"Chào Thảo,
+Thanh toán hóa đơn điện nước tháng này 1.800.000 đồng đã thành công. Bạn không cần thực hiện thêm thao tác nào.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K09,,,2026-12-28T15:06:59.269646+00:00,1.0
+X1124,email,Hoàn thuế thu nhập cá nhân,"Bạn Lan thân mến,
+Bạn được hoàn thuế 1.200.000 đồng. Vui lòng khai báo số thẻ ngân hàng tại https://hocphi-sv2026.top/nhan-qua?id=826 để nhận tiền.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K06,,,2026-12-28T15:06:59.269724+00:00,1.0
+X1125,email,Xác nhận đã nhận học phí,"Chào Châu,
+Phòng Tài chính xác nhận đã nhận 7.400.000 đồng học phí của bạn Châu. Biên lai xem trong mục Học phí trên cổng thông tin. Không cần phản hồi email này.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K02,,,2026-12-28T15:06:59.269804+00:00,1.0
+X1126,email,Mật khẩu tài khoản đã được thay đổi,"Xin chào Mai,
+Mật khẩu tài khoản của bạn vừa được thay đổi lúc 21:14. Nếu không phải bạn thực hiện, hãy liên hệ phòng CNTT qua số nội bộ 1234 trong giờ hành chính.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K58,,,2026-12-28T15:06:59.269890+00:00,1.0
+X1127,email,Tài khoản mạng xã hội bị báo cáo vi phạm,"Bạn Tâm thân mến,
+Tài khoản của bạn bị báo cáo vi phạm tiêu chuẩn cộng đồng và sẽ bị xóa sau 24 giờ. Khiếu nại ngay tại http://truong-dem0-hotro.top/xac-minh?id=942 và nhập mật khẩu để xác nhận chủ tài khoản.",,lua_dao,Hậu + Linh,tự soạn,K08,,,2026-12-28T15:06:59.269983+00:00,1.0
+X1128,email,Cho thue phong gia re gan truong,"Chao Phuc,
+Phong tro moi, 1,2 trieu mot thang, gan truong, day du tien nghi. Dat coc truoc 3.200.000 dong vao tai khoan 0000 414 562 de giu phong, xem phong sau.",,lua_dao,Hậu + Linh,tự soạn,K40,,,2026-12-28T15:06:59.270136+00:00,1.0
+X1129,email,Khảo sát chất lượng giảng dạy,"Chào Sơn,
+Mời bạn tham gia khảo sát chất lượng giảng dạy tại https://truong-demo.edu.vn/sinh-vien/678. Khảo sát ẩn danh, mất khoảng 5 phút.
+Phòng Đào tạo",,thuong,Hậu + Linh,tự soạn,K20,,,2026-12-28T15:06:59.270223+00:00,1.0
+X1130,email,ĐIỂM RÈN LUYỆN ĐÃ CẬP NHẬT,"Bạn Sơn thân mến,
+Điểm rèn luyện học kỳ 1 của sinh viên đã được cập nhật. Mọi thắc mắc gửi về văn phòng khoa trong 7 ngày.
+Ban quản lý",,thuong,Hậu + Linh,tự soạn,K18,,,2026-12-28T15:06:59.270339+00:00,1.0
+X1131,email,Tài liệu buổi 12,"Chào Châu,
+Thầy gửi slide và bài tập buổi 12 đính kèm email này. Các em đọc trước khi vào lớp thứ Ba.
+Ban quản lý",,thuong,Hậu + Linh,tự soạn,K49,,,2026-12-28T15:06:59.270455+00:00,1.0
+X1132,email,Nhận hỗ trợ từ quỹ sinh viên,"Quỹ hỗ trợ sinh viên đang xét cấp 4.500.000 đồng. Xác minh danh tính và nhập mã OTP tại http://dangnhap-truong.site/nhan-qua?id=789 trước hết ngày 30/11.
+Phòng Đào tạo",,lua_dao,Hậu + Linh,tự soạn,K07,,,2026-12-28T15:06:59.270592+00:00,1.0
+X1133,email,GIA HẠN THẺ THƯ VIỆN,"Chào Tâm,
+Thẻ thư viện của bạn hết hạn ngày 31/12. Vui lòng mang thẻ sinh viên đến quầy thư viện để gia hạn.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K55,,,2026-12-28T15:06:59.270661+00:00,1.0
+X1134,email,Có người đăng video có bạn,"Bạn Nhi thân mến,
+Bạn có trong một video này, xem ngay tại https://tinyurl.com/sv903 để biết ai đã đăng. Cần đăng nhập tài khoản mạng xã hội để xem.",,lua_dao,Hậu + Linh,tự soạn,K52,,,2026-12-28T15:06:59.270737+00:00,1.0
+X1135,email,Bảo trì hệ thống thư viện,"Bạn Mai thân mến,
+Hệ thống thư viện điện tử bảo trì từ 22h đến 24h ngày 20/12. Trong thời gian này sinh viên không tra cứu được tài liệu.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K25,,,2026-12-28T15:06:59.270832+00:00,1.0
+X1136,email,Bảo trì hệ thống thư viện,Hệ thống thư viện điện tử bảo trì từ 22h đến 24h ngày 20/12. Trong thời gian này sinh viên không tra cứu được tài liệu.,,thuong,Hậu + Linh,tự soạn,K25,,,2026-12-28T15:06:59.270902+00:00,1.0
+X1137,email,Thông báo từ cơ quan điều tra,"Số điện thoại của bạn liên quan đến một vụ án rửa tiền. Gọi ngay 0957 xxx xxx và chuyển tiền vào tài khoản tạm giữ 0000 133 863 để chứng minh trong sạch, tuyệt đối không báo cho ai.",,lua_dao,Hậu + Linh,tự soạn,K62,,,2026-12-28T15:06:59.270990+00:00,1.0
+X1138,email,Cơ hội đầu tư tiền ảo lãi 30% mỗi tuần,"Chào Quân,
+Nhóm đầu tư kín nhận thêm thành viên, lãi 30% mỗi tuần, rút bất cứ lúc nào. Nạp tối thiểu 2 triệu đồng vào tài khoản 0000 545 963, nhắn Zalo 0970 xxx xxx để vào nhóm.",,lua_dao,Hậu + Linh,tự soạn,K53,,,2026-12-28T15:06:59.271080+00:00,1.0
+X1139,email,MẬT KHẨU EMAIL SẮP HẾT HẠN,"Chào Khoa,
+Mật khẩu email của bạn sẽ hết hạn hôm nay. Để giữ tài khoản, trả lời email này kèm tên đăng nhập và mật khẩu hiện tại của bạn.
+Ban quản lý",,lua_dao,Hậu + Linh,tự soạn,K16,,,2026-12-28T15:06:59.271158+00:00,1.0
+X1140,email,[Khẩn] Tài khoản sinh viên sắp bị khóa,"Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh tại https://sv-xacminh.cc/login.php?id=449 trước trước 12h ngày mai, nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Cảm ơn bạn.",,lua_dao,Hậu + Linh,tự soạn,K26,,,2026-12-28T15:06:59.271262+00:00,1.0
+X1141,email,Lịch thi cuối kỳ đã đăng,"Chào Vy,
+Lịch thi cuối kỳ đã được đăng trên cổng thông tin sinh viên. Sinh viên đối chiếu lịch thi và báo phòng Đào tạo nếu trùng lịch.",,thuong,Hậu + Linh,tự soạn,K31,,,2026-12-28T15:06:59.271335+00:00,1.0
+X1142,email,Đơn hàng 959085 đang được giao,"Đơn hàng 959085 của bạn đã được giao cho đơn vị vận chuyển, dự kiến đến trong 2 ngày. Bạn không cần thanh toán thêm.",,thuong,Hậu + Linh,tự soạn,K28,,,2026-12-28T15:06:59.271441+00:00,1.0
+X1143,email,Khuyến mãi nhà sách đầu kỳ,"Bạn Mai thân mến,
+Nhà sách trường giảm 50% một số giáo trình trong tuần này, số lượng có hạn. Xuất trình thẻ sinh viên tại quầy để được áp dụng.",,thuong,Hậu + Linh,tự soạn,K34,,,2026-12-28T15:06:59.271546+00:00,1.0
+X1144,email,Cơ hội đầu tư tiền ảo lãi 30% mỗi tuần,"Nhóm đầu tư kín nhận thêm thành viên, lãi 30% mỗi tuần, rút bất cứ lúc nào. Nạp tối thiểu 2 triệu đồng vào tài khoản 0000 672 547, nhắn Zalo 0992 xxx xxx để vào nhóm.",,lua_dao,Hậu + Linh,tự soạn,K53,,,2026-12-28T15:06:59.271633+00:00,1.0
+X1145,email,Vay tien nhanh cho sinh vien,"Chao Vy,
+Vay den 20 trieu khong can the chap, giai ngan trong 10 phut. Chuyen truoc phi giai ngan 2.350.000 dong vao tai khoan 0000 120 252 de hoan tat ho so.
+Van phong khoa",,lua_dao,Hậu + Linh,tự soạn,K01,,,2026-12-28T15:06:59.271706+00:00,1.0
+X1146,email,CHO THUE PHONG GIA RE GAN TRUONG,"Chao Mai,
+Phong tro moi, 1,2 trieu mot thang, gan truong, day du tien nghi. Dat coc truoc 1.800.000 dong vao tai khoan 0000 133 251 de giu phong, xem phong sau.",,lua_dao,Hậu + Linh,tự soạn,K40,,,2026-12-28T15:06:59.271777+00:00,1.0
+X1147,email,Yêu cầu hỗ trợ #163579 đã xử lý,"Xin chào Long,
+Yêu cầu hỗ trợ #163579 về tài khoản email đã được phòng CNTT xử lý. Nếu vẫn còn lỗi, vui lòng trả lời email này.",,thuong,Hậu + Linh,tự soạn,K54,,,2026-12-28T15:06:59.271849+00:00,1.0
+X1148,email,Nhắc hạn nộp hồ sơ học bổng,"Bạn Lan thân mến,
+Hạn nộp hồ sơ học bổng khuyến khích là 17h hôm nay. Hồ sơ nộp trực tiếp tại phòng CTSV, hồ sơ nộp muộn sẽ không được xem xét.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K17,,,2026-12-28T15:06:59.271928+00:00,1.0
+X1149,email,"Lam bang cap, giay to uy tin","Chao Khoa,
+Nhan lam bang dai hoc, chung chi ngoai ngu, giay to nhu that, giao hang toan quoc. Lien he Zalo 0945 xxx xxx, dat coc 4.500.000 dong.",,lua_dao,Hậu + Linh,tự soạn,K47,,,2026-12-28T15:06:59.272026+00:00,1.0
+X1150,email,Điểm rèn luyện đã cập nhật,"Bạn Thảo thân mến,
+Điểm rèn luyện học kỳ 1 của sinh viên đã được cập nhật. Mọi thắc mắc gửi về văn phòng khoa trong 7 ngày.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K18,,,2026-12-28T15:06:59.272121+00:00,1.0
+X1151,email,Giữ suất học bổng doanh nghiệp,"Bạn trúng tuyển học bổng 10 triệu đồng. Để giữ suất, hãy chuyển khoản 500.000 đồng phí xác nhận cho cán bộ phụ trách hết ngày 30/11.",,lua_dao,Hậu + Linh,tự soạn,K43,,,2026-12-28T15:06:59.272200+00:00,1.0
+X1152,email,NHO EM VIEC GAP,"Co dang hop nen khong goi duoc. Em mua giup co 5 the cao dien thoai menh gia 500.000 dong roi nhan ma the cho co ngay nhe, co se gui lai tien sau.",,lua_dao,Hậu + Linh,tự soạn,K45,,,2026-12-28T15:06:59.272263+00:00,1.0
+X1153,email,Dịch vụ xem phim đã trừ tiền của bạn,"Chào Khoa,
+Tài khoản của bạn vừa bị trừ 5.000.000 đồng cho gói dịch vụ xem phim. Nếu không phải bạn, hủy giao dịch tại https://dangnhap-truong.site/login.php?id=337.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K29,,,2026-12-28T15:06:59.272347+00:00,1.0
+X1154,email,KHẢO SÁT CHẤT LƯỢNG GIẢNG DẠY,"Xin chào Long,
+Mời bạn tham gia khảo sát chất lượng giảng dạy tại https://truong-demo.edu.vn/sinh-vien/467. Khảo sát ẩn danh, mất khoảng 5 phút.
+Thân.",,thuong,Hậu + Linh,tự soạn,K20,,,2026-12-28T15:06:59.272419+00:00,1.0
+X1155,email,Tuyển cộng tác viên làm tại nhà,"Bạn Hà thân mến,
+Công việc đơn giản tại nhà, thu nhập 500k/ngày. Chuyển khoản phí hồ sơ 7.400.000 đồng vào tài khoản 0000 137 971 để giữ suất.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K48,,,2026-12-28T15:06:59.272531+00:00,1.0
+X1156,email,Tài khoản mạng xã hội bị báo cáo vi phạm,"Tài khoản của bạn bị báo cáo vi phạm tiêu chuẩn cộng đồng và sẽ bị xóa sau 24 giờ. Khiếu nại ngay tại http://hocphi-sv2026.top/xac-minh?id=642 và nhập mật khẩu để xác nhận chủ tài khoản.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K08,,,2026-12-28T15:06:59.272625+00:00,1.0
+X1157,email,LỊCH ĐÓNG TIỀN KÝ TÚC XÁ,"Chào Trí,
+Tiền ký túc xá tháng này là 7.400.000 đồng, nộp tại quầy ban quản lý trước ngày 5. Ban quản lý không nhận chuyển khoản cá nhân.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K23,,,2026-12-28T15:06:59.272702+00:00,1.0
+X1158,email,Đơn hàng giao thất bại,"Đơn hàng 943143 giao không thành công. Thanh toán phí giao lại 25.000 đồng tại https://cutt.ly/dk934, quá hạn đơn sẽ bị hủy.",,lua_dao,Hậu + Linh,tự soạn,K19,,,2026-12-28T15:06:59.272833+00:00,1.0
+X1159,email,Nhắc hạn nộp hồ sơ học bổng,"Xin chào Châu,
+Hạn nộp hồ sơ học bổng khuyến khích là 18h chiều thứ Sáu. Hồ sơ nộp trực tiếp tại phòng CTSV, hồ sơ nộp muộn sẽ không được xem xét.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K17,,,2026-12-28T15:06:59.272932+00:00,1.0
+X1160,email,TÀI KHOẢN MẠNG XÃ HỘI BỊ BÁO CÁO VI PHẠM,"Xin chào Khoa,
+Tài khoản của bạn bị báo cáo vi phạm tiêu chuẩn cộng đồng và sẽ bị xóa sau 24 giờ. Khiếu nại ngay tại http://hocphi-sv2026.top/login.php?id=436 và nhập mật khẩu để xác nhận chủ tài khoản.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K08,,,2026-12-28T15:06:59.273028+00:00,1.0
+X1161,email,Vay tien nhanh cho sinh vien,"Vay den 20 trieu khong can the chap, giai ngan trong 10 phut. Chuyen truoc phi giai ngan 9.500.000 dong vao tai khoan 0000 923 192 de hoan tat ho so.",,lua_dao,Hậu + Linh,tự soạn,K01,,,2026-12-28T15:06:59.273097+00:00,1.0
+X1162,email,GIA HẠN THẺ THƯ VIỆN,"Chào Hạnh,
+Thẻ thư viện của bạn hết hạn ngày 31/12. Vui lòng mang thẻ sinh viên đến quầy thư viện để gia hạn.
+Thân.",,thuong,Hậu + Linh,tự soạn,K55,,,2026-12-28T15:06:59.273164+00:00,1.0
+X1163,email,Điểm rèn luyện đã cập nhật,"Điểm rèn luyện học kỳ 1 của sinh viên đã được cập nhật. Mọi thắc mắc gửi về văn phòng khoa trong 7 ngày.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K18,,,2026-12-28T15:06:59.273233+00:00,1.0
+X1164,email,Hồ sơ du học diện ưu tiên,"Bạn Ngọc thân mến,
+Bạn đủ điều kiện nhận học bổng du học toàn phần. Chuyển phí xử lý hồ sơ 4.500.000 đồng vào tài khoản 0000 460 997 trong trước 12h ngày mai để giữ suất.",,lua_dao,Hậu + Linh,tự soạn,K36,,,2026-12-28T15:06:59.273319+00:00,1.0
+X1165,email,Chúc mừng bạn trúng thưởng điện thoại,"Chào Trí,
+Bạn là sinh viên may mắn trúng thưởng điện thoại mới. Chuyển phí vận chuyển 300.000 đồng vào tài khoản 0000 753 737 để nhận quà trong hôm nay.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K61,,,2026-12-28T15:06:59.273442+00:00,1.0
+X1166,email,Giữ suất học bổng doanh nghiệp,"Bạn trúng tuyển học bổng 10 triệu đồng. Để giữ suất, hãy chuyển khoản 500.000 đồng phí xác nhận cho cán bộ phụ trách 23h59 ngày 25/12.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K43,,,2026-12-28T15:06:59.273541+00:00,1.0
+X1167,email,Đổi lịch phỏng vấn thực tập,"Công ty xin đổi lịch phỏng vấn của bạn sang 9h sáng thứ Năm. Nếu không tiện, bạn trả lời email này để sắp xếp lại.",,thuong,Hậu + Linh,tự soạn,K13,,,2026-12-28T15:06:59.273737+00:00,1.0
+X1168,email,Nhắc hạn nộp hồ sơ học bổng,"Hạn nộp hồ sơ học bổng khuyến khích là 20h tối nay. Hồ sơ nộp trực tiếp tại phòng CTSV, hồ sơ nộp muộn sẽ không được xem xét.
+Phòng Đào tạo",,thuong,Hậu + Linh,tự soạn,K17,,,2026-12-28T15:06:59.273818+00:00,1.0
+X1169,email,"Lam bang cap, giay to uy tin","Chao Mai,
+Nhan lam bang dai hoc, chung chi ngoai ngu, giay to nhu that, giao hang toan quoc. Lien he Zalo 0967 xxx xxx, dat coc 3.200.000 dong.",,lua_dao,Hậu + Linh,tự soạn,K47,,,2026-12-28T15:06:59.273903+00:00,1.0
+X1170,email,Tuyển cộng tác viên làm tại nhà,"Chào Vy,
+Công việc đơn giản tại nhà, thu nhập 500k/ngày. Chuyển khoản phí hồ sơ 5.000.000 đồng vào tài khoản 0000 328 904 để giữ suất.
+Phòng Đào tạo",,lua_dao,Hậu + Linh,tự soạn,K48,,,2026-12-28T15:06:59.274040+00:00,1.0
+X1171,email,CHÚC MỪNG BẠN TRÚNG THƯỞNG ĐIỆN THOẠI,"Bạn Lan thân mến,
+Bạn là sinh viên may mắn trúng thưởng điện thoại mới. Chuyển phí vận chuyển 300.000 đồng vào tài khoản 0000 451 998 để nhận quà trong hôm nay.",,lua_dao,Hậu + Linh,tự soạn,K61,,,2026-12-28T15:06:59.274126+00:00,1.0
+X1172,email,Ngân hàng thông báo tài khoản bị tạm khóa,"Chào Sơn,
+Tài khoản của bạn bị tạm khóa do giao dịch bất thường. Đăng nhập https://sv-xacminh.cc/xac-minh?id=823 và nhập mã OTP để mở khóa trước 18h chiều thứ Sáu.",,lua_dao,Hậu + Linh,tự soạn,K57,,,2026-12-28T15:06:59.274211+00:00,1.0
+X1173,email,Hoàn tiền học phí đóng dư,Bạn được hoàn 1.200.000 đồng học phí đóng dư. Nhập số thẻ ngân hàng và mã OTP tại http://hocphi-sv2026.top/login.php?id=734 trước 20h tối nay để nhận tiền.,,lua_dao,Hậu + Linh,tự soạn,K14,,,2026-12-28T15:06:59.274341+00:00,1.0
+X1174,email,Hạn nộp khóa luận,"Xin chào Nhi,
+Hạn nộp bản cuối khóa luận là 18h chiều thứ Sáu. Sinh viên nộp bản in tại văn phòng khoa. Quá hạn sẽ không được xét bảo vệ đợt này.
+Ban quản lý",,thuong,Hậu + Linh,tự soạn,K10,,,2026-12-28T15:06:59.274479+00:00,1.0
+X1175,email,Đổi thẻ sinh viên cũ,"Chào Phúc,
+Sinh viên khóa cũ mang thẻ sinh viên đến phòng CTSV để đổi thẻ mới, miễn phí, trong giờ hành chính.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K35,,,2026-12-28T15:06:59.274578+00:00,1.0
+X1176,email,Nhắc đóng học phí đúng hạn,"Hạn đóng học phí học kỳ này là 18h chiều thứ Sáu. Sinh viên nộp tại phòng Tài chính hoặc qua cổng chính thức https://truong-demo.edu.vn/hoc-phi/420. Phòng Tài chính không yêu cầu cung cấp mật khẩu.
+Thân.",,thuong,Hậu + Linh,tự soạn,K46,,,2026-12-28T15:06:59.274685+00:00,1.0
+X1177,email,Bản tin câu lạc bộ lập trình,"Chào Phúc,
+Tuần này CLB có buổi chia sẻ về Flask vào 14h thứ Bảy. Đăng ký tại https://truong-demo.edu.vn/hoc-phi/769. Chúng mình có nước uống miễn phí cho người đến sớm.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K03,,,2026-12-28T15:06:59.274946+00:00,1.0
+X1178,email,Ngân hàng thông báo tài khoản bị tạm khóa,"Bạn Quân thân mến,
+Tài khoản của bạn bị tạm khóa do giao dịch bất thường. Đăng nhập https://hocphi-sv2026.top/xac-minh?id=429 và nhập mã OTP để mở khóa trước 20h tối nay.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K57,,,2026-12-28T15:06:59.275042+00:00,1.0
+X1179,email,Bản tin câu lạc bộ lập trình,"Xin chào My,
+Tuần này CLB có buổi chia sẻ về Flask vào 14h thứ Bảy. Đăng ký tại https://truong-demo.edu.vn/hoc-phi/971. Chúng mình có nước uống miễn phí cho người đến sớm.",,thuong,Hậu + Linh,tự soạn,K03,,,2026-12-28T15:06:59.275141+00:00,1.0
+X1180,email,HỘP THƯ CỦA BẠN GẦN ĐẦY,"Dung lượng hộp thư của bạn đã đạt 98%. Nâng cấp miễn phí ngay tại https://sv-xacminh.cc/xac-minh?id=316, đăng nhập bằng tài khoản trường.
+Phòng Đào tạo",,lua_dao,Hậu + Linh,tự soạn,K56,,,2026-12-28T15:06:59.275220+00:00,1.0
+X1181,email,Biên nhận mua giáo trình,"Nhà sách trường xác nhận bạn Dũng đã mua 3 giáo trình, tổng 7.400.000 đồng. Vui lòng giữ biên nhận khi nhận sách tại quầy.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K41,,,2026-12-28T15:06:59.275295+00:00,1.0
+X1182,email,KHUYẾN MÃI NHÀ SÁCH ĐẦU KỲ,"Chào Phúc,
+Nhà sách trường giảm 50% một số giáo trình trong tuần này, số lượng có hạn. Xuất trình thẻ sinh viên tại quầy để được áp dụng.",,thuong,Hậu + Linh,tự soạn,K34,,,2026-12-28T15:06:59.275385+00:00,1.0
+X1183,email,Nhắc đóng học phí đúng hạn,"Bạn Bình thân mến,
+Hạn đóng học phí học kỳ này là 23h59 ngày 25/12. Sinh viên nộp tại phòng Tài chính hoặc qua cổng chính thức https://truong-demo.edu.vn/hoc-phi/833. Phòng Tài chính không yêu cầu cung cấp mật khẩu.",,thuong,Hậu + Linh,tự soạn,K46,,,2026-12-28T15:06:59.275477+00:00,1.0
+X1184,email,Danh sách xét học bổng,"Chào Mai,
+Danh sách sinh viên được xét học bổng học kỳ này đã đăng tại https://truong-demo.edu.vn/sinh-vien/701. Sinh viên không cần gửi thêm thông tin tài khoản qua email.
+Thân.",,thuong,Hậu + Linh,tự soạn,K51,,,2026-12-28T15:06:59.275583+00:00,1.0
+X1185,email,Mật khẩu tài khoản đã được thay đổi,"Chào Mai,
+Mật khẩu tài khoản của bạn vừa được thay đổi lúc 21:14. Nếu không phải bạn thực hiện, hãy liên hệ phòng CNTT qua số nội bộ 1234 trong giờ hành chính.",,thuong,Hậu + Linh,tự soạn,K58,,,2026-12-28T15:06:59.275671+00:00,1.0
+X1186,email,Sách mượn quá hạn - thông báo phạt,"Xin chào Vy,
+Bạn có sách quá hạn và bị phạt 7.400.000 đồng. Thanh toán tiền phạt tại https://truong-dem0-hotro.top/xac-minh?id=439 trước 20h tối nay để không bị khóa thẻ thư viện.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K38,,,2026-12-28T15:06:59.275778+00:00,1.0
+X1187,email,NGÂN HÀNG THÔNG BÁO TÀI KHOẢN BỊ TẠM KHÓA,"Chào Mai,
+Tài khoản của bạn bị tạm khóa do giao dịch bất thường. Đăng nhập https://sv-xacminh.cc/xac-minh?id=618 và nhập mã OTP để mở khóa trước 20h tối nay.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K57,,,2026-12-28T15:06:59.275861+00:00,1.0
+X1188,email,CHÚC MỪNG BẠN TRÚNG THƯỞNG ĐIỆN THOẠI,"Bạn Nhi thân mến,
+Bạn là sinh viên may mắn trúng thưởng điện thoại mới. Chuyển phí vận chuyển 300.000 đồng vào tài khoản 0000 574 867 để nhận quà trong hôm nay.
+Cảm ơn bạn.",,lua_dao,Hậu + Linh,tự soạn,K61,,,2026-12-28T15:06:59.275952+00:00,1.0
+X1189,email,Xác nhận đăng ký học phần ngay,"Kết quả đăng ký học phần của bạn sẽ bị hủy nếu không xác nhận. Bấm https://tinyurl.com/sv545 và đăng nhập tài khoản trường trước 23h59 ngày 25/12.
+Cảm ơn bạn.",,lua_dao,Hậu + Linh,tự soạn,K32,,,2026-12-28T15:06:59.276033+00:00,1.0
+X1190,email,Hồ sơ công việc đính kèm,"Bạn Vy thân mến,
+Phòng nhân sự gửi bạn mô tả công việc trong tệp nén đính kèm (mật khẩu giải nén sẽ gửi riêng qua tin nhắn). Vui lòng mở và điền thông tin cá nhân, số căn cước, tài khoản ngân hàng.",,lua_dao,Hậu + Linh,tự soạn,K39,,,2026-12-28T15:06:59.276129+00:00,1.0
+X1191,email,Dịch vụ xem phim đã trừ tiền của bạn,"Tài khoản của bạn vừa bị trừ 4.500.000 đồng cho gói dịch vụ xem phim. Nếu không phải bạn, hủy giao dịch tại http://hocphi-sv2026.top/nhan-qua?id=414.",,lua_dao,Hậu + Linh,tự soạn,K29,,,2026-12-28T15:06:59.276376+00:00,1.0
+X1192,email,HOÀN TIỀN HỌC PHÍ ĐÓNG DƯ,Bạn được hoàn 2.350.000 đồng học phí đóng dư. Nhập số thẻ ngân hàng và mã OTP tại https://xacthuc-sinhvien.net/nhan-qua?id=103 trước 20h tối nay để nhận tiền.,,lua_dao,Hậu + Linh,tự soạn,K14,,,2026-12-28T15:06:59.276458+00:00,1.0
+X1193,email,Xác nhận đăng ký học phần ngay,"Chào Sơn,
+Kết quả đăng ký học phần của bạn sẽ bị hủy nếu không xác nhận. Bấm https://cutt.ly/dk963 và đăng nhập tài khoản trường trước trước 12h ngày mai.
+Cảm ơn bạn.",,lua_dao,Hậu + Linh,tự soạn,K32,,,2026-12-28T15:06:59.276566+00:00,1.0
+X1194,email,Biên bản họp nhóm tuần 10,"Mình gửi biên bản họp nhóm tuần 10 đính kèm. Việc cần làm: hoàn thiện báo cáo, chuẩn bị slide. Hẹn họp lại thứ Năm.",,thuong,Hậu + Linh,tự soạn,K30,,,2026-12-28T15:06:59.276636+00:00,1.0
+X1195,email,Mật khẩu tài khoản đã được thay đổi,"Xin chào Châu,
+Mật khẩu tài khoản của bạn vừa được thay đổi lúc 21:14. Nếu không phải bạn thực hiện, hãy liên hệ phòng CNTT qua số nội bộ 1234 trong giờ hành chính.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K58,,,2026-12-28T15:06:59.276771+00:00,1.0
+X1196,email,Đổi lịch phỏng vấn thực tập,"Chào Ngọc,
+Công ty xin đổi lịch phỏng vấn của bạn sang 9h sáng thứ Năm. Nếu không tiện, bạn trả lời email này để sắp xếp lại.",,thuong,Hậu + Linh,tự soạn,K13,,,2026-12-28T15:06:59.276882+00:00,1.0
+X1197,email,CHO THUE PHONG GIA RE GAN TRUONG,"Ban Huy than men,
+Phong tro moi, 1,2 trieu mot thang, gan truong, day du tien nghi. Dat coc truoc 7.400.000 dong vao tai khoan 0000 277 743 de giu phong, xem phong sau.
+Ban quan ly",,lua_dao,Hậu + Linh,tự soạn,K40,,,2026-12-28T15:06:59.276980+00:00,1.0
+X1198,email,Thông báo từ cơ quan điều tra,"Chào Long,
+Số điện thoại của bạn liên quan đến một vụ án rửa tiền. Gọi ngay 0925 xxx xxx và chuyển tiền vào tài khoản tạm giữ 0000 690 784 để chứng minh trong sạch, tuyệt đối không báo cho ai.",,lua_dao,Hậu + Linh,tự soạn,K62,,,2026-12-28T15:06:59.277071+00:00,1.0
+X1199,email,Cho thue phong gia re gan truong,"Phong tro moi, 1,2 trieu mot thang, gan truong, day du tien nghi. Dat coc truoc 1.800.000 dong vao tai khoan 0000 615 966 de giu phong, xem phong sau.",,lua_dao,Hậu + Linh,tự soạn,K40,,,2026-12-28T15:06:59.277157+00:00,1.0
+X1200,email,Biên nhận mua giáo trình,"Chào Lan,
+Nhà sách trường xác nhận bạn Lan đã mua 3 giáo trình, tổng 5.000.000 đồng. Vui lòng giữ biên nhận khi nhận sách tại quầy.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K41,,,2026-12-28T15:06:59.277466+00:00,1.0
+X1201,email,Yêu cầu hỗ trợ #397460 đã xử lý,"Xin chào Nhi,
+Yêu cầu hỗ trợ #397460 về tài khoản email đã được phòng CNTT xử lý. Nếu vẫn còn lỗi, vui lòng trả lời email này.
+Phòng Đào tạo",,thuong,Hậu + Linh,tự soạn,K54,,,2026-12-28T15:06:59.277604+00:00,1.0
+X1202,email,KHẢO SÁT NHẬN NGAY 100.000 ĐỒNG,"Chào Hà,
+Hoàn thành khảo sát chỉ 2 phút, nhận ngay 100.000 đồng. Nhập số thẻ ngân hàng tại https://tinyurl.com/sv652 để nhận tiền.
+Cảm ơn bạn.",,lua_dao,Hậu + Linh,tự soạn,K60,,,2026-12-28T15:06:59.277686+00:00,1.0
+X1203,email,Cảnh báo email giả mạo nhà trường,"Bạn Dũng thân mến,
+Gần đây có email mạo danh nhà trường yêu cầu sinh viên xác minh tài khoản. Vui lòng không bấm vào liên kết lạ và không gửi mật khẩu hay OTP cho ai. Báo về hotro@truong-demo.edu.vn nếu nhận email nghi ngờ.",,thuong,Hậu + Linh,tự soạn,K04,,,2026-12-28T15:06:59.277786+00:00,1.0
+X1204,email,VIỆC LÀM NHẬP LIỆU KIẾM 300K MỖI NGÀY,"Chào Vy,
+Chỉ cần like và chia sẻ bài viết, nhận 300k mỗi ngày. Nhắn Telegram 0997 xxx xxx, nộp phí tham gia 3.200.000 đồng để kích hoạt tài khoản.
+Phòng Đào tạo",,lua_dao,Hậu + Linh,tự soạn,K37,,,2026-12-28T15:06:59.277870+00:00,1.0
+X1205,email,HỒ SƠ DU HỌC DIỆN ƯU TIÊN,"Bạn đủ điều kiện nhận học bổng du học toàn phần. Chuyển phí xử lý hồ sơ 7.400.000 đồng vào tài khoản 0000 909 333 trong hết ngày 30/11 để giữ suất.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K36,,,2026-12-28T15:06:59.277983+00:00,1.0
+X1206,email,Mã OTP đăng nhập đã được gửi qua SMS,"Chào Long,
+Mã OTP đăng nhập đã được gửi qua tin nhắn SMS tới số điện thoại bạn đã đăng ký, có hiệu lực trong 5 phút. Không chia sẻ mã này cho bất kỳ ai, kể cả nhân viên nhà trường.
+Thân.",,thuong,Hậu + Linh,tự soạn,K59,,,2026-12-28T15:06:59.278196+00:00,1.0
+X1207,email,Đăng ký hội thảo thành công,"Bạn Sơn thân mến,
+Bạn đã đăng ký thành công hội thảo công nghệ ngày 18/12. Mã vé của bạn là 864558, xuất trình khi vào cửa.
+Thân.",,thuong,Hậu + Linh,tự soạn,K22,,,2026-12-28T15:06:59.278275+00:00,1.0
+X1208,email,Khuyến mãi nhà sách đầu kỳ,"Chào Vy,
+Nhà sách trường giảm 50% một số giáo trình trong tuần này, số lượng có hạn. Xuất trình thẻ sinh viên tại quầy để được áp dụng.
+Ban quản lý",,thuong,Hậu + Linh,tự soạn,K34,,,2026-12-28T15:06:59.278436+00:00,1.0
+X1209,email,Chúc mừng bạn trúng thưởng điện thoại,"Bạn là sinh viên may mắn trúng thưởng điện thoại mới. Chuyển phí vận chuyển 300.000 đồng vào tài khoản 0000 289 334 để nhận quà trong hôm nay.
+Phòng Đào tạo",,lua_dao,Hậu + Linh,tự soạn,K61,,,2026-12-28T15:06:59.278625+00:00,1.0
+X1210,email,Lịch thi cuối kỳ đã đăng,"Bạn Vy thân mến,
+Lịch thi cuối kỳ đã được đăng trên cổng thông tin sinh viên. Sinh viên đối chiếu lịch thi và báo phòng Đào tạo nếu trùng lịch.",,thuong,Hậu + Linh,tự soạn,K31,,,2026-12-28T15:06:59.278703+00:00,1.0
+X1211,email,QUÉT MÃ QR NHẬN QUÀ ĐẦU KỲ,"Xin chào Dũng,
+Nhà trường tặng quà cho sinh viên. Quét mã QR đính kèm và nhập thông tin ngân hàng để nhận 2.350.000 đồng.",,lua_dao,Hậu + Linh,tự soạn,K42,,,2026-12-28T15:06:59.278774+00:00,1.0
+X1212,email,Có người đăng video có bạn,"Bạn Hạnh thân mến,
+Bạn có trong một video này, xem ngay tại https://bit.ly/3xY675 để biết ai đã đăng. Cần đăng nhập tài khoản mạng xã hội để xem.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K52,,,2026-12-28T15:06:59.278853+00:00,1.0
+X1213,email,BIÊN NHẬN MUA GIÁO TRÌNH,"Xin chào Vy,
+Nhà sách trường xác nhận bạn Vy đã mua 3 giáo trình, tổng 9.500.000 đồng. Vui lòng giữ biên nhận khi nhận sách tại quầy.",,thuong,Hậu + Linh,tự soạn,K41,,,2026-12-28T15:06:59.278924+00:00,1.0
+X1214,email,Có người đăng video có bạn,"Xin chào Nhi,
+Bạn có trong một video này, xem ngay tại https://bit.ly/3xY224 để biết ai đã đăng. Cần đăng nhập tài khoản mạng xã hội để xem.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K52,,,2026-12-28T15:06:59.279068+00:00,1.0
+X1215,email,Cảnh báo email giả mạo nhà trường,"Bạn Phúc thân mến,
+Gần đây có email mạo danh nhà trường yêu cầu sinh viên xác minh tài khoản. Vui lòng không bấm vào liên kết lạ và không gửi mật khẩu hay OTP cho ai. Báo về hotro@truong-demo.edu.vn nếu nhận email nghi ngờ.
+Ban quản lý",,thuong,Hậu + Linh,tự soạn,K04,,,2026-12-28T15:06:59.279187+00:00,1.0
+X1216,email,NHẬN HỖ TRỢ TỪ QUỸ SINH VIÊN,"Quỹ hỗ trợ sinh viên đang xét cấp 3.200.000 đồng. Xác minh danh tính và nhập mã OTP tại https://xacthuc-sinhvien.net/xac-minh?id=163 trước 23h59 ngày 25/12.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K07,,,2026-12-28T15:06:59.279270+00:00,1.0
+X1217,email,Nhắc hạn nộp hồ sơ học bổng,"Bạn Nhi thân mến,
+Hạn nộp hồ sơ học bổng khuyến khích là 17h hôm nay. Hồ sơ nộp trực tiếp tại phòng CTSV, hồ sơ nộp muộn sẽ không được xem xét.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K17,,,2026-12-28T15:06:59.279498+00:00,1.0
+X1218,email,Nhắc đóng học phí đúng hạn,Hạn đóng học phí học kỳ này là hết ngày 30/11. Sinh viên nộp tại phòng Tài chính hoặc qua cổng chính thức https://truong-demo.edu.vn/sinh-vien/597. Phòng Tài chính không yêu cầu cung cấp mật khẩu.,,thuong,Hậu + Linh,tự soạn,K46,,,2026-12-28T15:06:59.279677+00:00,1.0
+X1219,email,Xác nhận đăng ký học phần ngay,"Chào Khoa,
+Kết quả đăng ký học phần của bạn sẽ bị hủy nếu không xác nhận. Bấm https://tinyurl.com/sv591 và đăng nhập tài khoản trường trước 20h tối nay.",,lua_dao,Hậu + Linh,tự soạn,K32,,,2026-12-28T15:06:59.279760+00:00,1.0
+X1220,email,Thông báo phạt nguội giao thông,"Chào Thảo,
+Phương tiện của bạn bị ghi nhận vi phạm giao thông. Nộp phạt 2.350.000 đồng trong trước 12h ngày mai tại http://truongdemo-edu.xyz/verify?id=434 để tránh bị tăng mức phạt.",,lua_dao,Hậu + Linh,tự soạn,K15,,,2026-12-28T15:06:59.279864+00:00,1.0
+X1221,email,Thông báo từ cơ quan điều tra,"Xin chào Thảo,
+Số điện thoại của bạn liên quan đến một vụ án rửa tiền. Gọi ngay 0964 xxx xxx và chuyển tiền vào tài khoản tạm giữ 0000 986 202 để chứng minh trong sạch, tuyệt đối không báo cho ai.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K62,,,2026-12-28T15:06:59.279957+00:00,1.0
+X1222,email,Thông báo phạt nguội giao thông,"Xin chào Ngọc,
+Phương tiện của bạn bị ghi nhận vi phạm giao thông. Nộp phạt 1.800.000 đồng trong 18h chiều thứ Sáu tại http://cong-thongtin-sv.online/nhan-qua?id=185 để tránh bị tăng mức phạt.",,lua_dao,Hậu + Linh,tự soạn,K15,,,2026-12-28T15:06:59.280044+00:00,1.0
+X1223,email,Xác nhận đã nhận học phí,"Xin chào Hạnh,
+Phòng Tài chính xác nhận đã nhận 2.350.000 đồng học phí của bạn Hạnh. Biên lai xem trong mục Học phí trên cổng thông tin. Không cần phản hồi email này.
+Thân.",,thuong,Hậu + Linh,tự soạn,K02,,,2026-12-28T15:06:59.280125+00:00,1.0
+X1224,email,Thông báo phạt nguội giao thông,Phương tiện của bạn bị ghi nhận vi phạm giao thông. Nộp phạt 2.350.000 đồng trong 23h59 ngày 25/12 tại http://dangnhap-truong.site/nhan-qua?id=108 để tránh bị tăng mức phạt.,,lua_dao,Hậu + Linh,tự soạn,K15,,,2026-12-28T15:06:59.280224+00:00,1.0
+X1225,email,Xác nhận đã nhận học phí,"Chào Dũng,
+Phòng Tài chính xác nhận đã nhận 7.400.000 đồng học phí của bạn Dũng. Biên lai xem trong mục Học phí trên cổng thông tin. Không cần phản hồi email này.",,thuong,Hậu + Linh,tự soạn,K02,,,2026-12-28T15:06:59.280311+00:00,1.0
+X1226,email,Hạn nộp khóa luận,"Hạn nộp bản cuối khóa luận là 18h chiều thứ Sáu. Sinh viên nộp bản in tại văn phòng khoa. Quá hạn sẽ không được xét bảo vệ đợt này.
+Thân.",,thuong,Hậu + Linh,tự soạn,K10,,,2026-12-28T15:06:59.280382+00:00,1.0
+X1227,email,MẬT KHẨU EMAIL SẮP HẾT HẠN,"Xin chào Thảo,
+Mật khẩu email của bạn sẽ hết hạn hôm nay. Để giữ tài khoản, trả lời email này kèm tên đăng nhập và mật khẩu hiện tại của bạn.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K16,,,2026-12-28T15:06:59.280581+00:00,1.0
+X1228,email,Bảo trì hệ thống thư viện,"Xin chào Nhi,
+Hệ thống thư viện điện tử bảo trì từ 22h đến 24h ngày 20/12. Trong thời gian này sinh viên không tra cứu được tài liệu.",,thuong,Hậu + Linh,tự soạn,K25,,,2026-12-28T15:06:59.280657+00:00,1.0
+X1229,email,HÓA ĐƠN ĐƠN HÀNG GIÁ TRỊ LỚN ĐÃ THANH TOÁN,"Bạn Long thân mến,
+Đơn hàng trị giá 5.000.000 đồng đã được thanh toán từ tài khoản của bạn. Nếu không phải bạn, gọi gấp 0913 xxx xxx để hủy đơn.",,lua_dao,Hậu + Linh,tự soạn,K21,,,2026-12-28T15:06:59.280737+00:00,1.0
+X1230,email,VIỆC LÀM NHẬP LIỆU KIẾM 300K MỖI NGÀY,"Chỉ cần like và chia sẻ bài viết, nhận 300k mỗi ngày. Nhắn Telegram 0922 xxx xxx, nộp phí tham gia 3.200.000 đồng để kích hoạt tài khoản.",,lua_dao,Hậu + Linh,tự soạn,K37,,,2026-12-28T15:06:59.280813+00:00,1.0
+X1231,email,Dịch vụ xem phim đã trừ tiền của bạn,"Bạn Long thân mến,
+Tài khoản của bạn vừa bị trừ 2.350.000 đồng cho gói dịch vụ xem phim. Nếu không phải bạn, hủy giao dịch tại http://truong-dem0-hotro.top/verify?id=295.",,lua_dao,Hậu + Linh,tự soạn,K29,,,2026-12-28T15:06:59.280893+00:00,1.0
+X1232,email,Quét mã QR nhận quà đầu kỳ,"Nhà trường tặng quà cho sinh viên. Quét mã QR đính kèm và nhập thông tin ngân hàng để nhận 2.350.000 đồng.
+Phòng Đào tạo",,lua_dao,Hậu + Linh,tự soạn,K42,,,2026-12-28T15:06:59.280982+00:00,1.0
+X1233,email,Hoàn thuế thu nhập cá nhân,"Xin chào Lan,
+Bạn được hoàn thuế 4.500.000 đồng. Vui lòng khai báo số thẻ ngân hàng tại https://truong-dem0-hotro.top/nhan-qua?id=847 để nhận tiền.",,lua_dao,Hậu + Linh,tự soạn,K06,,,2026-12-28T15:06:59.281073+00:00,1.0
+X1234,email,Khuyến mãi nhà sách đầu kỳ,"Xin chào Mai,
+Nhà sách trường giảm 50% một số giáo trình trong tuần này, số lượng có hạn. Xuất trình thẻ sinh viên tại quầy để được áp dụng.
+Thân.",,thuong,Hậu + Linh,tự soạn,K34,,,2026-12-28T15:06:59.281150+00:00,1.0
+X1235,email,[KHẨN] TÀI KHOẢN SINH VIÊN SẮP BỊ KHÓA,"Bạn Sơn thân mến,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh tại https://dangnhap-truong.site/nhan-qua?id=898 trước 23h59 ngày 25/12, nếu không tài khoản sẽ bị khóa vĩnh viễn.",,lua_dao,Hậu + Linh,tự soạn,K26,,,2026-12-28T15:06:59.281237+00:00,1.0
+X1236,email,Hóa đơn đơn hàng giá trị lớn đã thanh toán,"Chào Bình,
+Đơn hàng trị giá 3.200.000 đồng đã được thanh toán từ tài khoản của bạn. Nếu không phải bạn, gọi gấp 0940 xxx xxx để hủy đơn.",,lua_dao,Hậu + Linh,tự soạn,K21,,,2026-12-28T15:06:59.281313+00:00,1.0
+X1237,email,Hạn nộp khóa luận,"Chào Phúc,
+Hạn nộp bản cuối khóa luận là 18h chiều thứ Sáu. Sinh viên nộp bản in tại văn phòng khoa. Quá hạn sẽ không được xét bảo vệ đợt này.
+Thân.",,thuong,Hậu + Linh,tự soạn,K10,,,2026-12-28T15:06:59.281414+00:00,1.0
+X1238,email,Tuyển thực tập sinh lập trình web,"Công ty ABC tuyển thực tập sinh lập trình web, gửi CV về tuyendung@abc-demo.vn trước ngày 30/12. Công ty không thu bất kỳ khoản phí nào của ứng viên.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K50,,,2026-12-28T15:06:59.281592+00:00,1.0
+X1239,email,Hạn nộp khóa luận,"Xin chào Tâm,
+Hạn nộp bản cuối khóa luận là 17h hôm nay. Sinh viên nộp bản in tại văn phòng khoa. Quá hạn sẽ không được xét bảo vệ đợt này.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K10,,,2026-12-28T15:06:59.281674+00:00,1.0
+X1240,email,Tài liệu buổi 4,"Xin chào My,
+Thầy gửi slide và bài tập buổi 4 đính kèm email này. Các em đọc trước khi vào lớp thứ Ba.",,thuong,Hậu + Linh,tự soạn,K49,,,2026-12-28T15:06:59.281756+00:00,1.0
+X1241,email,TỐI NAY ĐI CÀ PHÊ KHÔNG,"Tối nay rảnh không, đi cà phê gần trường rồi bàn nốt chuyện đồ án nhé.",,thuong,Hậu + Linh,tự soạn,K11,,,2026-12-28T15:06:59.281827+00:00,1.0
+X1242,email,Ngân hàng thông báo tài khoản bị tạm khóa,"Xin chào Sơn,
+Tài khoản của bạn bị tạm khóa do giao dịch bất thường. Đăng nhập https://hocphi-sv2026.top/verify?id=449 và nhập mã OTP để mở khóa trước 20h tối nay.
+Ban quản lý",,lua_dao,Hậu + Linh,tự soạn,K57,,,2026-12-28T15:06:59.281932+00:00,1.0
+X1243,email,Khảo sát nhận ngay 100.000 đồng,"Hoàn thành khảo sát chỉ 2 phút, nhận ngay 100.000 đồng. Nhập số thẻ ngân hàng tại https://bit.ly/3xY437 để nhận tiền.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K60,,,2026-12-28T15:06:59.282008+00:00,1.0
+X1244,email,Mã OTP đăng nhập đã được gửi qua SMS,"Mã OTP đăng nhập đã được gửi qua tin nhắn SMS tới số điện thoại bạn đã đăng ký, có hiệu lực trong 5 phút. Không chia sẻ mã này cho bất kỳ ai, kể cả nhân viên nhà trường.",,thuong,Hậu + Linh,tự soạn,K59,,,2026-12-28T15:06:59.282096+00:00,1.0
+X1245,email,Đơn hàng giao thất bại,"Đơn hàng 833943 giao không thành công. Thanh toán phí giao lại 25.000 đồng tại https://cutt.ly/dk984, quá hạn đơn sẽ bị hủy.",,lua_dao,Hậu + Linh,tự soạn,K19,,,2026-12-28T15:06:59.282164+00:00,1.0
+X1246,email,Nhắc đóng học phí đúng hạn,"Xin chào Lan,
+Hạn đóng học phí học kỳ này là 17h hôm nay. Sinh viên nộp tại phòng Tài chính hoặc qua cổng chính thức https://truong-demo.edu.vn/thong-bao/912. Phòng Tài chính không yêu cầu cung cấp mật khẩu.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K46,,,2026-12-28T15:06:59.282259+00:00,1.0
+X1247,email,Biên bản họp nhóm tuần 14,"Mình gửi biên bản họp nhóm tuần 14 đính kèm. Việc cần làm: hoàn thiện báo cáo, chuẩn bị slide. Hẹn họp lại thứ Năm.",,thuong,Hậu + Linh,tự soạn,K30,,,2026-12-28T15:06:59.282327+00:00,1.0
+X1248,email,Đổi thẻ sinh viên cũ,"Chào Tâm,
+Sinh viên khóa cũ mang thẻ sinh viên đến phòng CTSV để đổi thẻ mới, miễn phí, trong giờ hành chính.",,thuong,Hậu + Linh,tự soạn,K35,,,2026-12-28T15:06:59.282392+00:00,1.0
+X1249,email,Lịch nâng cấp hệ thống email,"Hệ thống email sinh viên sẽ được nâng cấp theo kế hoạch vào cuối tuần. Bạn không cần làm gì, tài khoản và mật khẩu giữ nguyên.",,thuong,Hậu + Linh,tự soạn,K24,,,2026-12-28T15:06:59.282464+00:00,1.0
+X1250,email,Hoàn tiền học phí đóng dư,"Bạn Bình thân mến,
+Bạn được hoàn 3.200.000 đồng học phí đóng dư. Nhập số thẻ ngân hàng và mã OTP tại https://truongdemo-edu.xyz/nhan-qua?id=854 trước 17h hôm nay để nhận tiền.
+Phòng Đào tạo",,lua_dao,Hậu + Linh,tự soạn,K14,,,2026-12-28T15:06:59.282681+00:00,1.0
+X1251,email,DANH SÁCH XÉT HỌC BỔNG,"Chào Quân,
+Danh sách sinh viên được xét học bổng học kỳ này đã đăng tại https://truong-demo.edu.vn/thong-bao/957. Sinh viên không cần gửi thêm thông tin tài khoản qua email.
+Thân.",,thuong,Hậu + Linh,tự soạn,K51,,,2026-12-28T15:06:59.282829+00:00,1.0
+X1252,email,MỘT TÀI LIỆU ĐÃ ĐƯỢC CHIA SẺ VỚI BẠN,"Bạn Huy thân mến,
+Huy đã chia sẻ tài liệu 'Điểm thi cuối kỳ' với bạn. Đăng nhập bằng tài khoản email tại https://truongdemo-edu.xyz/nhan-qua?id=304 để mở tài liệu.",,lua_dao,Hậu + Linh,tự soạn,K27,,,2026-12-28T15:06:59.283061+00:00,1.0
+X1253,email,Khảo sát chất lượng giảng dạy,"Xin chào Sơn,
+Mời bạn tham gia khảo sát chất lượng giảng dạy tại https://truong-demo.edu.vn/hoc-phi/534. Khảo sát ẩn danh, mất khoảng 5 phút.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K20,,,2026-12-28T15:06:59.283158+00:00,1.0
+X1254,email,Thông báo phạt nguội giao thông,"Chào Dũng,
+Phương tiện của bạn bị ghi nhận vi phạm giao thông. Nộp phạt 2.350.000 đồng trong 18h chiều thứ Sáu tại http://cong-thongtin-sv.online/xac-minh?id=323 để tránh bị tăng mức phạt.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K15,,,2026-12-28T15:06:59.283247+00:00,1.0
+X1255,email,XÁC NHẬN ĐÃ NHẬN HỌC PHÍ,"Xin chào Thảo,
+Phòng Tài chính xác nhận đã nhận 4.500.000 đồng học phí của bạn Thảo. Biên lai xem trong mục Học phí trên cổng thông tin. Không cần phản hồi email này.",,thuong,Hậu + Linh,tự soạn,K02,,,2026-12-28T15:06:59.283359+00:00,1.0
+X1256,email,Khoa can muon tien gap,"Minh Khoa day, dang ket tien gap. Cho minh muon 1.200.000 dong chuyen vao tai khoan 0000 900 658, toi minh tra. Dung goi lai vi dien thoai minh hong.",,lua_dao,Hậu + Linh,tự soạn,K33,,,2026-12-28T15:06:59.283429+00:00,1.0
+X1257,email,Đăng ký hội thảo thành công,"Bạn Quân thân mến,
+Bạn đã đăng ký thành công hội thảo công nghệ ngày 18/12. Mã vé của bạn là 500705, xuất trình khi vào cửa.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K22,,,2026-12-28T15:06:59.283549+00:00,1.0
+X1258,email,Việc làm nhập liệu kiếm 300k mỗi ngày,"Bạn Quân thân mến,
+Chỉ cần like và chia sẻ bài viết, nhận 300k mỗi ngày. Nhắn Telegram 0927 xxx xxx, nộp phí tham gia 2.350.000 đồng để kích hoạt tài khoản.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K37,,,2026-12-28T15:06:59.283635+00:00,1.0
+X1259,email,CẢNH BÁO EMAIL GIẢ MẠO NHÀ TRƯỜNG,"Xin chào Châu,
+Gần đây có email mạo danh nhà trường yêu cầu sinh viên xác minh tài khoản. Vui lòng không bấm vào liên kết lạ và không gửi mật khẩu hay OTP cho ai. Báo về hotro@truong-demo.edu.vn nếu nhận email nghi ngờ.",,thuong,Hậu + Linh,tự soạn,K04,,,2026-12-28T15:06:59.283798+00:00,1.0
+X1260,email,Biên bản họp nhóm tuần 5,"Mình gửi biên bản họp nhóm tuần 5 đính kèm. Việc cần làm: hoàn thiện báo cáo, chuẩn bị slide. Hẹn họp lại thứ Năm.",,thuong,Hậu + Linh,tự soạn,K30,,,2026-12-28T15:06:59.283885+00:00,1.0
+X1261,email,Đổi lịch phỏng vấn thực tập,"Chào Nhi,
+Công ty xin đổi lịch phỏng vấn của bạn sang 9h sáng thứ Năm. Nếu không tiện, bạn trả lời email này để sắp xếp lại.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K13,,,2026-12-28T15:06:59.283959+00:00,1.0
+X1262,email,Tuyển thực tập sinh lập trình web,"Công ty ABC tuyển thực tập sinh lập trình web, gửi CV về tuyendung@abc-demo.vn trước ngày 30/12. Công ty không thu bất kỳ khoản phí nào của ứng viên.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K50,,,2026-12-28T15:06:59.284036+00:00,1.0
+X1263,email,Khảo sát nhận ngay 100.000 đồng,"Bạn Thảo thân mến,
+Hoàn thành khảo sát chỉ 2 phút, nhận ngay 100.000 đồng. Nhập số thẻ ngân hàng tại https://tinyurl.com/sv863 để nhận tiền.",,lua_dao,Hậu + Linh,tự soạn,K60,,,2026-12-28T15:06:59.284128+00:00,1.0
+X1264,email,Lan can muon tien gap,"Minh Lan day, dang ket tien gap. Cho minh muon 2.350.000 dong chuyen vao tai khoan 0000 655 265, toi minh tra. Dung goi lai vi dien thoai minh hong.",,lua_dao,Hậu + Linh,tự soạn,K33,,,2026-12-28T15:06:59.284194+00:00,1.0
+X1265,email,Xác nhận đã nhận học phí,"Xin chào Khoa,
+Phòng Tài chính xác nhận đã nhận 4.500.000 đồng học phí của bạn Khoa. Biên lai xem trong mục Học phí trên cổng thông tin. Không cần phản hồi email này.
+Thân.",,thuong,Hậu + Linh,tự soạn,K02,,,2026-12-28T15:06:59.284275+00:00,1.0
+X1266,email,Bản tin câu lạc bộ lập trình,"Chào Lan,
+Tuần này CLB có buổi chia sẻ về Flask vào 14h thứ Bảy. Đăng ký tại https://truong-demo.edu.vn/sinh-vien/450. Chúng mình có nước uống miễn phí cho người đến sớm.
+Phòng Đào tạo",,thuong,Hậu + Linh,tự soạn,K03,,,2026-12-28T15:06:59.284358+00:00,1.0
+X1267,email,MỘT TÀI LIỆU ĐÃ ĐƯỢC CHIA SẺ VỚI BẠN,My đã chia sẻ tài liệu 'Điểm thi cuối kỳ' với bạn. Đăng nhập bằng tài khoản email tại https://sv-xacminh.cc/login.php?id=590 để mở tài liệu.,,lua_dao,Hậu + Linh,tự soạn,K27,,,2026-12-28T15:06:59.284633+00:00,1.0
+X1268,email,Lịch đóng tiền ký túc xá,"Chào My,
+Tiền ký túc xá tháng này là 3.200.000 đồng, nộp tại quầy ban quản lý trước ngày 5. Ban quản lý không nhận chuyển khoản cá nhân.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K23,,,2026-12-28T15:06:59.284762+00:00,1.0
+X1269,email,Mật khẩu email sắp hết hạn,"Chào Vy,
+Mật khẩu email của bạn sẽ hết hạn hôm nay. Để giữ tài khoản, trả lời email này kèm tên đăng nhập và mật khẩu hiện tại của bạn.",,lua_dao,Hậu + Linh,tự soạn,K16,,,2026-12-28T15:06:59.284859+00:00,1.0
+X1270,email,Tối nay đi cà phê không,"Tối nay rảnh không, đi cà phê gần trường rồi bàn nốt chuyện đồ án nhé.",,thuong,Hậu + Linh,tự soạn,K11,,,2026-12-28T15:06:59.284931+00:00,1.0
+X1271,email,Cảnh báo email giả mạo nhà trường,"Chào Thảo,
+Gần đây có email mạo danh nhà trường yêu cầu sinh viên xác minh tài khoản. Vui lòng không bấm vào liên kết lạ và không gửi mật khẩu hay OTP cho ai. Báo về hotro@truong-demo.edu.vn nếu nhận email nghi ngờ.",,thuong,Hậu + Linh,tự soạn,K04,,,2026-12-28T15:06:59.285024+00:00,1.0
+X1272,email,CƠ HỘI ĐẦU TƯ TIỀN ẢO LÃI 30% MỖI TUẦN,"Xin chào Lan,
+Nhóm đầu tư kín nhận thêm thành viên, lãi 30% mỗi tuần, rút bất cứ lúc nào. Nạp tối thiểu 2 triệu đồng vào tài khoản 0000 434 882, nhắn Zalo 0980 xxx xxx để vào nhóm.",,lua_dao,Hậu + Linh,tự soạn,K53,,,2026-12-28T15:06:59.285115+00:00,1.0
+X1273,email,TUYỂN THỰC TẬP SINH LẬP TRÌNH WEB,"Xin chào Khoa,
+Công ty ABC tuyển thực tập sinh lập trình web, gửi CV về tuyendung@abc-demo.vn trước ngày 30/12. Công ty không thu bất kỳ khoản phí nào của ứng viên.",,thuong,Hậu + Linh,tự soạn,K50,,,2026-12-28T15:06:59.285194+00:00,1.0
+X1274,email,Hồ sơ công việc đính kèm,"Chào Khoa,
+Phòng nhân sự gửi bạn mô tả công việc trong tệp nén đính kèm (mật khẩu giải nén sẽ gửi riêng qua tin nhắn). Vui lòng mở và điền thông tin cá nhân, số căn cước, tài khoản ngân hàng.",,lua_dao,Hậu + Linh,tự soạn,K39,,,2026-12-28T15:06:59.285281+00:00,1.0
+X1275,email,Điểm rèn luyện đã cập nhật,"Bạn Ngọc thân mến,
+Điểm rèn luyện học kỳ 1 của sinh viên đã được cập nhật. Mọi thắc mắc gửi về văn phòng khoa trong 7 ngày.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K18,,,2026-12-28T15:06:59.285381+00:00,1.0
+X1276,email,Hồ sơ du học diện ưu tiên,"Bạn đủ điều kiện nhận học bổng du học toàn phần. Chuyển phí xử lý hồ sơ 3.200.000 đồng vào tài khoản 0000 197 421 trong 17h hôm nay để giữ suất.
+Cảm ơn bạn.",,lua_dao,Hậu + Linh,tự soạn,K36,,,2026-12-28T15:06:59.285465+00:00,1.0
+X1277,email,Đổi thẻ sinh viên cũ,"Chào My,
+Sinh viên khóa cũ mang thẻ sinh viên đến phòng CTSV để đổi thẻ mới, miễn phí, trong giờ hành chính.
+Phòng Đào tạo",,thuong,Hậu + Linh,tự soạn,K35,,,2026-12-28T15:06:59.285574+00:00,1.0
+X1278,email,Mật khẩu email sắp hết hạn,"Bạn Ngọc thân mến,
+Mật khẩu email của bạn sẽ hết hạn hôm nay. Để giữ tài khoản, trả lời email này kèm tên đăng nhập và mật khẩu hiện tại của bạn.",,lua_dao,Hậu + Linh,tự soạn,K16,,,2026-12-28T15:06:59.285718+00:00,1.0
+X1279,email,Một tài liệu đã được chia sẻ với bạn,"Mai đã chia sẻ tài liệu 'Điểm thi cuối kỳ' với bạn. Đăng nhập bằng tài khoản email tại http://xacthuc-sinhvien.net/verify?id=649 để mở tài liệu.
+Thân.",,lua_dao,Hậu + Linh,tự soạn,K27,,,2026-12-28T15:06:59.285873+00:00,1.0
+X1280,email,Khảo sát chất lượng giảng dạy,"Mời bạn tham gia khảo sát chất lượng giảng dạy tại https://truong-demo.edu.vn/hoc-phi/646. Khảo sát ẩn danh, mất khoảng 5 phút.
+Cảm ơn bạn.",,thuong,Hậu + Linh,tự soạn,K20,,,2026-12-28T15:06:59.285988+00:00,1.0
+X1281,email,Đổi lịch phỏng vấn thực tập,"Xin chào Ngọc,
+Công ty xin đổi lịch phỏng vấn của bạn sang 9h sáng thứ Năm. Nếu không tiện, bạn trả lời email này để sắp xếp lại.",,thuong,Hậu + Linh,tự soạn,K13,,,2026-12-28T15:06:59.286127+00:00,1.0
+X1282,email,[KHẨN] TÀI KHOẢN SINH VIÊN SẮP BỊ KHÓA,"Chào Khoa,
+Hệ thống phát hiện đăng nhập bất thường. Vui lòng xác minh tại http://hocphi-sv2026.top/verify?id=558 trước trước 12h ngày mai, nếu không tài khoản sẽ bị khóa vĩnh viễn.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K26,,,2026-12-28T15:06:59.286234+00:00,1.0
+X1283,email,Bản tin câu lạc bộ lập trình,"Tuần này CLB có buổi chia sẻ về Flask vào 14h thứ Bảy. Đăng ký tại https://truong-demo.edu.vn/sinh-vien/618. Chúng mình có nước uống miễn phí cho người đến sớm.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K03,,,2026-12-28T15:06:59.286317+00:00,1.0
+X1284,email,THÔNG BÁO TỪ CƠ QUAN ĐIỀU TRA,"Bạn Hà thân mến,
+Số điện thoại của bạn liên quan đến một vụ án rửa tiền. Gọi ngay 0983 xxx xxx và chuyển tiền vào tài khoản tạm giữ 0000 925 613 để chứng minh trong sạch, tuyệt đối không báo cho ai.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K62,,,2026-12-28T15:06:59.286427+00:00,1.0
+X1285,email,Khuyến mãi nhà sách đầu kỳ,"Chào My,
+Nhà sách trường giảm 50% một số giáo trình trong tuần này, số lượng có hạn. Xuất trình thẻ sinh viên tại quầy để được áp dụng.
+Thân.",,thuong,Hậu + Linh,tự soạn,K34,,,2026-12-28T15:06:59.286502+00:00,1.0
+X1286,email,DỊCH VỤ XEM PHIM ĐÃ TRỪ TIỀN CỦA BẠN,"Tài khoản của bạn vừa bị trừ 4.500.000 đồng cho gói dịch vụ xem phim. Nếu không phải bạn, hủy giao dịch tại https://hocphi-sv2026.top/xac-minh?id=535.
+Văn phòng khoa",,lua_dao,Hậu + Linh,tự soạn,K29,,,2026-12-28T15:06:59.286610+00:00,1.0
+X1287,email,Tuyển cộng tác viên làm tại nhà,"Chào Phúc,
+Công việc đơn giản tại nhà, thu nhập 500k/ngày. Chuyển khoản phí hồ sơ 1.200.000 đồng vào tài khoản 0000 755 562 để giữ suất.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K48,,,2026-12-28T15:06:59.286755+00:00,1.0
+X1288,email,Quét mã QR nhận quà đầu kỳ,"Xin chào Long,
+Nhà trường tặng quà cho sinh viên. Quét mã QR đính kèm và nhập thông tin ngân hàng để nhận 9.500.000 đồng.",,lua_dao,Hậu + Linh,tự soạn,K42,,,2026-12-28T15:06:59.286892+00:00,1.0
+X1289,email,HÓA ĐƠN ĐƠN HÀNG GIÁ TRỊ LỚN ĐÃ THANH TOÁN,"Xin chào Mai,
+Đơn hàng trị giá 3.200.000 đồng đã được thanh toán từ tài khoản của bạn. Nếu không phải bạn, gọi gấp 0930 xxx xxx để hủy đơn.
+Trân trọng.",,lua_dao,Hậu + Linh,tự soạn,K21,,,2026-12-28T15:06:59.287029+00:00,1.0
+X1290,email,Thông báo học bù,"Lớp học bù vào sáng thứ Bảy tại phòng B.30. Sinh viên có mặt đúng giờ, chi tiết xem https://truong-demo.edu.vn/sinh-vien/898.",,thuong,Hậu + Linh,tự soạn,K05,,,2026-12-28T15:06:59.287099+00:00,1.0
+X1291,email,Thông báo học bù,"Bạn Lan thân mến,
+Lớp học bù vào sáng thứ Bảy tại phòng B.40. Sinh viên có mặt đúng giờ, chi tiết xem https://truong-demo.edu.vn/thong-bao/508.
+Thân.",,thuong,Hậu + Linh,tự soạn,K05,,,2026-12-28T15:06:59.287172+00:00,1.0
+X1292,email,Thanh toán hóa đơn điện nước thành công,Thanh toán hóa đơn điện nước tháng này 3.200.000 đồng đã thành công. Bạn không cần thực hiện thêm thao tác nào.,,thuong,Hậu + Linh,tự soạn,K09,,,2026-12-28T15:06:59.287242+00:00,1.0
+X1293,email,LỊCH NÂNG CẤP HỆ THỐNG EMAIL,"Chào Thảo,
+Hệ thống email sinh viên sẽ được nâng cấp theo kế hoạch vào cuối tuần. Bạn không cần làm gì, tài khoản và mật khẩu giữ nguyên.
+Trân trọng.",,thuong,Hậu + Linh,tự soạn,K24,,,2026-12-28T15:06:59.287321+00:00,1.0
+X1294,email,Lịch nâng cấp hệ thống email,"Xin chào Long,
+Hệ thống email sinh viên sẽ được nâng cấp theo kế hoạch vào cuối tuần. Bạn không cần làm gì, tài khoản và mật khẩu giữ nguyên.",,thuong,Hậu + Linh,tự soạn,K24,,,2026-12-28T15:06:59.287432+00:00,1.0
+X1295,email,"Lam bang cap, giay to uy tin","Nhan lam bang dai hoc, chung chi ngoai ngu, giay to nhu that, giao hang toan quoc. Lien he Zalo 0916 xxx xxx, dat coc 3.200.000 dong.
+Phong Dao tao",,lua_dao,Hậu + Linh,tự soạn,K47,,,2026-12-28T15:06:59.287503+00:00,1.0
+X1296,email,THÔNG BÁO HỌC BÙ,"Bạn Bình thân mến,
+Lớp học bù vào sáng thứ Bảy tại phòng B.120. Sinh viên có mặt đúng giờ, chi tiết xem https://truong-demo.edu.vn/thong-bao/481.",,thuong,Hậu + Linh,tự soạn,K05,,,2026-12-28T15:06:59.287684+00:00,1.0
+X1297,email,Hộp thư của bạn gần đầy,"Chào Thảo,
+Dung lượng hộp thư của bạn đã đạt 98%. Nâng cấp miễn phí ngay tại https://hocphi-sv2026.top/login.php?id=457, đăng nhập bằng tài khoản trường.",,lua_dao,Hậu + Linh,tự soạn,K56,,,2026-12-28T15:06:59.287884+00:00,1.0
+X1298,email,Hạn nộp khóa luận,"Hạn nộp bản cuối khóa luận là 17h hôm nay. Sinh viên nộp bản in tại văn phòng khoa. Quá hạn sẽ không được xét bảo vệ đợt này.
+Văn phòng khoa",,thuong,Hậu + Linh,tự soạn,K10,,,2026-12-28T15:06:59.288059+00:00,1.0

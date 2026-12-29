@@ -1,0 +1,25 @@
+ma,url,nhan,ma_nhom,kich_ban
+T01,https://library.example/books,thuong,G01,Tra cứu từ trang nội bộ đã đối chiếu
+T02,https://library-notice.test/books/verify?id=1,lua_dao,G01,Thư mạo danh yêu cầu nhập mật khẩu
+T03,https://campus.example/news,thuong,G02,Tra cứu từ trang nội bộ đã đối chiếu
+T04,https://campus-notice.test/news/verify?id=2,lua_dao,G02,Thư mạo danh yêu cầu nhập mật khẩu
+T05,https://seminar.example/agenda,thuong,G03,Tra cứu từ trang nội bộ đã đối chiếu
+T06,https://seminar-notice.test/agenda/verify?id=3,lua_dao,G03,Thư mạo danh yêu cầu nhập mật khẩu
+T07,https://canteen.example/menu,thuong,G04,Tra cứu từ trang nội bộ đã đối chiếu
+T08,https://canteen-notice.test/menu/verify?id=4,lua_dao,G04,Thư mạo danh yêu cầu nhập mật khẩu
+T09,https://dorm.example/rooms,thuong,G05,Tra cứu từ trang nội bộ đã đối chiếu
+T10,https://dorm-notice.test/rooms/verify?id=5,lua_dao,G05,Thư mạo danh yêu cầu nhập mật khẩu
+T11,https://class.example/calendar,thuong,G06,Tra cứu từ trang nội bộ đã đối chiếu
+T12,https://class-notice.test/calendar/verify?id=6,lua_dao,G06,Thư mạo danh yêu cầu nhập mật khẩu
+T13,https://alumni.example/meeting,thuong,G07,Tra cứu từ trang nội bộ đã đối chiếu
+T14,https://alumni-notice.test/meeting/verify?id=7,lua_dao,G07,Thư mạo danh yêu cầu nhập mật khẩu
+T15,https://sports.example/teams,thuong,G08,Tra cứu từ trang nội bộ đã đối chiếu
+T16,https://sports-notice.test/teams/verify?id=8,lua_dao,G08,Thư mạo danh yêu cầu nhập mật khẩu
+T17,https://lab.example/results,thuong,G09,Tra cứu từ trang nội bộ đã đối chiếu
+T18,https://lab-notice.test/results/verify?id=9,lua_dao,G09,Thư mạo danh yêu cầu nhập mật khẩu
+T19,https://science.example/papers,thuong,G10,Tra cứu từ trang nội bộ đã đối chiếu
+T20,https://science-notice.test/papers/verify?id=10,lua_dao,G10,Thư mạo danh yêu cầu nhập mật khẩu
+T21,https://course.example/syllabus,thuong,G11,Tra cứu từ trang nội bộ đã đối chiếu
+T22,https://course-notice.test/syllabus/verify?id=11,lua_dao,G11,Thư mạo danh yêu cầu nhập mật khẩu
+T23,https://event.example/program,thuong,G12,Tra cứu từ trang nội bộ đã đối chiếu
+T24,https://event-notice.test/program/verify?id=12,lua_dao,G12,Thư mạo danh yêu cầu nhập mật khẩu

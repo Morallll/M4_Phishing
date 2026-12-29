@@ -1,0 +1,17 @@
+{
+  "ma": "DEMO-EMAIL",
+  "label": "thuong",
+  "annotator": "terminal_demo",
+  "before": 1,
+  "error": {
+    "ok": false,
+    "code": "SENSITIVE",
+    "message": "Từ chối lưu: mẫu chứa dãy giống căn cước, giá trị mật khẩu hoặc OTP theo chính sách.",
+    "violations": [
+      "ID_NUMBER"
+    ],
+    "row_errors": [],
+    "inserted": 0
+  },
+  "after": 1
+}

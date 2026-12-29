@@ -139,7 +139,7 @@ E1 dùng TF-IDF và hồi quy logistic. Với seed 42, chương trình tách 59 
 |---|---:|---:|---:|---:|
 | 95 email | 79,55% | 100% | 88,61% | 90,53% |
 
-Mô hình phát hiện 35/35 thư lừa đảo, phân loại đúng 51/60 thư thường và cảnh báo nhầm 9 thư. Các độ đo này chỉ áp dụng cho tập email giữ lại. Kênh URL chưa có kết quả đánh giá độc lập trên tập giữ lại.
+Mô hình phát hiện 35/35 thư lừa đảo, phân loại đúng 51/60 thư thường và cảnh báo nhầm 9 thư. Các độ đo này chỉ áp dụng cho tập email giữ lại. Ở ngưỡng 0,2, mô hình URL cảnh báo cả 80 mẫu trong kho và cả 24 mẫu giả lập mới, kể cả toàn bộ địa chỉ thường.
 
 - **Bản tích hợp E1** – [Báo cáo](evidence/integrated/report.json), [lượt 1](evidence/integrated/run_1.json), [lượt 2](evidence/integrated/run_2.json). Môi trường tham chiếu dùng Python 3.12.16, Scikit-learn 1.8.0, pandas 2.2.3, NumPy 2.3.5 và PyYAML 6.0.3.
 - **Thử nghiệm E1u trước tích hợp** – [Độ đo trên 30 email](evidence/FR-06/metrics.json) và [báo cáo tái lập](evidence/FR-08/reproducibility_report.json). Muốn thử E1u trên kho hiện tại, cài `underthesea` trong môi trường ảo rồi thêm `--model E1u` vào lệnh `bridge.py` với thư mục đầu ra mới.
@@ -183,10 +183,20 @@ Mô hình phát hiện 35/35 thư lừa đảo, phân loại đúng 51/60 thư t
 
 ## 9. Giới hạn và hướng phát triển
 
-Các cảnh báo nhầm của E1 tập trung ở hai khuôn K23 và K58. Nhóm cần bổ sung thông báo thanh toán và bảo mật hợp lệ, kiểm tra lại trên các khuôn mới và đánh giá riêng kênh URL. Với E1, thư thường có thể hiển thị tối đa hai từ hoặc cụm từ có đóng góp dương vào nhãn dự đoán. Giao diện hiển thị riêng nhận xét từ các quy tắc rà soát nội dung.
+Các cảnh báo nhầm của E1 tập trung ở hai khuôn K23 và K58. Nhóm cần bổ sung thông báo thanh toán và bảo mật hợp lệ, kiểm tra lại trên các khuôn mới và kiểm tra URL trên dữ liệu thực có nguồn gốc rõ ràng. Với E1, thư thường có thể hiển thị tối đa hai từ hoặc cụm từ có đóng góp dương vào nhãn dự đoán. Giao diện hiển thị riêng nhận xét từ các quy tắc rà soát nội dung.
 
 ## 10. Nguồn và giấy phép
 
 Bản tích hợp kết hợp phần quản lý mẫu của Linh với [mã nguồn của Hậu](https://github.com/lnph229/m4-phishing/tree/f73a875) và gói cập nhật của nhóm. Bộ email có 120 mẫu ban đầu và 298 mẫu tự soạn bổ sung. Các mẫu dùng cho học tập, kiểm thử và đánh giá trong phạm vi đồ án.
 
 Xem [thông báo giấy phép MIT của thành phần bên thứ ba](THIRD_PARTY_LICENSE.txt). Đối chiếu 80 cặp URL và nhãn trong SQLite cho kết quả trùng với `data/url_mau.csv` của nhóm. Trường nguồn trong SQLite để trống. [PhishVN](https://github.com/vuthainguyen1602/phishvn) tách giấy phép mã nguồn MIT và dữ liệu CC BY 4.0. Chưa có căn cứ để gán giấy phép dữ liệu đó cho 80 URL của M4.
+
+## Kiểm tra bằng chứng bổ sung
+
+Mở [phiếu tự kiểm](evidence/nghiem_thu.md) và [ma trận truy vết](docs/truy_vet.csv). Chạy tại thư mục gốc sau khi cài thư viện. Đổi tên thư mục đích nếu đã tồn tại.
+
+```powershell
+.\.venv\Scripts\python.exe verify_m4.py --out evidence/kiem_lai
+```
+
+Đối chiếu với [kết quả gốc](evidence/audit/results/url.json). Tệp agreement.json tính lại Kappa từ hai cột nhãn. storage.json ghi số mẫu trước và sau thử nghiệm FR-02. predictions.csv liệt kê từng dự đoán URL. timing.json chứa các lần đo HTTP trên Flask, thời gian thay đổi tùy máy. Bộ giả lập nằm riêng và không thay đổi 498 mẫu.

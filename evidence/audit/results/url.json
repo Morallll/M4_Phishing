@@ -1,0 +1,26 @@
+{
+  "threshold": 0.2,
+  "sha256": "00c5021498b6e85796a0d0a0dff5e3d6d3f0514db36c65e97a697dd8cd193b12",
+  "inventory": {
+    "tp": 40,
+    "fp": 40,
+    "fn": 0,
+    "tn": 0,
+    "n": 80,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "accuracy": 0.5
+  },
+  "synthetic": {
+    "tp": 12,
+    "fp": 12,
+    "fn": 0,
+    "tn": 0,
+    "n": 24,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "accuracy": 0.5
+  }
+}

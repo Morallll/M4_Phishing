@@ -1,0 +1,13 @@
+ma,yeu_cau,ca,phuong_phap,ma_nguon,bang_chung,ket_qua
+FR-01,Nhập và tra cứu,TC01,Demo,main.py,evidence/audit/results/storage.json,Đạt
+FR-02,Chặn dữ liệu nhạy cảm,TC02,Kiểm thử,storage.py,evidence/rebuild/tests_linux.txt,Đạt
+FR-03,Quy ước nhãn,TC03,Rà soát,docs/QUY_UOC_NHAN.md,evidence/integrated/report.json,Đạt
+FR-04,Tách theo khuôn email,TC04,Kiểm thử,bridge.py,evidence/integrated/report.json,Đạt trên email
+FR-05,Phân loại mẫu mới,TC05,Kiểm thử,bridge.py,evidence/rebuild/browser.json,Đạt trên hai email mẫu
+FR-06,Precision và Recall,TC06,Kiểm thử,bridge.py,evidence/integrated/run_1.json,Đạt trên email
+FR-07,Lý do cho cả hai nhãn,TC07,Demo,static/js/script.js,evidence/rebuild/browser.json,Đạt
+FR-08,Tái lập dự đoán,TC08,Kiểm thử,bridge.py,evidence/integrated/run_2.json,Đạt trên email
+NFR-01,Không gửi thư,TC09,Rà soát,app.py,bridge.py,Đạt
+NFR-02,Tách hộp thư,TC10,Rà soát,config.yaml,app.py,Đạt
+NFR-03,Dựng lại,TC11,Demo,README.md,evidence/rebuild/tests_linux.txt,Đạt trong môi trường ảo mới trên Linux
+NFR-04,Giao diện tiếng Việt,TC12,Demo,templates/index.html,evidence/rebuild/browser.json,Đạt

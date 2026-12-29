@@ -1,0 +1,31 @@
+{
+  "n": 298,
+  "labels": [
+    "lua_dao",
+    "thuong",
+    "khong_chac"
+  ],
+  "rows": "Linh",
+  "columns": "Hau",
+  "counts": [
+    [
+      152,
+      0,
+      0
+    ],
+    [
+      0,
+      146,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "agree": 298,
+  "observed": 1.0,
+  "expected": 0.5002026935723616,
+  "kappa": 1.0
+}

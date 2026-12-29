@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Phát hiện email và URL lừa đảo</title>
+
+    <link
+      rel="stylesheet"
+      href="/static/css/style.css"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo">MAIL GUARD</div>
+        <p>M4 · Phan Văn Hoài Linh &amp; Lê Nguyễn Phước Hậu</p>
+      </header>
+
+      <main>
+        <section class="intro">
+          <h1>Kiểm tra email hoặc URL</h1>
+          <p id="info">Đang đọc thông tin bộ dữ liệu…</p>
+          <p>Chỉ dùng mẫu đã ẩn thông tin cá nhân. Nội dung kiểm tra không được thêm vào kho.</p>
+        </section>
+        <section class="form-box">
+          <fieldset><legend>Loại dữ liệu</legend>
+            <label><input type="radio" name="kind" value="email" checked> Email</label>
+            <label><input type="radio" name="kind" value="url"> URL</label>
+          </fieldset>
+          <div id="mailFields">
+          <label for="title">Tiêu đề email</label>
+          <input type="text" id="title" placeholder="Nhập tiêu đề email..." />
+
+          <label for="content">Nội dung email</label>
+          <textarea
+            id="content"
+            rows="9"
+            placeholder="Dán nội dung email cần kiểm tra..."
+          ></textarea>
+
+          </div>
+          <div class="hidden" id="urlFields">
+            <label for="url">Địa chỉ cần kiểm tra</label>
+            <input id="url" type="text" placeholder="https://example.org" maxlength="4096">
+            <p>Chỉ phân tích chuỗi địa chỉ, không mở liên kết.</p>
+          </div>
+          <p style="color:#16498d;font-size:14px;margin-top:12px">FR-02 · Chặn OTP 6 chữ số, mật khẩu và dãy số giống căn cước.</p>
+          <div id="errorMessage" class="error hidden" role="alert" tabindex="-1"></div>
+          <button id="checkButton" onclick="checkEmail()">
+            Kiểm tra email
+          </button>
+        </section>
+
+        <section id="result" class="result hidden">
+          <h2 id="resultTitle"></h2>
+
+          <p id="resultDescription"></p>
+
+          <div id="confidence"></div>
+
+          <div id="indicatorSection">
+            <h3>Dấu hiệu đáng ngờ</h3>
+            <ul id="indicatorList"></ul>
+          </div>
+        </section>
+
+
+      </main>
+
+      <footer>M4 · Phan Văn Hoài Linh &amp; Lê Nguyễn Phước Hậu</footer>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+  </body>
+</html>

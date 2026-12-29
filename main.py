@@ -77,7 +77,7 @@ def snapshot(store,directory,version,rules):
 
 def parser():
     ap=argparse.ArgumentParser(description='M4 FR-01 đến FR-03: kho mẫu và quy ước, chỉ chạy terminal.')
-    ap.add_argument('--db',type=Path,default=ROOT/'data/m4.sqlite3',help='Đường dẫn SQLite; đặt trước tên lệnh.')
+    ap.add_argument('--db',type=Path,default=ROOT/'data/m4_498_v3.sqlite3',help='Đường dẫn SQLite; đặt trước tên lệnh.')
     sub=ap.add_subparsers(dest='command')
     sub.add_parser('init',help='Tạo kho rỗng nếu chưa có.')
     for name in ['add-email','add-url']:

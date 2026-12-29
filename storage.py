@@ -23,11 +23,12 @@ def sensitive_codes(text,otp_enabled=True):
     if re.search(r'\d{12,}',t):codes.append('ID_NUMBER')
     # Require assignment context: keyword alone and cautionary prose are not secrets.
     if re.search(r'\b(?:mat\s*khau|password|passwd|pwd)\b(?:\s+(?:cua\s+(?:toi|ban)|moi|hien\s*tai))?\s*(?::|=|\bla\b|\bis\b)\s*[\"\x27]?[^\s\"\x27,;<>]+',t):codes.append('PASSWORD_VALUE')
+    # FR-02 / S04: đúng sáu số và có ngữ cảnh OTP, kể cả lỗi gõ OPT.
+    keyword = r'\b(?:otp|opt|ma\s*(?:xac\s*thuc|xac\s*nhan))\b'
+    digits = r'(?<!\d)\d{3}[ \t-]?\d{3}(?!\d)'
     otp_pattern = (
-        r'\b(?:otp|ma\s*(?:xac\s*thuc|xac\s*nhan))\b'
-        r'(?:\s+cua\s+ban)?'
-        r'(?:\s+(?:la|is))?'
-        r'\s*[:=\-]?\s*\d{6}(?!\d)'
+        keyword + r'(?:\s+cua\s+ban)?(?:\s+(?:la|is))?\s*[:=\-]?\s*' + digits
+        + '|' + digits + r'\s+(?:la|is)\s+(?:(?:ma|your)\s+)?' + keyword
     )
     if otp_enabled and re.search(otp_pattern, t):
         codes.append('OTP_VALUE')

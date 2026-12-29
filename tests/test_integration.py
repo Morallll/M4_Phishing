@@ -11,7 +11,7 @@ class Integration(unittest.TestCase):
     def setUpClass(cls):
         cls.db = DB
         if not DB.is_file():
-            # A fresh clone has no private dataset. Exercise the same path on isolated samples.
+            # Exercise the same path on isolated samples if the bundled dataset is absent.
             tmp = tempfile.TemporaryDirectory()
             cls.addClassCleanup(tmp.cleanup)
             cls.db = Path(tmp.name) / "test.sqlite3"
@@ -58,6 +58,22 @@ class Integration(unittest.TestCase):
             self.assertIn(d['prediction'],['thuong','lua_dao'])
             self.assertLessEqual(len(d['indicators']),3)
         self.assertEqual(n,Store(self.db).count())
+
+    def test_email_explanations(self):
+        if self.db != DB:
+            self.skipTest("Kiểm tra hai nhãn cần kho mẫu tích hợp.")
+        for title, content, expected in [
+            ("Thông báo hội thảo", "Mời các bạn tham dự hội thảo lúc 8 giờ sáng thứ Sáu tại phòng A101.", "thuong"),
+            ("Khẩn cấp xác minh tài khoản", "Tài khoản của bạn sẽ bị khóa trong 24 giờ. Vui lòng đăng nhập ngay tại http://xac-minh.example để xác minh tài khoản.", "lua_dao"),
+        ]:
+            code, data = self.post(dict(title=title, content=content))
+            self.assertEqual(code, 200)
+            self.assertEqual(data['prediction'], expected)
+            self.assertTrue(1 <= len(data['indicators']) <= 3)
+            if expected == "thuong":
+                self.assertIn("góp phần", data["indicators"][0])
+            else:
+                self.assertEqual(len(data["indicators"]), 3)
 
     def test_otp_block(self):
         for text in ['Mã OTP của bạn là 123456','OPT: 123456','123456 là mã OTP của bạn','OTP: 123 456']:

@@ -60,7 +60,7 @@ Với kho gốc, lệnh `list` trả về `total = 498`. API trả về các gi�
 
 | Thử nghiệm | Tiêu đề | Nội dung giả lập | Kết quả tham chiếu |
 |---|---|---|---|
-| Thư thường | Thông báo hội thảo | Mời các bạn tham dự hội thảo lúc 8 giờ sáng thứ Sáu tại phòng A101. | Nhãn `thuong` và lời lưu ý |
+| Thư thường | Thông báo hội thảo | Mời các bạn tham dự hội thảo lúc 8 giờ sáng thứ Sáu tại phòng A101. | Nhãn `thuong`, từ góp phần vào dự đoán và nhận xét của bộ quy tắc |
 | Thư đáng ngờ | Khẩn cấp xác minh tài khoản | Tài khoản của bạn sẽ bị khóa trong 24 giờ. Vui lòng đăng nhập ngay tại `http://xac-minh.example` để xác minh tài khoản. | Nhãn `lua_dao` và ba dấu hiệu |
 | Bộ lọc | Xác nhận giao dịch | `OTP: 123456` | Từ chối trước khi dự đoán |
 
@@ -103,6 +103,27 @@ $a.Hash -eq $b.Hash
 `True` cho biết hai tệp kết quả có nội dung giống hệt nhau. Nếu nhận `False`, so sánh danh sách mẫu, dự đoán và độ đo giữa hai lượt. Khi đối chiếu với lần chạy khác, kiểm tra thêm dữ liệu, seed, phiên bản thư viện và cấu hình trong `report.json`.
 
 [Nhật ký kiểm thử đã lưu](evidence/integrated/tests.txt) ghi nhận 67 ca, gồm 66 ca đạt, 0 ca lỗi và 1 ca Flask bị bỏ qua vì môi trường đó thiếu Flask. Khi thiếu SQLite, một số bài kiểm thử có thể dùng dữ liệu tạm. Luôn kiểm tra `total` và `/api/info` để xác nhận đã dùng đủ 498 mẫu.
+
+### Dựng lại trên Linux với Python 3.12
+
+Từ thư mục gốc của bản sao mới, chạy các lệnh sau. Có thể dùng [bộ phiên bản đã kiểm tra](evidence/rebuild/requirements-linux.txt) thay cho `requirements.txt` để đối chiếu đúng môi trường Linux.
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python -m unittest -v test_s04
+.venv/bin/python bridge.py --out "evidence/lan_$(date +%s)"
+.venv/bin/python app.py --port 5092
+```
+
+Mở http://127.0.0.1:5092 và đối chiếu [kết quả trình duyệt](evidence/rebuild/browser.json) cùng [báo cáo E1](evidence/rebuild/report.json).
+
+| Lần kiểm tra | Đạt | Bỏ qua | Bằng chứng |
+|---|---:|---:|---|
+| Linux ban đầu | 66/67 | 1 | [Nhật ký ban đầu](evidence/integrated/tests.txt) |
+| Windows trước bổ sung FR-07 | 67/67 | 0 | [Hai nhóm kiểm thử](evidence/integrated/tests_windows.txt), [tổng kết riêng](evidence/integrated/windows_summary.txt) |
+| Linux, môi trường ảo mới có Flask và thêm một ca FR-07 | 68/68 | 0 | [Nhật ký mới](evidence/rebuild/tests_linux.txt) |
 
 ## 5. Dữ liệu và kết quả thực nghiệm
 
@@ -162,10 +183,10 @@ Mô hình phát hiện 35/35 thư lừa đảo, phân loại đúng 51/60 thư t
 
 ## 9. Giới hạn và hướng phát triển
 
-Các cảnh báo nhầm của E1 tập trung ở hai khuôn K23 và K58. Nhóm cần bổ sung thông báo thanh toán và bảo mật hợp lệ, kiểm tra lại trên các khuôn mới và đánh giá riêng kênh URL. Giao diện hiện chỉ hiển thị dấu hiệu cụ thể cho cảnh báo lừa đảo. Thư thường có lời lưu ý chung. Để xác nhận khả năng dựng lại trên máy sạch, cần lưu kết quả cài đặt, phản hồi `/api/info` và nhật ký kiểm thử trên máy đó.
+Các cảnh báo nhầm của E1 tập trung ở hai khuôn K23 và K58. Nhóm cần bổ sung thông báo thanh toán và bảo mật hợp lệ, kiểm tra lại trên các khuôn mới và đánh giá riêng kênh URL. Với E1, thư thường có thể hiển thị tối đa hai từ hoặc cụm từ có đóng góp dương vào nhãn dự đoán. Giao diện hiển thị riêng nhận xét từ các quy tắc rà soát nội dung.
 
 ## 10. Nguồn và giấy phép
 
 Bản tích hợp kết hợp phần quản lý mẫu của Linh với [mã nguồn của Hậu](https://github.com/lnph229/m4-phishing/tree/f73a875) và gói cập nhật của nhóm. Bộ email có 120 mẫu ban đầu và 298 mẫu tự soạn bổ sung. Các mẫu dùng cho học tập, kiểm thử và đánh giá trong phạm vi đồ án.
 
-Xem [thông báo giấy phép MIT của thành phần bên thứ ba](THIRD_PARTY_LICENSE.txt). Nguồn gốc và quyền phân phối lại tập URL cần được xác minh riêng trước khi tái sử dụng hoặc công bố dưới giấy phép khác.
+Xem [thông báo giấy phép MIT của thành phần bên thứ ba](THIRD_PARTY_LICENSE.txt). Đối chiếu 80 cặp URL và nhãn trong SQLite cho kết quả trùng với `data/url_mau.csv` của nhóm. Trường nguồn trong SQLite để trống. [PhishVN](https://github.com/vuthainguyen1602/phishvn) tách giấy phép mã nguồn MIT và dữ liệu CC BY 4.0. Chưa có căn cứ để gán giấy phép dữ liệu đó cho 80 URL của M4.

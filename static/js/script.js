@@ -32,9 +32,9 @@ async function checkEmail(){
     el('resultTitle').textContent=name+(risk?' có dấu hiệu lừa đảo':' được phân loại là thông thường');
     el('resultDescription').textContent=risk?'Hãy xác minh nguồn gửi trước khi thực hiện yêu cầu.':'Kết quả dự đoán không bảo đảm an toàn tuyệt đối.';
     el('confidence').textContent='Độ tin cậy của nhãn dự đoán: '+(100*d.confidence).toFixed(2)+'%';
-    el('indicatorSection').classList.toggle('hidden',!risk);
+    el('reasonTitle').textContent=risk?'Dấu hiệu và thông tin cần kiểm tra':'Giải thích kết quả';
     el('indicatorList').replaceChildren();
-    if(risk)for(const item of (d.indicators.length?d.indicators:['Chưa có dấu hiệu khớp với bộ quy tắc.']).slice(0,3)){
+    for(const item of (d.indicators.length?d.indicators:['Chưa có dấu hiệu khớp với bộ quy tắc.']).slice(0,3)){
       const li=document.createElement('li');li.textContent=item;el('indicatorList').appendChild(li);
     }
   }catch(err){

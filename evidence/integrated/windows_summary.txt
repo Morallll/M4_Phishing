@@ -1,0 +1,11 @@
+Windows PowerShell 5.1, Python 3.14.3
+Trích kết quả do nhóm cung cấp trước khi bổ sung test_email_explanations.
+Chỉ lưu phần tổng kết, lược bỏ cảnh báo FutureWarning và đường dẫn cá nhân.
+
+py -m unittest discover -s tests
+Ran 64 tests in 6.273s
+OK
+
+py -m unittest test_s04
+Ran 3 tests in 0.019s
+OK

@@ -46,7 +46,7 @@ def extract_indicators(email_text):
 
     if any(re.search(p, text) for p in account_patterns):
         indicators.append(
-            "Email yeu cau xac minh hoac cung cap thong tin tai khoan."
+            "Thư có cụm từ liên quan đến xác minh hoặc thông tin tài khoản."
         )
 
     # 2. Tao ap luc thoi gian
@@ -62,7 +62,7 @@ def extract_indicators(email_text):
 
     if any(re.search(p, text) for p in urgency_patterns):
         indicators.append(
-            "Email su dung ngon ngu thuc giuc hoac de doa khoa/huy tai khoan."
+            "Thư có cụm từ thúc giục hoặc cảnh báo khóa, hủy tài khoản."
         )
 
     # 3. Duong dan trong email
@@ -76,7 +76,7 @@ def extract_indicators(email_text):
 
     if any(re.search(p, text) for p in url_patterns):
         indicators.append(
-            "Email co chua duong dan ben ngoai, can kiem tra dia chi dich."
+            "Thư có dấu hiệu chứa liên kết. Hãy kiểm tra địa chỉ đích."
         )
 
     # 4. Yeu cau giao dich tai chinh
@@ -92,7 +92,7 @@ def extract_indicators(email_text):
 
     if any(re.search(p, text) for p in payment_patterns):
         indicators.append(
-            "Email de cap den yeu cau thanh toan hoac giao dich tai chinh."
+            "Thư đề cập đến thanh toán hoặc giao dịch tài chính."
         )
 
     # 5. Tep dinh kem co duoi dang nguy hiem
@@ -106,7 +106,7 @@ def extract_indicators(email_text):
 
     if any(re.search(p, text) for p in attachment_patterns):
         indicators.append(
-            "Email co tep dinh kem dang thuc thi co the gay rui ro."
+            "Thư có nhắc đến đuôi tệp có khả năng thực thi."
         )
 
     # Chi tra ve toi da 3 dau hieu

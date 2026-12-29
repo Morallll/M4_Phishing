@@ -1,0 +1,51 @@
+{
+  "browser": "Chromium 158.0.8127.0",
+  "server": "Flask",
+  "api_info": {
+    "email": 418,
+    "excluded_unknown": 0,
+    "model": "E1",
+    "test": 95,
+    "train": 323,
+    "url": 80
+  },
+  "email": [
+    {
+      "title": "Khẩn cấp xác minh tài khoản",
+      "content": "Tài khoản của bạn sẽ bị khóa trong 24 giờ. Vui lòng đăng nhập ngay tại http://xac-minh.example để xác minh tài khoản.",
+      "expected": "lua_dao",
+      "result": {
+        "confidence": 0.8862947525013996,
+        "indicators": [
+          "Thư có cụm từ liên quan đến xác minh hoặc thông tin tài khoản.",
+          "Thư có cụm từ thúc giục hoặc cảnh báo khóa, hủy tài khoản.",
+          "Thư có dấu hiệu chứa liên kết. Hãy kiểm tra địa chỉ đích."
+        ],
+        "kind": "email",
+        "prediction": "lua_dao",
+        "status": "CANH BAO LUA DAO",
+        "success": true
+      },
+      "visible": true
+    },
+    {
+      "title": "Thông báo hội thảo",
+      "content": "Mời các bạn tham dự hội thảo lúc 8 giờ sáng thứ Sáu tại phòng A101.",
+      "expected": "thuong",
+      "result": {
+        "confidence": 0.6378417411391232,
+        "indicators": [
+          "Từ hoặc cụm từ góp phần vào nhãn dự đoán: “hội thảo”, “mời”.",
+          "Bộ quy tắc chưa nhận diện dấu hiệu đáng ngờ trong nội dung đã nhập."
+        ],
+        "kind": "email",
+        "prediction": "thuong",
+        "status": "EMAIL THONG THUONG",
+        "success": true
+      },
+      "visible": true
+    }
+  ],
+  "otp_blocked": true,
+  "url_result_visible": true
+}

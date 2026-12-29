@@ -18,6 +18,40 @@ DB = ROOT/'data/m4_498_v3.sqlite3'
 RULES = ROOT/'docs/QUY_UOC_NHAN.md'
 
 
+def explain_email(model, text, label):
+    """Separate word contributions to the predicted class from pattern matches."""
+    matches = extract_indicators(text)
+    if label == 'lua_dao' and matches:
+        return matches
+    reasons = []
+    vectorizer = model.named_steps['tfidf']
+    clf = model.named_steps['clf']
+    if hasattr(vectorizer, 'vocabulary_'):
+        row = model[:-1].transform([text]).tocsr()
+        direction = 1 if clf.classes_[1] == label else -1
+        weights = direction * row.data * clf.coef_[0, row.indices]
+        names = vectorizer.get_feature_names_out()
+        terms = []
+        for i in weights.argsort()[::-1]:
+            if weights[i] <= 0:
+                break
+            term = str(names[row.indices[i]])
+            if (len(term) <= 40 and not any(c.isdigit() for c in term)
+                    and not any(set(term.split()) & set(t.strip("“”").split()) for t in terms)):
+                terms.append('“' + term + '”')
+            if len(terms) == 2:
+                break
+        if terms:
+            reasons.append('Từ hoặc cụm từ góp phần vào nhãn dự đoán: ' + ', '.join(terms) + '.')
+        elif not row.nnz:
+            reasons.append('Không có từ nào khớp từ vựng đã học. Mô hình chỉ dựa vào hệ số chặn.')
+    if matches:
+        reasons.append('Vẫn cần lưu ý: ' + matches[0])
+    else:
+        reasons.append('Bộ quy tắc chưa nhận diện dấu hiệu đáng ngờ trong nội dung đã nhập.')
+    return reasons
+
+
 def prepare(db=DB, variant=None, runs=1):
     db = Path(db)
     if not db.is_file():
@@ -99,7 +133,7 @@ class Service:
                         message=msg, inserted=0), 400
         if kind=='email':
             label,_,confidence=predict_with_proba(self.model,make_text(*fields),self.cfg['lop_duong'])
-            indicators=extract_indicators(' '.join(fields)) if label=='lua_dao' else []
+            indicators=explain_email(self.model, make_text(*fields), label)
             status='CANH BAO LUA DAO' if label=='lua_dao' else 'EMAIL THONG THUONG'
         else:
             value=fields[0]
@@ -119,7 +153,9 @@ class Service:
                 (f[5],'Đuôi tên miền nằm trong danh sách cần lưu ý của mô hình.'),
                 ('xn--' in u.hostname,'Tên miền có nhãn Punycode.'),
                 (f[2]>=3,'Địa chỉ có nhiều tầng tên miền phụ.'),
-                (f[7]>=3,'Địa chỉ có nhiều dấu gạch nối.') ] if cond] if label=='lua_dao' else []
+                (f[7]>=3,'Địa chỉ có nhiều dấu gạch nối.') ] if cond]
+            if not indicators:
+                indicators = [f'Đặc trưng địa chỉ: {int(f[0])} ký tự sau khi bỏ giao thức, {int(f[2])} tên miền phụ và {int(f[7])} dấu gạch nối.']
         return dict(success=True,kind=kind,prediction=label,status=status,confidence=float(confidence),
                     indicators=indicators[:min(3,self.cfg['ung_dung']['toi_da_dau_hieu'])]),200
 

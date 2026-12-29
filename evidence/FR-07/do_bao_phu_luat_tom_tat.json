@@ -1,0 +1,7 @@
+{
+  "lua_dao_test": 20,
+  "lua_dao_co_it_nhat_1_dau_hieu": 20,
+  "thuong_test": 10,
+  "thuong_van_kich_hoat_luat": 10,
+  "ghi_chu": "Luật chạy độc lập với mô hình; chỉ hiển thị khi mô hình dự đoán lua_dao."
+}

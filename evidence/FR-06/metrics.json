@@ -1,0 +1,37 @@
+{
+  "mo_hinh": "E1u",
+  "mo_ta": "TF-IDF word (1,2) + LR, tách từ underthesea",
+  "lop_duong": "lua_dao",
+  "thu_tu_lop_model": [
+    "lua_dao",
+    "thuong"
+  ],
+  "nguong": 0.5,
+  "so_mau_test": 30,
+  "so_nhom_test": 3,
+  "support": {
+    "lua_dao": 20,
+    "thuong": 10
+  },
+  "precision_lua_dao": 1.0,
+  "recall_lua_dao": 1.0,
+  "f1_lua_dao": 1.0,
+  "accuracy": 1.0,
+  "confusion_matrix": {
+    "nhan": [
+      "lua_dao",
+      "thuong"
+    ],
+    "hang_la_nhan_that": [
+      [
+        20,
+        0
+      ],
+      [
+        0,
+        10
+      ]
+    ]
+  },
+  "ghi_chu": "precision/recall = None nghĩa là không xác định (mẫu số bằng 0)."
+}

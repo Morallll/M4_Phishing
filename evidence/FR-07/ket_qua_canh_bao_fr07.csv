@@ -1,0 +1,12 @@
+﻿ca,http,http_ky_vong,nhan,trang_thai,so_dau_hieu,dau_hieu,thong_bao,dat
+Email lừa đảo (tập test),200,200,lua_dao,CANH BAO LUA DAO,2,"Email co chua duong dan ben ngoai, can kiem tra dia chi dich. | Email de cap den yeu cau thanh toan hoac giao dich tai chinh.",,True
+Email thường (tập test),200,200,thuong,EMAIL THONG THUONG,0,,,True
+Email lừa đảo mới (tự soạn),200,200,lua_dao,CANH BAO LUA DAO,3,"Email yeu cau xac minh hoac cung cap thong tin tai khoan. | Email su dung ngon ngu thuc giuc hoac de doa khoa/huy tai khoan. | Email co chua duong dan ben ngoai, can kiem tra dia chi dich.",,True
+Email thường mới (tự soạn),200,200,thuong,EMAIL THONG THUONG,0,,,True
+Thiếu tiêu đề,400,400,,,0,,Vui lòng nhập đầy đủ tiêu đề và nội dung email.,True
+Thiếu nội dung,400,400,,,0,,Vui lòng nhập đầy đủ tiêu đề và nội dung email.,True
+Cả hai rỗng,400,400,,,0,,Vui lòng nhập đầy đủ tiêu đề và nội dung email.,True
+Chỉ khoảng trắng,400,400,,,0,,Vui lòng nhập đầy đủ tiêu đề và nội dung email.,True
+Thiếu trường,400,400,,,0,,Vui lòng nhập đầy đủ tiêu đề và nội dung email.,True
+Nội dung quá dài (>20000 ký tự),413,413,,,0,,Email quá dài (tối đa 20000 ký tự).,True
+Body không phải JSON,400,400,,,0,,Dữ liệu gửi lên phải là JSON.,True
